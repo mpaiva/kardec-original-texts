@@ -163,7 +163,10 @@ async function render() {
   if (mine !== turnNo) return;
   $('view').replaceChildren(...page.flat(Infinity).filter(Boolean));
   for (const [id, on] of [['nav-ask', h === 'ask'], ['nav-about', h === 'about'], ['nav-books', h !== 'ask' && h !== 'about']]) on ? $(id).setAttribute('aria-current', 'page') : $(id).removeAttribute('aria-current');
-  const hit = document.querySelector('.k-passage.is-open'); hit ? hit.scrollIntoView() : scrollTo(0, 0); reading = !b && c && h !== 'ask' && h !== 'about' ? c : null; notePlace();
+  const hit = document.querySelector('.k-passage.is-open'); hit ? hit.scrollIntoView() : scrollTo(0, 0);
+  // On a first visit the fonts can arrive later and move the text, so go to the passage again, unless the reader has started to move.
+  if (hit && document.fonts.status === 'loading') { const stop = new AbortController(); for (const k of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(k, () => stop.abort(), { once: true, passive: true, signal: stop.signal }); document.fonts.ready.then(() => { if (!stop.signal.aborted && mine === turnNo) hit.scrollIntoView(); stop.abort(); }); }
+  reading = !b && c && h !== 'ask' && h !== 'about' ? c : null; notePlace();
 }
 $('lang').addEventListener('change', e => { lang = e.target.value; store.set('lang', lang); render(); saveOffline(); });
 // Keeps the books and the translations of this language on the device. On claude.ai the page is not a website of its own, so this is skipped.
