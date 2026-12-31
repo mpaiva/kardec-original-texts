@@ -13,6 +13,12 @@ import androidx.compose.ui.unit.sp
 
 enum class KardecMode { Light, Dark, Paper, ContrastLight, ContrastDark }
 
+/** The mode to use for the settings of the device, for example kardecMode(isSystemInDarkTheme()). */
+fun kardecMode(dark: Boolean, highContrast: Boolean = false): KardecMode = when {
+    highContrast -> if (dark) KardecMode.ContrastDark else KardecMode.ContrastLight
+    else -> if (dark) KardecMode.Dark else KardecMode.Light
+}
+
 enum class KardecAccent { Blue, Spirits, Mediums, Gospel, Heaven, Genesis, WhatIs }
 
 @Immutable

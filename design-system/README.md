@@ -29,7 +29,21 @@ On the web, change the look with attributes. Put `data-theme` and `data-accent` 
 <html data-theme="paper" data-accent="gospel">
 ```
 
-Without `data-theme`, the page follows the device: light or dark, and high contrast when the person asks for it.
+### Light and dark
+
+Without `data-theme`, the page follows the device: light or dark, and high contrast when the person asks for it. To let people choose, load `dist/theme.js` in the `head` and add the [ThemeSwitch](components/ThemeSwitch.md):
+
+```html
+<script src="theme.js"></script>
+```
+
+It remembers the choice on the device. In apps, turn the device settings into a mode:
+
+| For | How |
+| --- | --- |
+| React Native and JavaScript | `theme(modeFor(useColorScheme() === 'dark'))` |
+| iPhone and iPad | `KardecColors.colors(.matching(colorScheme, contrast: colorSchemeContrast))` |
+| Android | `kardecColors(kardecMode(isSystemInDarkTheme()))` |
 
 ## Give a new app its own look
 

@@ -42,6 +42,7 @@ const components = readFileSync(root + 'components.css', 'utf8'), icons = exists
 const svg = body => `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='#000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>${body}</svg>`;
 export const iconCss = Object.entries(icons).map(([n, body]) => `.k-icon-${n} { --icon: url("data:image/svg+xml,${encodeURIComponent(svg(body.replace(/"/g, "'"))).replace(/%20/g, ' ').replace(/%3D/g, '=').replace(/%3A/g, ':').replace(/%2F/g, '/').replace(/'/g, '%27')}"); }`).join('\n') + '\n';
 out['kardec.css'] = out['tokens.css'] + components + '/* Icons: Lucide, ISC license. */\n' + iconCss;
+out['theme.js'] = readFileSync(root + 'theme.js', 'utf8');
 for (const [n, body] of Object.entries(icons)) out[`icons/${n}.svg`] = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>\n`;
 out['tailwind.css'] = `/* ${NOTE} For Tailwind 4: import tokens.css, then this. */\n` + block('@theme inline', [...[...Object.keys(M.light.colors), ...Object.keys(fixed)].map(k => `--color-${k}: var(--${k});`), ...groups.font.map(t => `--font-${t.name}: var(--font-${t.name});`), ...groups.radius.map(t => `--radius-${t.name}: var(--radius-${t.name});`), ...groups.space.map(t => `--spacing-${t.name}: var(--space-${t.name});`), ...groups.shadow.map(t => `--shadow-${t.name}: ${shadow(t.value)};`), ...groups.type.map(t => `--text-${t.name}: ${rem(t.value.fontSize.value)};`)]);
 
@@ -51,9 +52,9 @@ const typeJs = Object.fromEntries(groups.type.map(t => [t.name, { family: groups
 const themes = Object.fromEntries(modes.map(m => [m.id, Object.fromEntries(accents.map(a => [a.id, mix(m, a)]))]));
 const js = { themes, fixed: Object.fromEntries(Object.values(fixed).map(t => [t.name, t.hex])), space: num('space'), rhythm: num('rhythm'), layout: num('layout'), radius: num('radius'), size: num('size'), compact: Object.fromEntries(densities[0].tokens.map(t => [t.path.at(-1), t.value.value])), duration: num('duration'), ease: num('ease'), layer: num('layer'), opacity: num('opacity'), breakpoint: num('breakpoint'), weight: num('weight'), tracking: num('tracking'), type: typeJs };
 out['tokens.json'] = JSON.stringify(js, null, 1) + '\n';
-out['tokens.js'] = `// ${NOTE}\n` + Object.entries(js).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join('') + '/** The colors of one mode with one accent. */\nexport const theme = (mode = "light", accent = "blue") => themes[mode][accent];\n';
+out['tokens.js'] = `// ${NOTE}\n` + Object.entries(js).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join('') + '/** The colors of one mode with one accent. */\nexport const theme = (mode = "light", accent = "blue") => themes[mode][accent];\n/** The mode to use for the settings of the device. */\nexport const modeFor = (dark, highContrast = false) => (highContrast ? "contrast-" : "") + (dark ? "dark" : "light");\n';
 const union = a => a.map(x => JSON.stringify(x)).join(' | ');
-out['tokens.d.ts'] = `// ${NOTE}\nexport type Mode = ${union(modes.map(m => m.id))};\nexport type Accent = ${union(accents.map(a => a.id))};\nexport type ColorName = ${union(Object.keys(M.light.colors))};\nexport type FixedColorName = ${union(Object.keys(fixed))};\nexport type TypeStyle = { family: string; size: number; sizeWide?: number; lineHeightWide?: number; lineHeight: number; weight: number; italic: boolean };\nexport declare const themes: Record<Mode, Record<Accent, Record<ColorName, string>>>;\nexport declare const fixed: Record<FixedColorName, string>;\n` + ['space', 'rhythm', 'layout', 'radius', 'size', 'compact', 'duration', 'layer', 'opacity', 'breakpoint', 'weight', 'tracking'].map(g => `export declare const ${g}: Record<${union(Object.keys(js[g]))}, number>;\n`).join('') + `export declare const ease: Record<${union(Object.keys(js.ease))}, number[]>;\nexport declare const type: Record<${union(Object.keys(typeJs))}, TypeStyle>;\nexport declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;\n`;
+out['tokens.d.ts'] = `// ${NOTE}\nexport type Mode = ${union(modes.map(m => m.id))};\nexport type Accent = ${union(accents.map(a => a.id))};\nexport type ColorName = ${union(Object.keys(M.light.colors))};\nexport type FixedColorName = ${union(Object.keys(fixed))};\nexport type TypeStyle = { family: string; size: number; sizeWide?: number; lineHeightWide?: number; lineHeight: number; weight: number; italic: boolean };\nexport declare const themes: Record<Mode, Record<Accent, Record<ColorName, string>>>;\nexport declare const fixed: Record<FixedColorName, string>;\n` + ['space', 'rhythm', 'layout', 'radius', 'size', 'compact', 'duration', 'layer', 'opacity', 'breakpoint', 'weight', 'tracking'].map(g => `export declare const ${g}: Record<${union(Object.keys(js[g]))}, number>;\n`).join('') + `export declare const ease: Record<${union(Object.keys(js.ease))}, number[]>;\nexport declare const type: Record<${union(Object.keys(typeJs))}, TypeStyle>;\nexport declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;\nexport declare function modeFor(dark: boolean, highContrast?: boolean): Mode;\n`;
 
 /* iOS and Android */
 const argb = h => '0x' + ((h.slice(7) || 'ff') + h.slice(1, 7)).toUpperCase(), names = Object.keys(M.light.colors), id = n => /^\d/.test(n) ? 's' + n : camel(n);
@@ -64,6 +65,12 @@ import SwiftUI
 
 public enum KardecMode: String, CaseIterable {
 ${cases(modes)}
+
+    /// The mode to use for the settings of the device: read colorScheme and colorSchemeContrast from the environment.
+    public static func matching(_ scheme: ColorScheme, contrast: ColorSchemeContrast = .standard) -> KardecMode {
+        if contrast == .increased { return scheme == .dark ? .contrastDark : .contrastLight }
+        return scheme == .dark ? .dark : .light
+    }
 }
 
 public enum KardecAccent: String, CaseIterable {
@@ -117,6 +124,12 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 
 enum class KardecMode { ${modes.map(m => pascal(m.id)).join(', ')} }
+
+/** The mode to use for the settings of the device, for example kardecMode(isSystemInDarkTheme()). */
+fun kardecMode(dark: Boolean, highContrast: Boolean = false): KardecMode = when {
+    highContrast -> if (dark) KardecMode.ContrastDark else KardecMode.ContrastLight
+    else -> if (dark) KardecMode.Dark else KardecMode.Light
+}
 
 enum class KardecAccent { ${accents.map(a => pascal(a.id)).join(', ')} }
 

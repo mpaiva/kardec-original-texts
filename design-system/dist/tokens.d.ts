@@ -21,3 +21,4 @@ export declare const tracking: Record<"tighter" | "tight" | "normal" | "wide" | 
 export declare const ease: Record<"standard" | "linear" | "in" | "out" | "in-out" | "emphasized", number[]>;
 export declare const type: Record<"display" | "title-1" | "title-2" | "title-3" | "topic" | "lead" | "body-lg" | "body" | "label" | "small" | "tab" | "reading" | "reading-note" | "reading-summary" | "code", TypeStyle>;
 export declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;
+export declare function modeFor(dark: boolean, highContrast?: boolean): Mode;

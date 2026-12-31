@@ -7,6 +7,12 @@ public enum KardecMode: String, CaseIterable {
     case paper
     case contrastLight
     case contrastDark
+
+    /// The mode to use for the settings of the device: read colorScheme and colorSchemeContrast from the environment.
+    public static func matching(_ scheme: ColorScheme, contrast: ColorSchemeContrast = .standard) -> KardecMode {
+        if contrast == .increased { return scheme == .dark ? .contrastDark : .contrastLight }
+        return scheme == .dark ? .dark : .light
+    }
 }
 
 public enum KardecAccent: String, CaseIterable {

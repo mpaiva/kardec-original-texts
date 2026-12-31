@@ -19,6 +19,8 @@ Four settings change the look without touching a component:
 | Density | Comfortable, Compact | Compact is for desktop tools used with a mouse. |
 | Reading size | 0.85 to 1.5 | The reader's own text size. |
 
+Light and Dark are the two everyday themes, and every screen must work in both. Start by following the device, and let people choose with ThemeSwitch.
+
 Any mode works with any accent. High contrast modes keep their own colors and ignore the accent.
 
 ## Color
