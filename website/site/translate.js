@@ -1,11 +1,13 @@
-// Shows book text in the reader's language. Claude translates only what is on the screen,
+// Shows book text in the reader's language. A ready-made translation (ready.js) comes first.
+// Where there is none and Claude is available, Claude translates only what is on the screen,
 // and the result is kept in this browser so that it is not translated twice.
 // Until a translation arrives, and whenever it fails, the French text stays in place.
 const Tr = {
   on: true, memo: new Map(), queue: [], busy: 0, stopped: false, seen: new WeakMap(),
-  active() { return this.on && lang !== 'fr' && !!Ask.sample; },
+  shown() { return this.on && lang !== 'fr'; },
+  active() { return this.shown() && !!Ask.sample; }, // Claude can translate here
   key: (id, l = lang) => 'tr1:' + l + ':' + id,
-  get(id) { const k = this.key(id); return this.memo.get(k) ?? store.get(k); },
+  get(id) { const r = Ready.get(id); if (r) return r; const k = this.key(id); return this.memo.get(k) ?? store.get(k); },
   // Marks such as item numbers and note signs are kept aside and put back unchanged.
   split(t) { const n = t.match(/^\d+(?:\.|°) /)?.[0]; if (n) return [n, t.slice(n.length), '']; if (t.startsWith('>')) return ['> ', t.replace(/^> ?/gm, '').replace(/\n/g, ' '), '']; if (/^\*[^*]+\*$/.test(t)) return ['*', t.slice(1, -1), '*']; return ['', t, '']; },
   watch: null,
@@ -13,7 +15,7 @@ const Tr = {
   // host: the element to fill. draw(text, translated) returns its content.
   attach(host, id, text, draw) {
     const u = { host, id, text, draw, lang };
-    u.show = () => { const t = this.active() && !u.french && !text.startsWith('|') ? this.get(id) : null; host.replaceChildren(...[draw(t || text, !!t)].flat()); host.lang = t ? lang : 'fr'; host.classList.toggle('pending', false); };
+    u.show = () => { const t = this.shown() && !u.french ? this.get(id) : null; host.replaceChildren(...[draw(t || text, !!t)].flat()); host.lang = t ? lang : 'fr'; host.classList.toggle('pending', false); };
     u.show();
     if (this.active() && !text.startsWith('|') && !this.get(id)) { this.seen.set(host, u); this.watch.observe(host); }
     return u;

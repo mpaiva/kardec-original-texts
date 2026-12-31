@@ -3,7 +3,7 @@
 A simple website to read, search and question six books by Allan Kardec, from the original French editions.
 
 - **Plain files only.** The `site` folder is the whole website. It needs no server, database or account, so it can be hosted free on GitHub Pages.
-- **Four languages.** The menus, chapter titles and topics are in English, Portuguese, Spanish and French. The books are in French. Where AI is available, the page translates them as you read, and the French is one tap away.
+- **Four languages.** The menus, chapter titles and topics are in English, Portuguese, Spanish and French. The books are in French. Where the translations folder has a chapter in the reader's language, the page shows it with a label, and the French is one tap away. New translations appear by themselves after the build. On claude.ai, Claude translates the other chapters as you read.
 - **Search without AI.** Everyday words in the four languages are matched to the French words Kardec used. The list is in `site/words.js`.
 - **AI answers.** When the page is opened on claude.ai, answers use the reader's own Claude account. Every quote is compared with the book and removed if it does not match. On any other host, the page offers a button that copies the question and passages for the reader's own assistant.
 
