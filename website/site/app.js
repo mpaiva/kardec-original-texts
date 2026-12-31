@@ -37,7 +37,8 @@ async function copy(text, btn) { const was = btn.textContent; try { await naviga
 function isQuestion(r, i) {
   const t = r.t[i], asks = /\?\s*(\(\d+\))?$|\?[^?.]*!$/.test(t), answered = r.t[i + 1]?.startsWith('«'); if (/^[>|*«]/.test(t)) return false;
   if (r.id.startsWith('spirits-livre-') && r.n && (!i || t.startsWith('— '))) return asks || !!answered;
-  return asks && (!!answered || !i && r.n > 0 && /^what-is-chapitre-0[23]/.test(r.id));
+  if (!i && r.n && r.id.startsWith('what-is-chapitre-03')) return true; // every item of this chapter is a question
+  return asks && (!!answered || !i && r.n > 0 && r.id.startsWith('what-is-chapitre-02'));
 }
 function block(t, n, question) {
   t = t.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0'); // keeps French punctuation on the same line
