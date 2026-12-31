@@ -4,6 +4,7 @@ A simple website to read, search and question six books by Allan Kardec, from th
 
 - **Plain files only.** The `site` folder is the whole website. It needs no server, database or account, so it can be hosted free on GitHub Pages.
 - **Four languages.** The menus, chapter titles and topics are in English, Portuguese, Spanish and French. The books are in French. Where the translations folder has a chapter in the reader's language, the page shows it with a label, and the French is one tap away. New translations appear by themselves after the build. On claude.ai, Claude translates the other chapters as you read.
+- **One look.** Colors, fonts and parts come from the [design system](../design-system/README.md). The build copies them into `site/design`. `site/style.css` holds only the layout of this site. It starts in light, and people can choose dark or the setting of their device.
 - **Search without AI.** Everyday words in the four languages are matched to the French words Kardec used. The list is in `site/words.js`.
 - **AI answers.** When the page is opened on claude.ai, answers use the reader's own Claude account. Every quote is compared with the book and removed if it does not match. On any other host, the page offers a button that copies the question and passages for the reader's own assistant.
 
@@ -11,7 +12,7 @@ A simple website to read, search and question six books by Allan Kardec, from th
 
 You need Node.js. From the top folder of the repository:
 
-1. `sh website/build.sh` makes the book data and the API from the plugin's Markdown files and the translations. It stops with an error if an item number is missing or if any text changes.
+1. `sh website/build.sh` makes the book data, the API and the design files from the plugin's Markdown files and the translations. It stops with an error if an item number is missing or if any text changes.
 2. `npx serve website/site` starts the website on your computer.
 
 GitHub does the same build each time the website or the texts change on the main branch, and puts the result online.
