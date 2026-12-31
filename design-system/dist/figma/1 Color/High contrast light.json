@@ -1,0 +1,296 @@
+{
+ "surface": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Page background. Text on it: ink, ink-soft, accent, success, warning, danger."
+ },
+ "surface-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
+ },
+ "surface-raised": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Sheets, dialogs, menus and toasts that sit above the page. Text on it: ink, ink-soft, accent."
+ },
+ "band": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
+ },
+ "shelf": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0314,
+    0.1725,
+    0.3294
+   ],
+   "alpha": 1,
+   "hex": "#082c54"
+  },
+  "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
+ },
+ "highlight": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    0.9137,
+    0.4784
+   ],
+   "alpha": 1,
+   "hex": "#ffe97a"
+  },
+  "$description": "Behind the words a search found. Text on it: ink."
+ },
+ "ink": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0,
+    0,
+    0
+   ],
+   "alpha": 1,
+   "hex": "#000000"
+  },
+  "$description": "Main text and headings, on surface, surface-soft, surface-raised, band and highlight."
+ },
+ "ink-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.1333,
+    0.149,
+    0.1686
+   ],
+   "alpha": 1,
+   "hex": "#22262b"
+  },
+  "$description": "Second-level text: notes, editions, captions and placeholders. On surface, surface-soft and surface-raised, not on band."
+ },
+ "on-shelf": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Text and links on shelf."
+ },
+ "line": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.3725,
+    0.3882,
+    0.4078
+   ],
+   "alpha": 1,
+   "hex": "#5f6368"
+  },
+  "$description": "Thin divider between rows. Decoration only: never the only sign that something is a control."
+ },
+ "line-control": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0,
+    0,
+    0
+   ],
+   "alpha": 1,
+   "hex": "#000000"
+  },
+  "$description": "Border of fields and outline buttons. At least 3:1 on surface, surface-soft and band."
+ },
+ "accent": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0471,
+    0.2471,
+    0.4706
+   ],
+   "alpha": 1,
+   "hex": "#0c3f78"
+  },
+  "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
+ },
+ "accent-hover": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0314,
+    0.1725,
+    0.3294
+   ],
+   "alpha": 1,
+   "hex": "#082c54"
+  },
+  "$description": "The main button while the pointer is over it or it is pressed."
+ },
+ "on-accent": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Text and icons on accent and accent-hover."
+ },
+ "focus": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0471,
+    0.2471,
+    0.4706
+   ],
+   "alpha": 1,
+   "hex": "#0c3f78"
+  },
+  "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
+ },
+ "success": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0627,
+    0.3294,
+    0.1686
+   ],
+   "alpha": 1,
+   "hex": "#10542b"
+  },
+  "$description": "Checked and confirmed: a quote that matches the book. Always with an icon and words. On surface, surface-soft and success-soft."
+ },
+ "success-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Background of a success message. Text on it: ink, success."
+ },
+ "warning": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.3451,
+    0.1961,
+    0
+   ],
+   "alpha": 1,
+   "hex": "#583200"
+  },
+  "$description": "Needs care: an AI translation nobody has checked. Always with an icon and words. On surface, surface-soft and warning-soft."
+ },
+ "warning-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Background of a warning message. Text on it: ink, warning."
+ },
+ "danger": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.4471,
+    0.0863,
+    0.0706
+   ],
+   "alpha": 1,
+   "hex": "#721612"
+  },
+  "$description": "Something failed or will be removed. Always with an icon and words. On surface, surface-soft and danger-soft."
+ },
+ "danger-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  },
+  "$description": "Background of an error message. Text on it: ink, danger."
+ }
+}

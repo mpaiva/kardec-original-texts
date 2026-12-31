@@ -1,0 +1,60 @@
+{
+  "$description": "The Gospel According to Spiritism cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Green"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.jade.600}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.jade.650}"
+      },
+      "focus": {
+        "$value": "{primitive.jade.600}"
+      },
+      "band": {
+        "$value": "{primitive.jade.50}"
+      },
+      "highlight": {
+        "$value": "{primitive.jade.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.jade.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.jade.600}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.jade.200}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.jade.100}"
+      },
+      "focus": {
+        "$value": "{primitive.jade.200}"
+      },
+      "band": {
+        "$value": "{primitive.jade.660}"
+      },
+      "highlight": {
+        "$value": "{primitive.jade.660}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.jade.700}"
+      },
+      "shelf": {
+        "$value": "{primitive.jade.750}"
+      }
+    }
+  }
+}

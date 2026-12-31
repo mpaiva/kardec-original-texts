@@ -1,0 +1,60 @@
+{
+  "$description": "Genesis cloth. The accent is darker than the cloth so links stay readable.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Amber"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.ochre.550}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.ochre.650}"
+      },
+      "focus": {
+        "$value": "{primitive.ochre.550}"
+      },
+      "band": {
+        "$value": "{primitive.ochre.50}"
+      },
+      "highlight": {
+        "$value": "{primitive.ochre.100}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.ochre.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.ochre.500}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.ochre.150}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.ochre.110}"
+      },
+      "focus": {
+        "$value": "{primitive.ochre.150}"
+      },
+      "band": {
+        "$value": "{primitive.ochre.660}"
+      },
+      "highlight": {
+        "$value": "{primitive.ochre.660}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.ochre.750}"
+      },
+      "shelf": {
+        "$value": "{primitive.ochre.760}"
+      }
+    }
+  }
+}

@@ -1,0 +1,827 @@
+{
+ "space": {
+  "2xs": {
+   "$type": "dimension",
+   "$value": {
+    "value": 4,
+    "unit": "px"
+   },
+   "$description": "Between an icon and its word."
+  },
+  "xs": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Between controls in a row."
+  },
+  "sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Inside fields and rows."
+  },
+  "md": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Inside notes and cards, and the page edge on phones."
+  },
+  "lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Between groups in a page, and the sides of a button."
+  },
+  "xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Between larger groups."
+  },
+  "2xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 48,
+    "unit": "px"
+   },
+   "$description": "Between sections."
+  },
+  "3xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 64,
+    "unit": "px"
+   },
+   "$description": "Under the last thing on a page."
+  },
+  "4xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 96,
+    "unit": "px"
+   },
+   "$description": "Around the opening of a wide page."
+  }
+ },
+ "rhythm": {
+  "paragraph": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Between paragraphs."
+  },
+  "label": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Between a label and its field."
+  },
+  "block": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Between blocks inside a section."
+  },
+  "heading-above": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Above a subheading. Always larger than the gap below."
+  },
+  "heading-below": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Between a heading and what it introduces."
+  },
+  "section": {
+   "$type": "dimension",
+   "$value": {
+    "value": 48,
+    "unit": "px"
+   },
+   "$description": "Between sections of a page."
+  },
+  "page": {
+   "$type": "dimension",
+   "$value": {
+    "value": 64,
+    "unit": "px"
+   },
+   "$description": "Under the last section of a page."
+  }
+ },
+ "layout": {
+  "gutter-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Page edge, on a compact screen."
+  },
+  "gutter-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Page edge, on a medium screen."
+  },
+  "gutter-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Page edge, on a expanded screen."
+  },
+  "gutter-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 56,
+    "unit": "px"
+   },
+   "$description": "Page edge, on a wide screen."
+  },
+  "section-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 48,
+    "unit": "px"
+   },
+   "$description": "Between sections, on a compact screen."
+  },
+  "section-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 56,
+    "unit": "px"
+   },
+   "$description": "Between sections, on a medium screen."
+  },
+  "section-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 64,
+    "unit": "px"
+   },
+   "$description": "Between sections, on a expanded screen."
+  },
+  "section-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 80,
+    "unit": "px"
+   },
+   "$description": "Between sections, on a wide screen."
+  },
+  "block-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Between blocks in a section, on a compact screen."
+  },
+  "block-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 28,
+    "unit": "px"
+   },
+   "$description": "Between blocks in a section, on a medium screen."
+  },
+  "block-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Between blocks in a section, on a expanded screen."
+  },
+  "block-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Between blocks in a section, on a wide screen."
+  },
+  "stack-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Between the lines of a card or form, on a compact screen."
+  },
+  "stack-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Between the lines of a card or form, on a medium screen."
+  },
+  "stack-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Between the lines of a card or form, on a expanded screen."
+  },
+  "stack-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Between the lines of a card or form, on a wide screen."
+  },
+  "paragraph-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Between paragraphs, on a compact screen."
+  },
+  "paragraph-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Between paragraphs, on a medium screen."
+  },
+  "paragraph-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 28,
+    "unit": "px"
+   },
+   "$description": "Between paragraphs, on a expanded screen."
+  },
+  "paragraph-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 28,
+    "unit": "px"
+   },
+   "$description": "Between paragraphs, on a wide screen."
+  },
+  "heading-above-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Above a section heading, on a compact screen."
+  },
+  "heading-above-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Above a section heading, on a medium screen."
+  },
+  "heading-above-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 48,
+    "unit": "px"
+   },
+   "$description": "Above a section heading, on a expanded screen."
+  },
+  "heading-above-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 56,
+    "unit": "px"
+   },
+   "$description": "Above a section heading, on a wide screen."
+  },
+  "heading-below-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Under a section heading, on a compact screen."
+  },
+  "heading-below-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Under a section heading, on a medium screen."
+  },
+  "heading-below-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Under a section heading, on a expanded screen."
+  },
+  "heading-below-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Under a section heading, on a wide screen."
+  },
+  "page-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 64,
+    "unit": "px"
+   },
+   "$description": "Under the last section, on a compact screen."
+  },
+  "page-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 72,
+    "unit": "px"
+   },
+   "$description": "Under the last section, on a medium screen."
+  },
+  "page-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 88,
+    "unit": "px"
+   },
+   "$description": "Under the last section, on a expanded screen."
+  },
+  "page-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 104,
+    "unit": "px"
+   },
+   "$description": "Under the last section, on a wide screen."
+  },
+  "measure-compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 560,
+    "unit": "px"
+   },
+   "$description": "Widest line of text, on a compact screen."
+  },
+  "measure-medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 600,
+    "unit": "px"
+   },
+   "$description": "Widest line of text, on a medium screen."
+  },
+  "measure-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 640,
+    "unit": "px"
+   },
+   "$description": "Widest line of text, on a expanded screen."
+  },
+  "measure-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 680,
+    "unit": "px"
+   },
+   "$description": "Widest line of text, on a wide screen."
+  },
+  "content-max-expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1120,
+    "unit": "px"
+   },
+   "$description": "Widest content, on a expanded screen."
+  },
+  "content-max-wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1280,
+    "unit": "px"
+   },
+   "$description": "Widest content, on a wide screen."
+  }
+ },
+ "radius": {
+  "xs": {
+   "$type": "dimension",
+   "$value": {
+    "value": 4,
+    "unit": "px"
+   },
+   "$description": "Book corners and marked text."
+  },
+  "sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "A small part inside a container."
+  },
+  "control": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Fields, choices and rows."
+  },
+  "container": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Notes, messages, dialogs and sheets."
+  },
+  "lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Large pictures. Not for containers."
+  },
+  "xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   },
+   "$description": "Large pictures. Not for containers."
+  },
+  "shell": {
+   "$type": "dimension",
+   "$value": {
+    "value": 28,
+    "unit": "px"
+   },
+   "$description": "The frame around a whole app. Nothing inside it."
+  },
+  "pill": {
+   "$type": "dimension",
+   "$value": {
+    "value": 999,
+    "unit": "px"
+   },
+   "$description": "Buttons, chips, switches and badges."
+  }
+ },
+ "size": {
+  "target": {
+   "$type": "dimension",
+   "$value": {
+    "value": 44,
+    "unit": "px"
+   },
+   "$description": "Smallest height and width of anything you tap."
+  },
+  "control": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Height of buttons and fields."
+  },
+  "control-xs": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Smallest control, for a mouse only."
+  },
+  "control-sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Small control, for a mouse only."
+  },
+  "control-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Height of the main question field."
+  },
+  "control-xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 56,
+    "unit": "px"
+   },
+   "$description": "Largest control, and the tab bar."
+  },
+  "row-min": {
+   "$type": "dimension",
+   "$value": {
+    "value": 44,
+    "unit": "px"
+   },
+   "$description": "Smallest height of a list or table row."
+  },
+  "row": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Space above and below the words in a list row. For Kardec."
+  },
+  "icon": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   },
+   "$description": "Icons beside words. For Kardec."
+  },
+  "icon-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Icons in bars and round buttons. For Kardec."
+  },
+  "measure": {
+   "$type": "dimension",
+   "$value": {
+    "value": 680,
+    "unit": "px"
+   },
+   "$description": "Widest column of book text."
+  },
+  "measure-sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 560,
+    "unit": "px"
+   },
+   "$description": "Widest line of 16 px interface text."
+  },
+  "container-sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 480,
+    "unit": "px"
+   },
+   "$description": "Bottom sheets and dialogs."
+  },
+  "container-md": {
+   "$type": "dimension",
+   "$value": {
+    "value": 720,
+    "unit": "px"
+   },
+   "$description": "Forms and the question field."
+  },
+  "container-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 960,
+    "unit": "px"
+   },
+   "$description": "Tables."
+  },
+  "container-xl": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1200,
+    "unit": "px"
+   },
+   "$description": "Widest content of a desktop tool."
+  },
+  "page": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1120,
+    "unit": "px"
+   },
+   "$description": "Widest page."
+  },
+  "border": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1,
+    "unit": "px"
+   },
+   "$description": "Dividers. For Kardec."
+  },
+  "border-control": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1,
+    "unit": "px"
+   },
+   "$description": "Fields and outline buttons."
+  },
+  "focus": {
+   "$type": "dimension",
+   "$value": {
+    "value": 3,
+    "unit": "px"
+   },
+   "$description": "Thickness of the focus ring. For Kardec."
+  }
+ },
+ "breakpoint": {
+  "compact": {
+   "$type": "dimension",
+   "$value": {
+    "value": 0,
+    "unit": "px"
+   },
+   "$description": "Phones."
+  },
+  "medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 600,
+    "unit": "px"
+   },
+   "$description": "Tablets and small windows, from here."
+  },
+  "expanded": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1024,
+    "unit": "px"
+   },
+   "$description": "Desktops, from here."
+  },
+  "wide": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1440,
+    "unit": "px"
+   },
+   "$description": "Large desktops, from here."
+  }
+ },
+ "text": {
+  "display": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   }
+  },
+  "title-1": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   }
+  },
+  "title-2": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   }
+  },
+  "title-3": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   }
+  },
+  "topic": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  },
+  "lead": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  },
+  "body-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 17,
+    "unit": "px"
+   }
+  },
+  "body": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "label": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "small": {
+   "$type": "dimension",
+   "$value": {
+    "value": 14,
+    "unit": "px"
+   }
+  },
+  "tab": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "reading": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  },
+  "reading-note": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "reading-summary": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  },
+  "code": {
+   "$type": "dimension",
+   "$value": {
+    "value": 14,
+    "unit": "px"
+   }
+  }
+ },
+ "font": {
+  "display": {
+   "$type": "fontFamily",
+   "$value": "Bricolage Grotesque"
+  },
+  "ui": {
+   "$type": "fontFamily",
+   "$value": "Public Sans"
+  },
+  "read": {
+   "$type": "fontFamily",
+   "$value": "Literata"
+  },
+  "mono": {
+   "$type": "fontFamily",
+   "$value": "JetBrains Mono"
+  }
+ }
+}

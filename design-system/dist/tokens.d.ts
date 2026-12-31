@@ -1,0 +1,24 @@
+// Made by scripts/build.mjs from the files in tokens/. Change those, not this file.
+export type Mode = "light" | "dark" | "paper" | "contrast-light" | "contrast-dark";
+export type Accent = "blue" | "spirits" | "mediums" | "gospel" | "heaven" | "genesis" | "what-is";
+export type ColorName = "surface" | "surface-soft" | "surface-raised" | "band" | "shelf" | "highlight" | "ink" | "ink-soft" | "on-shelf" | "line" | "line-control" | "accent" | "accent-hover" | "on-accent" | "focus" | "success" | "success-soft" | "warning" | "warning-soft" | "danger" | "danger-soft";
+export type FixedColorName = "cloth-spirits" | "cloth-mediums" | "cloth-gospel" | "cloth-heaven" | "cloth-genesis" | "cloth-what-is" | "gilt" | "scrim";
+export type TypeStyle = { family: string; size: number; sizeWide?: number; lineHeightWide?: number; lineHeight: number; weight: number; italic: boolean };
+export declare const themes: Record<Mode, Record<Accent, Record<ColorName, string>>>;
+export declare const fixed: Record<FixedColorName, string>;
+export declare const space: Record<"2xs" | "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl", number>;
+export declare const rhythm: Record<"paragraph" | "label" | "block" | "heading-above" | "heading-below" | "section" | "page", number>;
+export declare const layout: Record<"gutter-compact" | "gutter-medium" | "gutter-expanded" | "gutter-wide" | "section-compact" | "section-medium" | "section-expanded" | "section-wide" | "block-compact" | "block-medium" | "block-expanded" | "block-wide" | "stack-compact" | "stack-medium" | "stack-expanded" | "stack-wide" | "paragraph-compact" | "paragraph-medium" | "paragraph-expanded" | "paragraph-wide" | "heading-above-compact" | "heading-above-medium" | "heading-above-expanded" | "heading-above-wide" | "heading-below-compact" | "heading-below-medium" | "heading-below-expanded" | "heading-below-wide" | "page-compact" | "page-medium" | "page-expanded" | "page-wide" | "measure-compact" | "measure-medium" | "measure-expanded" | "measure-wide" | "content-max-expanded" | "content-max-wide", number>;
+export declare const radius: Record<"xs" | "sm" | "control" | "container" | "lg" | "xl" | "shell" | "pill", number>;
+export declare const size: Record<"target" | "control" | "control-xs" | "control-sm" | "control-lg" | "control-xl" | "row-min" | "row" | "icon" | "icon-lg" | "measure" | "measure-sm" | "container-sm" | "container-md" | "container-lg" | "container-xl" | "page" | "border" | "border-control" | "focus", number>;
+export declare const compact: Record<"control" | "control-lg" | "row", number>;
+export declare const duration: Record<"instant" | "fast" | "base" | "slow" | "deck" | "slower", number>;
+export declare const layer: Record<"base" | "app" | "dropdown" | "sticky" | "overlay" | "modal" | "popover" | "tooltip" | "max", number>;
+export declare const opacity: Record<"0" | "5" | "10" | "20" | "25" | "30" | "40" | "50" | "60" | "70" | "75" | "80" | "90" | "100" | "disabled" | "overlay", number>;
+export declare const breakpoint: Record<"compact" | "medium" | "expanded" | "wide", number>;
+export declare const weight: Record<"regular" | "medium" | "semibold" | "bold" | "extrabold" | "control" | "control-selected", number>;
+export declare const tracking: Record<"tighter" | "tight" | "normal" | "wide" | "wider" | "widest", number>;
+export declare const ease: Record<"standard" | "linear" | "in" | "out" | "in-out" | "emphasized", number[]>;
+export declare const type: Record<"display" | "title-1" | "title-2" | "title-3" | "topic" | "lead" | "body-lg" | "body" | "label" | "small" | "tab" | "reading" | "reading-note" | "reading-summary" | "code", TypeStyle>;
+export declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;
+export declare function modeFor(dark: boolean, highContrast?: boolean): Mode;

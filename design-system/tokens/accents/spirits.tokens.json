@@ -1,0 +1,60 @@
+{
+  "$description": "The Spirits' Book cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Garnet"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.garnet.600}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.garnet.700}"
+      },
+      "focus": {
+        "$value": "{primitive.garnet.600}"
+      },
+      "band": {
+        "$value": "{primitive.garnet.50}"
+      },
+      "highlight": {
+        "$value": "{primitive.garnet.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.garnet.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.garnet.600}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.garnet.200}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.garnet.100}"
+      },
+      "focus": {
+        "$value": "{primitive.garnet.200}"
+      },
+      "band": {
+        "$value": "{primitive.garnet.650}"
+      },
+      "highlight": {
+        "$value": "{primitive.garnet.650}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.garnet.750}"
+      },
+      "shelf": {
+        "$value": "{primitive.garnet.800}"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$description": "The Mediums' Book cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Navy"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.navy.600}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.navy.700}"
+      },
+      "focus": {
+        "$value": "{primitive.navy.600}"
+      },
+      "band": {
+        "$value": "{primitive.navy.50}"
+      },
+      "highlight": {
+        "$value": "{primitive.navy.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.navy.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.navy.600}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.navy.200}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.navy.100}"
+      },
+      "focus": {
+        "$value": "{primitive.navy.200}"
+      },
+      "band": {
+        "$value": "{primitive.navy.650}"
+      },
+      "highlight": {
+        "$value": "{primitive.navy.650}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.navy.750}"
+      },
+      "shelf": {
+        "$value": "{primitive.navy.800}"
+      }
+    }
+  }
+}

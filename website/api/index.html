@@ -5,25 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kardec API for developers</title>
 <meta name="description" content="A free, read-only API with six books by Allan Kardec, passage by passage, from the original French editions.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Old+Standard+TT:wght@400;700&display=swap">
+<script src="../design/theme.js"></script>
+<link rel="stylesheet" href="../design/fonts.css">
+<link rel="stylesheet" href="../design/kardec.css">
 <link rel="stylesheet" href="../style.css">
-<style>
-.docs{width:100%}.docs h2{margin:40px 0 10px}.docs h3{margin:26px 0 6px}
-.docs code{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--rose2);padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}
-.docs pre{background:var(--rose2);padding:14px 16px;border-radius:4px;overflow-x:auto}.docs pre code{background:none;padding:0;overflow-wrap:normal}
-.docs table{width:100%;min-width:0}.docs td code{overflow-wrap:break-word}.docs td:first-child{min-width:104px}
-</style>
 </head>
-<body>
-<header class="top"><a class="brand" href="../">Kardec</a><nav><a href="../">Books</a><a href="./" aria-current="page">API</a></nav></header>
-<main class="read docs">
-<h1>Kardec API</h1>
+<body class="k-page">
+<header class="k-topbar"><a class="k-name" href="../">Kardec</a><nav><a href="../">Books</a><a href="./" aria-current="page">API</a></nav></header>
+<main class="k-column prose">
+<h1 class="k-title-1">Kardec API</h1>
 <p>Use six books by Allan Kardec in your own app. The API is free and read-only. It needs no account and no key, and it answers in JSON. Web pages on any site can call it.</p>
 <p>The text is the original French, from editions printed while Kardec was alive. Translations are being added, and each passage says who has checked it.</p>
 
 <h2>Try it</h2>
 <p>Every address starts with <code>https://kardec.dev/api/v1/</code>. This gets the first chapter of <i>Le Livre des Esprits</i> and prints item 1:</p>
-<pre><code>const api = 'https://kardec.dev/api/v1/';
+<pre tabindex="0" role="region" aria-label="Code example"><code>const api = 'https://kardec.dev/api/v1/';
 const chapter = await (await fetch(api + 'chapters/spirits-livre-1-chapitre-01.json')).json();
 const item = chapter.passages.find(p =&gt; p.number === 1);
 console.log(item.text);</code></pre>
@@ -82,6 +78,6 @@ console.log(item.text);</code></pre>
 </ul>
 <p>Found an error, or want to review a translation? <a href="https://github.com/mpaiva/kardec-original-texts/issues">Open an issue on GitHub</a>.</p>
 </main>
-<footer><p>Independent and open source. Not affiliated with any Spiritist organization.</p></footer>
+<footer class="k-footer"><p>Independent and open source. Not affiliated with any Spiritist organization.</p></footer>
 </body>
 </html>

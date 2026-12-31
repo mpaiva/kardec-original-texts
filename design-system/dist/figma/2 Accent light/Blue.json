@@ -1,0 +1,100 @@
+{
+ "accent": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0824,
+    0.3961,
+    0.7529
+   ],
+   "alpha": 1,
+   "hex": "#1565c0"
+  },
+  "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
+ },
+ "accent-hover": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0667,
+    0.3216,
+    0.6118
+   ],
+   "alpha": 1,
+   "hex": "#11529c"
+  },
+  "$description": "The main button while the pointer is over it or it is pressed."
+ },
+ "focus": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0824,
+    0.3961,
+    0.7529
+   ],
+   "alpha": 1,
+   "hex": "#1565c0"
+  },
+  "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
+ },
+ "band": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.9176,
+    0.9451,
+    0.9765
+   ],
+   "alpha": 1,
+   "hex": "#eaf1f9"
+  },
+  "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
+ },
+ "highlight": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.7765,
+    0.8549,
+    0.9412
+   ],
+   "alpha": 1,
+   "hex": "#c6daf0"
+  },
+  "$description": "Behind the words a search found. Text on it: ink."
+ },
+ "surface-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.9176,
+    0.9451,
+    0.9765
+   ],
+   "alpha": 1,
+   "hex": "#eaf1f9"
+  },
+  "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
+ },
+ "shelf": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0471,
+    0.2471,
+    0.4706
+   ],
+   "alpha": 1,
+   "hex": "#0c3f78"
+  },
+  "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
+ }
+}

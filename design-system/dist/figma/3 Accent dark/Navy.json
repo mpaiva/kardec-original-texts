@@ -1,0 +1,100 @@
+{
+ "accent": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.6627,
+    0.7686,
+    0.9608
+   ],
+   "alpha": 1,
+   "hex": "#a9c4f5"
+  },
+  "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
+ },
+ "accent-hover": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.8118,
+    0.8706,
+    0.9804
+   ],
+   "alpha": 1,
+   "hex": "#cfdefa"
+  },
+  "$description": "The main button while the pointer is over it or it is pressed."
+ },
+ "focus": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.6627,
+    0.7686,
+    0.9608
+   ],
+   "alpha": 1,
+   "hex": "#a9c4f5"
+  },
+  "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
+ },
+ "band": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.1216,
+    0.2078,
+    0.3765
+   ],
+   "alpha": 1,
+   "hex": "#1f3560"
+  },
+  "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
+ },
+ "highlight": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.1216,
+    0.2078,
+    0.3765
+   ],
+   "alpha": 1,
+   "hex": "#1f3560"
+  },
+  "$description": "Behind the words a search found. Text on it: ink."
+ },
+ "surface-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.102,
+    0.1451,
+    0.251
+   ],
+   "alpha": 1,
+   "hex": "#1a2540"
+  },
+  "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
+ },
+ "shelf": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0549,
+    0.102,
+    0.2
+   ],
+   "alpha": 1,
+   "hex": "#0e1a33"
+  },
+  "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
+ }
+}

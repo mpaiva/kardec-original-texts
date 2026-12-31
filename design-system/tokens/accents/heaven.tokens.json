@@ -1,0 +1,60 @@
+{
+  "$description": "Heaven and Hell cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Violet"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.violet.650}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.violet.700}"
+      },
+      "focus": {
+        "$value": "{primitive.violet.650}"
+      },
+      "band": {
+        "$value": "{primitive.violet.50}"
+      },
+      "highlight": {
+        "$value": "{primitive.violet.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.violet.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.violet.650}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.violet.200}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.violet.100}"
+      },
+      "focus": {
+        "$value": "{primitive.violet.200}"
+      },
+      "band": {
+        "$value": "{primitive.violet.660}"
+      },
+      "highlight": {
+        "$value": "{primitive.violet.660}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.violet.750}"
+      },
+      "shelf": {
+        "$value": "{primitive.violet.800}"
+      }
+    }
+  }
+}

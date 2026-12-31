@@ -1,0 +1,100 @@
+{
+ "accent": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.8118,
+    0.7922,
+    0.8745
+   ],
+   "alpha": 1,
+   "hex": "#cfcadf"
+  },
+  "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
+ },
+ "accent-hover": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.8941,
+    0.8824,
+    0.9333
+   ],
+   "alpha": 1,
+   "hex": "#e4e1ee"
+  },
+  "$description": "The main button while the pointer is over it or it is pressed."
+ },
+ "focus": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.8118,
+    0.7922,
+    0.8745
+   ],
+   "alpha": 1,
+   "hex": "#cfcadf"
+  },
+  "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
+ },
+ "band": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.2275,
+    0.2118,
+    0.2824
+   ],
+   "alpha": 1,
+   "hex": "#3a3648"
+  },
+  "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
+ },
+ "highlight": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.2275,
+    0.2118,
+    0.2824
+   ],
+   "alpha": 1,
+   "hex": "#3a3648"
+  },
+  "$description": "Behind the words a search found. Text on it: ink."
+ },
+ "surface-soft": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.149,
+    0.1373,
+    0.1765
+   ],
+   "alpha": 1,
+   "hex": "#26232d"
+  },
+  "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
+ },
+ "shelf": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.0588,
+    0.0549,
+    0.0784
+   ],
+   "alpha": 1,
+   "hex": "#0f0e14"
+  },
+  "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
+ }
+}

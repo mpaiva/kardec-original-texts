@@ -7,3 +7,4 @@ __pycache__/
 # Made by the website build
 /website/site/data/
 /website/site/api/
+/website/site/design/

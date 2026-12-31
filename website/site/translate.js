@@ -25,7 +25,7 @@ const Tr = {
     while (this.busy < 2 && this.queue.length && !this.stopped) {
       const batch = []; let n = 0;
       while (this.queue.length && batch.length < 14 && (!n || n + this.queue[0].text.length < 4500)) { const u = this.queue.shift(); batch.push(u); n += u.text.length; }
-      this.busy++; this.run(batch).catch(e => { if (!this.stopped) { this.stopped = true; const s = document.getElementById('trline'); s?.replaceChildren((e?.code === 'rate_limited' ? ui().trlimit : ui().trfail) + ' ', el('button', { on: { click: () => render() } }, ui().retry)); } }).finally(() => { batch.forEach(u => u.host.classList.remove('pending')); this.busy--; this.pump(); });
+      this.busy++; this.run(batch).catch(e => { if (!this.stopped) { this.stopped = true; const s = document.getElementById('trline'); s?.replaceChildren((e?.code === 'rate_limited' ? ui().trlimit : ui().trfail) + ' ', el('button', { className: 'k-button', on: { click: () => render() } }, ui().retry)); } }).finally(() => { batch.forEach(u => u.host.classList.remove('pending')); this.busy--; this.pump(); });
     }
   },
   async run(batch) {

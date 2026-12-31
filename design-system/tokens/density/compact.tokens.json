@@ -1,0 +1,24 @@
+{
+  "$description": "For dense tools used with a mouse, such as an editor for translations. Do not use it on phones.",
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "control-lg": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "row": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    }
+  }
+}
