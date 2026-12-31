@@ -26,5 +26,7 @@ for (const f of readdirSync(root + 'components').filter(f => f.endsWith('.md')))
   for (const m of t.matchAll(/class="([^"]*)"/g)) for (const c of m[1].split(/\s+/).filter(c => c.startsWith('k-') && !c.startsWith('k-icon-'))) if (!new RegExp('\\.' + c + '(?![\\w-])').test(css)) bad.push(`${f} uses the class ${c}, which does not exist`);
   for (const m of t.matchAll(/k-icon-(?!lg\b)([\w-]+)/g)) if (!JSON.parse(readFileSync(root + 'icons/icons.json', 'utf8'))[m[1]]) bad.push(`${f} uses the icon ${m[1]}, which does not exist`);
 }
+const step = t => t.value.value % 4 && bad.push(`${t.css} is not on the 4 px grid`);
+for (const g of ['space', 'rhythm', 'layout']) groups[g].forEach(step);
 if (bad.length) { console.log(bad.join('\n') + `\n${bad.length} problems.`); process.exit(1); }
 console.log(`${n} color pairs pass. The lowest text contrast is ${low.toFixed(2)} to 1.`);

@@ -1,0 +1,8 @@
+{
+  "$description": "The house accent, #1565C0.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Blue"
+    }
+  }
+}

@@ -14,5 +14,5 @@ You provide a visible or hidden label, an example of what to write, and three sh
 
 ```html
 <form class="k-ask" onsubmit="return false"><label class="k-hidden" for="q1">Ask or search in your own words</label><input id="q1" class="k-input" placeholder="Ask or search in your own words"><button class="k-button k-button-main">Ask</button></form>
-<ul class="k-row" style="margin-top:var(--space-3)"><li><button class="k-chip">What happens to the soul after death?</button></li><li><button class="k-chip">Why do we suffer?</button></li></ul>
+<ul class="k-row" style="margin-top:var(--space-sm)"><li><button class="k-chip">What happens to the soul after death?</button></li><li><button class="k-chip">Why do we suffer?</button></li></ul>
 ```

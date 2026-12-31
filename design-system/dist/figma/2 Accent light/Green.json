@@ -46,12 +46,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.702,
-    0.851,
-    0.7882
+    0.8902,
+    0.949,
+    0.9255
    ],
    "alpha": 1,
-   "hex": "#b3d9c9"
+   "hex": "#e3f2ec"
   },
   "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
  },

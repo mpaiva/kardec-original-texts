@@ -22,9 +22,9 @@ const colors = (node, from) => Object.fromEntries(flat(node).map(t => [t.path.at
 export const base = read('base.tokens.json');
 export const raw = primList.map(t => ({ name: t.path.slice(1).join('-'), hex: hex(t.value) }));
 export const fixed = colors(base.color, 'base'); // book cloths, gilt and scrim
-export const groups = Object.fromEntries(['space', 'radius', 'size', 'duration', 'ease', 'layer', 'breakpoint', 'font', 'type', 'shadow'].map(g => [g, flat(base[g]).map(t => ({ ...t, name: t.path.at(-1), css: g + '-' + t.path.at(-1) }))]));
+export const groups = Object.fromEntries(['space', 'rhythm', 'layout', 'radius', 'size', 'duration', 'ease', 'layer', 'opacity', 'breakpoint', 'font', 'weight', 'tracking', 'type', 'shadow'].map(g => [g, flat(base[g]).map(t => ({ ...t, name: t.path.at(-1), css: g + '-' + t.path.at(-1) }))]));
 export const modes = inOrder(list('modes'), ['light', 'dark', 'paper', 'contrast-light', 'contrast-dark']).map(id => { const f = read(`modes/${id}.tokens.json`); return { id, name: f.$extensions[META].name, about: f.$description, colors: colors(f.color, id), dark: id.endsWith('dark'), contrast: id.startsWith('contrast') }; });
-export const accents = inOrder(list('accents'), ['plum', 'spirits', 'mediums', 'gospel', 'heaven', 'genesis', 'what-is']).map(id => { const f = read(`accents/${id}.tokens.json`); return { id, name: f.$extensions[META].name, about: f.$description, light: f.light ? colors(f.light.color, id) : {}, dark: f.dark ? colors(f.dark.color, id) : {} }; });
+export const accents = inOrder(list('accents'), ['blue', 'spirits', 'mediums', 'gospel', 'heaven', 'genesis', 'what-is']).map(id => { const f = read(`accents/${id}.tokens.json`); return { id, name: f.$extensions[META].name, about: f.$description, light: f.light ? colors(f.light.color, id) : {}, dark: f.dark ? colors(f.dark.color, id) : {} }; });
 export const densities = list('density').map(id => ({ id, about: read(`density/${id}.tokens.json`).$description, tokens: flat(read(`density/${id}.tokens.json`)).map(t => ({ ...t, css: t.path.join('-') })) }));
 
 // The one rule for mixing. High contrast ignores accents. Paper keeps its own warm quiet areas.

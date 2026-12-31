@@ -18,12 +18,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.9843,
-    0.902,
-    0.8902
+    0.9176,
+    0.9451,
+    0.9765
    ],
    "alpha": 1,
-   "hex": "#fbe6e3"
+   "hex": "#eaf1f9"
   },
   "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
  },
@@ -46,12 +46,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.9529,
-    0.7255,
-    0.7098
+    0.9176,
+    0.9451,
+    0.9765
    ],
    "alpha": 1,
-   "hex": "#f3b9b5"
+   "hex": "#eaf1f9"
   },
   "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
  },
@@ -60,12 +60,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.549,
-    0.2314,
-    0.3216
+    0.0471,
+    0.2471,
+    0.4706
    ],
    "alpha": 1,
-   "hex": "#8c3b52"
+   "hex": "#0c3f78"
   },
   "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
  },
@@ -74,12 +74,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.9529,
-    0.7255,
-    0.7098
+    0.7765,
+    0.8549,
+    0.9412
    ],
    "alpha": 1,
-   "hex": "#f3b9b5"
+   "hex": "#c6daf0"
   },
   "$description": "Behind the words a search found. Text on it: ink."
  },
@@ -88,12 +88,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.1647,
-    0.0706,
-    0.1882
+    0.0588,
+    0.0667,
+    0.0667
    ],
    "alpha": 1,
-   "hex": "#2a1230"
+   "hex": "#0f1111"
   },
   "$description": "Main text and headings, on surface, surface-soft, surface-raised, band and highlight."
  },
@@ -102,12 +102,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.4196,
-    0.3333,
-    0.4392
+    0.2275,
+    0.2471,
+    0.2784
    ],
    "alpha": 1,
-   "hex": "#6b5570"
+   "hex": "#3a3f47"
   },
   "$description": "Second-level text: notes, editions, captions and placeholders. On surface, surface-soft and surface-raised, not on band."
  },
@@ -130,12 +130,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.902,
     0.8353,
-    0.8627
+    0.851,
+    0.851
    ],
    "alpha": 1,
-   "hex": "#e6d5dc"
+   "hex": "#d5d9d9"
   },
   "$description": "Thin divider between rows. Decoration only: never the only sign that something is a control."
  },
@@ -144,12 +144,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.1647,
-    0.0706,
-    0.1882
+    0.5294,
+    0.5294,
+    0.5176
    ],
    "alpha": 1,
-   "hex": "#2a1230"
+   "hex": "#878784"
   },
   "$description": "Border of fields and outline buttons. At least 3:1 on surface, surface-soft and band."
  },
@@ -158,12 +158,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.4157,
-    0.1216,
-    0.4784
+    0.0824,
+    0.3961,
+    0.7529
    ],
    "alpha": 1,
-   "hex": "#6a1f7a"
+   "hex": "#1565c0"
   },
   "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
  },
@@ -172,12 +172,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.3098,
-    0.0745,
-    0.3765
+    0.0667,
+    0.3216,
+    0.6118
    ],
    "alpha": 1,
-   "hex": "#4f1360"
+   "hex": "#11529c"
   },
   "$description": "The main button while the pointer is over it or it is pressed."
  },
@@ -200,12 +200,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.4157,
-    0.1216,
-    0.4784
+    0.0824,
+    0.3961,
+    0.7529
    ],
    "alpha": 1,
-   "hex": "#6a1f7a"
+   "hex": "#1565c0"
   },
   "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
  },
@@ -214,12 +214,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.1137,
-    0.4196,
-    0.2627
+    0.0627,
+    0.3294,
+    0.1686
    ],
    "alpha": 1,
-   "hex": "#1d6b43"
+   "hex": "#10542b"
   },
   "$description": "Checked and confirmed: a quote that matches the book. Always with an icon and words. On surface, surface-soft and success-soft."
  },
@@ -228,12 +228,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.8863,
-    0.9529,
-    0.9137
+    0.9176,
+    0.9569,
+    0.9333
    ],
    "alpha": 1,
-   "hex": "#e2f3e9"
+   "hex": "#eaf4ee"
   },
   "$description": "Background of a success message. Text on it: ink, success."
  },
@@ -242,12 +242,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.4784,
-    0.2902,
+    0.3451,
+    0.1961,
     0
    ],
    "alpha": 1,
-   "hex": "#7a4a00"
+   "hex": "#583200"
   },
   "$description": "Needs care: an AI translation nobody has checked. Always with an icon and words. On surface, surface-soft and warning-soft."
  },
@@ -256,12 +256,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.9922,
-    0.9412,
-    0.8353
+    0.9804,
+    0.9529,
+    0.9098
    ],
    "alpha": 1,
-   "hex": "#fdf0d5"
+   "hex": "#faf3e8"
   },
   "$description": "Background of a warning message. Text on it: ink, warning."
  },
@@ -270,12 +270,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.6392,
-    0.0941,
-    0.1843
+    0.5765,
+    0.1176,
+    0.0941
    ],
    "alpha": 1,
-   "hex": "#a3182f"
+   "hex": "#931e18"
   },
   "$description": "Something failed or will be removed. Always with an icon and words. On surface, surface-soft and danger-soft."
  },
@@ -284,12 +284,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.9922,
-    0.9059,
-    0.9176
+    0.9725,
+    0.9216,
+    0.9216
    ],
    "alpha": 1,
-   "hex": "#fde7ea"
+   "hex": "#f8ebeb"
   },
   "$description": "Background of an error message. Text on it: ink, danger."
  }

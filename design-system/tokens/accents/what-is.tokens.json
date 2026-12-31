@@ -18,7 +18,7 @@
         "$value": "{primitive.slate.650}"
       },
       "band": {
-        "$value": "{primitive.slate.150}"
+        "$value": "{primitive.slate.50}"
       },
       "highlight": {
         "$value": "{primitive.slate.150}"

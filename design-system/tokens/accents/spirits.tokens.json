@@ -18,7 +18,7 @@
         "$value": "{primitive.garnet.600}"
       },
       "band": {
-        "$value": "{primitive.garnet.150}"
+        "$value": "{primitive.garnet.50}"
       },
       "highlight": {
         "$value": "{primitive.garnet.150}"

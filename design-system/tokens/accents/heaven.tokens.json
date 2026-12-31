@@ -18,7 +18,7 @@
         "$value": "{primitive.violet.650}"
       },
       "band": {
-        "$value": "{primitive.violet.150}"
+        "$value": "{primitive.violet.50}"
       },
       "highlight": {
         "$value": "{primitive.violet.150}"

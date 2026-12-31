@@ -2,32 +2,32 @@
   "$description": "The Mediums' Book cloth.",
   "$extensions": {
     "dev.kardec": {
-      "name": "Blue"
+      "name": "Navy"
     }
   },
   "light": {
     "color": {
       "$type": "color",
       "accent": {
-        "$value": "{primitive.blue.600}"
+        "$value": "{primitive.navy.600}"
       },
       "accent-hover": {
-        "$value": "{primitive.blue.700}"
+        "$value": "{primitive.navy.700}"
       },
       "focus": {
-        "$value": "{primitive.blue.600}"
+        "$value": "{primitive.navy.600}"
       },
       "band": {
-        "$value": "{primitive.blue.150}"
+        "$value": "{primitive.navy.50}"
       },
       "highlight": {
-        "$value": "{primitive.blue.150}"
+        "$value": "{primitive.navy.150}"
       },
       "surface-soft": {
-        "$value": "{primitive.blue.50}"
+        "$value": "{primitive.navy.50}"
       },
       "shelf": {
-        "$value": "{primitive.blue.600}"
+        "$value": "{primitive.navy.600}"
       }
     }
   },
@@ -35,25 +35,25 @@
     "color": {
       "$type": "color",
       "accent": {
-        "$value": "{primitive.blue.200}"
+        "$value": "{primitive.navy.200}"
       },
       "accent-hover": {
-        "$value": "{primitive.blue.100}"
+        "$value": "{primitive.navy.100}"
       },
       "focus": {
-        "$value": "{primitive.blue.200}"
+        "$value": "{primitive.navy.200}"
       },
       "band": {
-        "$value": "{primitive.blue.650}"
+        "$value": "{primitive.navy.650}"
       },
       "highlight": {
-        "$value": "{primitive.blue.650}"
+        "$value": "{primitive.navy.650}"
       },
       "surface-soft": {
-        "$value": "{primitive.blue.750}"
+        "$value": "{primitive.navy.750}"
       },
       "shelf": {
-        "$value": "{primitive.blue.800}"
+        "$value": "{primitive.navy.800}"
       }
     }
   }

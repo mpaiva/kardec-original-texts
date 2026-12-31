@@ -1,6 +1,6 @@
 # Kardec design system
 
-Colors, type, spacing, icons and components for reading apps built on Allan Kardec's original texts. It starts from the look of [kardec.dev](https://kardec.dev) and is made to stretch: new apps, phones and new looks share one source.
+Colors, type, spacing, icons and components for reading apps built on Allan Kardec's original texts. Its values start from the Last Call Gifts design tokens, with white pages and a blue accent. It is made to stretch: new apps, phones and new looks share one source.
 
 - **Tokens in one place.** Every value is in `tokens/`, in the [Design Tokens format](https://www.designtokens.org/tr/2025.10/). One command turns them into CSS, JavaScript, Swift, Kotlin, Tailwind and Figma files.
 - **5 modes, 7 accents, 2 densities.** They mix freely, and every mix is checked for contrast.
@@ -44,6 +44,17 @@ A new mode works the same way, with a file in `tokens/modes/` that gives every c
 
 Edit `components.css` and the page in `components/`. Use tokens only. The check stops on a raw color, a token that does not exist or a class with no style.
 
+## Where the values come from
+
+| From Last Call Gifts | For Kardec only |
+| --- | --- |
+| `space`, `rhythm`, `layout`, `radius`, `duration`, `ease`, `layer`, `opacity`, `breakpoint`, `weight`, `tracking`, the shadows `xs` to `xl` | `shadow-book` |
+| Type sizes with their line heights, Bricolage Grotesque, Public Sans, JetBrains Mono | Literata for book text and covers |
+| The color ramps `blue` to `red`, `edge`, `outline`, and the message colors | The colors of the six book covers, and the accents made from them |
+| Control heights, the 44 px target, page and column widths | Icon sizes, focus ring, row padding |
+
+Last Call Gifts has no dark or high contrast mode, so those are made from the two ends of the same ramps. Its yellow buy button is left out: nothing is for sale here, so the main button is blue.
+
 ## Checks
 
 You need Node.js and nothing else. GitHub runs both checks when these files change.
@@ -53,4 +64,4 @@ You need Node.js and nothing else. GitHub runs both checks when these files chan
 
 ## Licenses
 
-The code is MIT. The fonts Figtree, Literata and Old Standard TT are under the SIL Open Font License. The icons are from Lucide, under the ISC license. The license files are in `fonts/` and `icons/`.
+The code is MIT. The fonts Bricolage Grotesque, Public Sans, Literata and JetBrains Mono are under the SIL Open Font License. The icons are from Lucide, under the ISC license. The license files are in `fonts/` and `icons/`.

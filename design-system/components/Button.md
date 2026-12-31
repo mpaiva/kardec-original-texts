@@ -14,5 +14,5 @@ You provide the words, and an icon if it helps. Say what happens: "Read in Frenc
 
 ```html
 <div class="k-row"><button class="k-button k-button-main">Ask</button><button class="k-button">Read in French</button><button class="k-button k-button-quiet"><span class="k-icon k-icon-copy"></span>Copy</button><button class="k-button k-button-danger">Delete my notes</button><button class="k-button" disabled>Next</button><button class="k-button k-button-round" aria-label="Search"><span class="k-icon k-icon-lg k-icon-search"></span></button></div>
-<div class="k-row" style="margin-top:var(--space-3)" lang="pt"><button class="k-button k-button-main">Perguntar</button><button class="k-button">Copiar pergunta e trechos</button></div>
+<div class="k-row" style="margin-top:var(--space-sm)" lang="pt"><button class="k-button k-button-main">Perguntar</button><button class="k-button">Copiar pergunta e trechos</button></div>
 ```

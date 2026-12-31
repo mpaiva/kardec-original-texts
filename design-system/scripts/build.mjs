@@ -12,10 +12,10 @@ const block = (sel, rows) => `${sel} {\n${rows.map(r => '  ' + r).join('\n')}\n}
 const vars = o => Object.entries(o).map(([k, v]) => `--${k}: ${v};`);
 const shadow = v => v.map(s => `${px(s.offsetX)} ${px(s.offsetY)} ${px(s.blur)} ${px(s.spread)} ${hex(s.color)}`).join(', ');
 const fontOf = t => t.value.fontFamily.slice(6, -1), quote = f => f.includes(' ') ? `"${f}"` : f;
-const typeVar = (t, size) => `--type-${t.name}: ${t.extra.style ? t.extra.style + ' ' : ''}${t.value.fontWeight} ${rem(size)}/${t.value.lineHeight} var(--font-${fontOf(t)});`;
+const typeVar = (t, size, line = t.value.lineHeight) => `--type-${t.name}: ${t.extra.style ? t.extra.style + ' ' : ''}${t.value.fontWeight} ${rem(size)}/${line} var(--font-${fontOf(t)});`;
 
 /* CSS */
-const cssValue = { space: t => px(t.value), radius: t => px(t.value), size: t => px(t.value), breakpoint: t => px(t.value), duration: t => t.value.value + 's', ease: t => `cubic-bezier(${t.value})`, layer: t => t.value, font: t => t.value.map(quote).join(', '), shadow: t => shadow(t.value) };
+const cssValue = { space: t => px(t.value), rhythm: t => px(t.value), layout: t => px(t.value), opacity: t => t.value, weight: t => t.value, tracking: t => px(t.value), radius: t => px(t.value), size: t => px(t.value), breakpoint: t => px(t.value), duration: t => t.value.value + 's', ease: t => `cubic-bezier(${t.value})`, layer: t => t.value, font: t => t.value.map(quote).join(', '), shadow: t => shadow(t.value) };
 const everywhere = Object.entries(cssValue).filter(([g]) => g !== 'breakpoint').flatMap(([g, f]) => groups[g].map(t => `--${t.css}: ${f(t)};`));
 const scheme = m => 'color-scheme: ' + (m.dark ? 'dark' : 'light') + ';';
 const modeRows = m => [scheme(m), ...vars(mix(m, accents[0]))];
@@ -32,7 +32,7 @@ const accentCss = accents.map(a => [
   block(`[data-accent="${a.id}"]`, accentRows(M.light, a)),
   ...modes.filter(m => m.id !== 'light').map(m => block(`[data-theme="${m.id}"][data-accent="${a.id}"], [data-theme="${m.id}"] [data-accent="${a.id}"]:not([data-theme])`, accentRows(m, a))),
   ...auto.map(([q, id]) => `@media ${q} {\n${indent(block(`:root[data-accent="${a.id}"]:not([data-theme]), :root:not([data-theme]) [data-accent="${a.id}"]:not([data-theme])`, accentRows(M[id], a)))}}\n`)].join('')).join('');
-const typeCss = block(TYPE, groups.type.map(t => typeVar(t, t.value.fontSize.value))) + `@media (min-width: ${px(groups.breakpoint.find(t => t.name === 'md').value)}) {\n${indent(block(TYPE, groups.type.filter(t => t.extra.wide).map(t => typeVar(t, t.extra.wide))))}}\n`;
+const typeCss = block(TYPE, groups.type.map(t => typeVar(t, t.value.fontSize.value))) + `@media (min-width: ${px(groups.breakpoint.find(t => t.name === 'medium').value)}) {\n${indent(block(TYPE, groups.type.filter(t => t.extra.wide).map(t => typeVar(t, t.extra.wide, t.extra.wideLine))))}}\n`;
 const densityCss = densities.map(d => block(`[data-density="${d.id}"]`, d.tokens.map(t => `--${t.css}: ${px(t.value)};`))).join('');
 const fixedCss = block(':root', [...vars(Object.fromEntries(Object.values(fixed).map(t => [t.name, t.hex]))), ...everywhere, '--reading-scale: 1;']);
 const head = `/* Kardec design tokens. ${NOTE} */\n`;
@@ -43,17 +43,17 @@ const svg = body => `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'
 export const iconCss = Object.entries(icons).map(([n, body]) => `.k-icon-${n} { --icon: url("data:image/svg+xml,${encodeURIComponent(svg(body.replace(/"/g, "'"))).replace(/%20/g, ' ').replace(/%3D/g, '=').replace(/%3A/g, ':').replace(/%2F/g, '/').replace(/'/g, '%27')}"); }`).join('\n') + '\n';
 out['kardec.css'] = out['tokens.css'] + components + '/* Icons: Lucide, ISC license. */\n' + iconCss;
 for (const [n, body] of Object.entries(icons)) out[`icons/${n}.svg`] = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>\n`;
-out['tailwind.css'] = `/* ${NOTE} For Tailwind 4: import tokens.css, then this. */\n` + block('@theme inline', [...[...Object.keys(M.light.colors), ...Object.keys(fixed)].map(k => `--color-${k}: var(--${k});`), ...groups.font.map(t => `--font-${t.name}: var(--font-${t.name});`), ...groups.radius.map(t => `--radius-${t.name}: var(--radius-${t.name});`), ...groups.type.map(t => `--text-${t.name}: ${rem(t.value.fontSize.value)};`)]);
+out['tailwind.css'] = `/* ${NOTE} For Tailwind 4: import tokens.css, then this. */\n` + block('@theme inline', [...[...Object.keys(M.light.colors), ...Object.keys(fixed)].map(k => `--color-${k}: var(--${k});`), ...groups.font.map(t => `--font-${t.name}: var(--font-${t.name});`), ...groups.radius.map(t => `--radius-${t.name}: var(--radius-${t.name});`), ...groups.space.map(t => `--spacing-${t.name}: var(--space-${t.name});`), ...groups.shadow.map(t => `--shadow-${t.name}: ${shadow(t.value)};`), ...groups.type.map(t => `--text-${t.name}: ${rem(t.value.fontSize.value)};`)]);
 
 /* JavaScript, also for React Native: plain numbers, no units */
 const num = g => Object.fromEntries(groups[g].map(t => [t.name, g === 'duration' ? Math.round(t.value.value * 1000) : t.value.value ?? t.value]));
-const typeJs = Object.fromEntries(groups.type.map(t => [t.name, { family: groups.font.find(f => f.name === fontOf(t)).value[0], size: t.value.fontSize.value, ...(t.extra.wide && { sizeWide: t.extra.wide }), lineHeight: t.value.lineHeight, weight: t.value.fontWeight, italic: t.extra.style === 'italic' }]));
+const typeJs = Object.fromEntries(groups.type.map(t => [t.name, { family: groups.font.find(f => f.name === fontOf(t)).value[0], size: t.value.fontSize.value, ...(t.extra.wide && { sizeWide: t.extra.wide, lineHeightWide: t.extra.wideLine }), lineHeight: t.value.lineHeight, weight: t.value.fontWeight, italic: t.extra.style === 'italic' }]));
 const themes = Object.fromEntries(modes.map(m => [m.id, Object.fromEntries(accents.map(a => [a.id, mix(m, a)]))]));
-const js = { themes, fixed: Object.fromEntries(Object.values(fixed).map(t => [t.name, t.hex])), space: num('space'), radius: num('radius'), size: num('size'), compact: Object.fromEntries(densities[0].tokens.map(t => [t.path.at(-1), t.value.value])), duration: num('duration'), ease: num('ease'), layer: num('layer'), breakpoint: num('breakpoint'), type: typeJs };
+const js = { themes, fixed: Object.fromEntries(Object.values(fixed).map(t => [t.name, t.hex])), space: num('space'), rhythm: num('rhythm'), layout: num('layout'), radius: num('radius'), size: num('size'), compact: Object.fromEntries(densities[0].tokens.map(t => [t.path.at(-1), t.value.value])), duration: num('duration'), ease: num('ease'), layer: num('layer'), opacity: num('opacity'), breakpoint: num('breakpoint'), weight: num('weight'), tracking: num('tracking'), type: typeJs };
 out['tokens.json'] = JSON.stringify(js, null, 1) + '\n';
-out['tokens.js'] = `// ${NOTE}\n` + Object.entries(js).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join('') + '/** The colors of one mode with one accent. */\nexport const theme = (mode = "light", accent = "plum") => themes[mode][accent];\n';
+out['tokens.js'] = `// ${NOTE}\n` + Object.entries(js).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join('') + '/** The colors of one mode with one accent. */\nexport const theme = (mode = "light", accent = "blue") => themes[mode][accent];\n';
 const union = a => a.map(x => JSON.stringify(x)).join(' | ');
-out['tokens.d.ts'] = `// ${NOTE}\nexport type Mode = ${union(modes.map(m => m.id))};\nexport type Accent = ${union(accents.map(a => a.id))};\nexport type ColorName = ${union(Object.keys(M.light.colors))};\nexport type FixedColorName = ${union(Object.keys(fixed))};\nexport type TypeStyle = { family: string; size: number; sizeWide?: number; lineHeight: number; weight: number; italic: boolean };\nexport declare const themes: Record<Mode, Record<Accent, Record<ColorName, string>>>;\nexport declare const fixed: Record<FixedColorName, string>;\n` + ['space', 'radius', 'size', 'compact', 'duration', 'layer', 'breakpoint'].map(g => `export declare const ${g}: Record<${union(Object.keys(js[g]))}, number>;\n`).join('') + `export declare const ease: Record<${union(Object.keys(js.ease))}, number[]>;\nexport declare const type: Record<${union(Object.keys(typeJs))}, TypeStyle>;\nexport declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;\n`;
+out['tokens.d.ts'] = `// ${NOTE}\nexport type Mode = ${union(modes.map(m => m.id))};\nexport type Accent = ${union(accents.map(a => a.id))};\nexport type ColorName = ${union(Object.keys(M.light.colors))};\nexport type FixedColorName = ${union(Object.keys(fixed))};\nexport type TypeStyle = { family: string; size: number; sizeWide?: number; lineHeightWide?: number; lineHeight: number; weight: number; italic: boolean };\nexport declare const themes: Record<Mode, Record<Accent, Record<ColorName, string>>>;\nexport declare const fixed: Record<FixedColorName, string>;\n` + ['space', 'rhythm', 'layout', 'radius', 'size', 'compact', 'duration', 'layer', 'opacity', 'breakpoint', 'weight', 'tracking'].map(g => `export declare const ${g}: Record<${union(Object.keys(js[g]))}, number>;\n`).join('') + `export declare const ease: Record<${union(Object.keys(js.ease))}, number[]>;\nexport declare const type: Record<${union(Object.keys(typeJs))}, TypeStyle>;\nexport declare function theme(mode?: Mode, accent?: Accent): Record<ColorName, string>;\n`;
 
 /* iOS and Android */
 const argb = h => '0x' + ((h.slice(7) || 'ff') + h.slice(1, 7)).toUpperCase(), names = Object.keys(M.light.colors), id = n => /^\d/.test(n) ? 's' + n : camel(n);
@@ -77,7 +77,7 @@ ${names.map(n => `    /// ${M.light.colors[n].about}\n    public let ${camel(n)}
 ${names.map((n, i) => `        ${camel(n)} = Color(argb: v[${i}])`).join('\n')}
     }
 
-    public static func colors(_ mode: KardecMode = .light, accent: KardecAccent = .plum) -> KardecColors {
+    public static func colors(_ mode: KardecMode = .light, accent: KardecAccent = .blue) -> KardecColors {
         switch (mode, accent) {
 ${modes.flatMap(m => m.contrast ? [`        case (.${camel(m.id)}, _): return KardecColors([${Object.values(mix(m, accents[0])).map(argb).join(', ')}])`] : accents.map(a => `        case (.${camel(m.id)}, .${camel(a.id)}): return KardecColors([${Object.values(mix(m, a)).map(argb).join(', ')}])`)).join('\n')}
         }
@@ -89,11 +89,11 @@ public enum KardecFixed {
 ${Object.values(fixed).map(t => `    /// ${t.about}\n    public static let ${camel(t.name)} = Color(argb: ${argb(t.hex)})`).join('\n')}
 }
 
-${swiftNum('space', 'KardecSpace')}${swiftNum('radius', 'KardecRadius')}${swiftNum('size', 'KardecSize')}/// Seconds. Skip movement when Reduce Motion is on.
+${swiftNum('space', 'KardecSpace')}${swiftNum('rhythm', 'KardecRhythm')}${swiftNum('layout', 'KardecLayout')}${swiftNum('radius', 'KardecRadius')}${swiftNum('size', 'KardecSize')}/// Seconds. Skip movement when Reduce Motion is on.
 ${swiftNum('duration', 'KardecDuration', 'Double')}/// Sizes grow with the text size the person set on the phone.
 /// Add the font files from fonts/ to the app first.
 public enum KardecType {
-${groups.type.map(t => { const f = typeJs[t.name], rel = { display: 'largeTitle', 'title-1': 'title', 'title-2': 'title2', 'title-3': 'title3', small: 'footnote', tab: 'footnote' }[t.name] || 'body', w = { 400: 'regular', 500: 'medium', 600: 'semibold', 700: 'bold' }[f.weight]; return `    /// ${t.about}\n    public static let ${camel(t.name)} = Font.custom("${f.family}", size: ${f.size}, relativeTo: .${rel}).weight(.${w})${f.italic ? '.italic()' : ''}`; }).join('\n')}
+${groups.type.map(t => { const f = typeJs[t.name], rel = { display: 'largeTitle', 'title-1': 'title', 'title-2': 'title2', 'title-3': 'title3', small: 'footnote', tab: 'footnote' }[t.name] || 'body', w = { 400: 'regular', 500: 'medium', 600: 'semibold', 700: 'bold', 800: 'heavy' }[f.weight]; return `    /// ${t.about}\n    public static let ${camel(t.name)} = Font.custom("${f.family}", size: ${f.size}, relativeTo: .${rel}).weight(.${w})${f.italic ? '.italic()' : ''}`; }).join('\n')}
 }
 
 extension Color {
@@ -127,7 +127,7 @@ ${names.map(n => `    /** ${M.light.colors[n].about} */\n    val ${camel(n)}: Co
 
 private fun colors(vararg v: Long) = KardecColors(${names.map((_, i) => `Color(v[${i}])`).join(', ')})
 
-fun kardecColors(mode: KardecMode = KardecMode.Light, accent: KardecAccent = KardecAccent.Plum): KardecColors = when (mode) {
+fun kardecColors(mode: KardecMode = KardecMode.Light, accent: KardecAccent = KardecAccent.Blue): KardecColors = when (mode) {
 ${modes.map(m => m.contrast ? `    KardecMode.${pascal(m.id)} -> colors(${Object.values(mix(m, accents[0])).map(argb).join(', ')})` : `    KardecMode.${pascal(m.id)} -> when (accent) {\n${accents.map(a => `        KardecAccent.${pascal(a.id)} -> colors(${Object.values(mix(m, a)).map(argb).join(', ')})`).join('\n')}\n    }`).join('\n')}
 }
 
@@ -136,13 +136,13 @@ object KardecFixed {
 ${Object.values(fixed).map(t => `    /** ${t.about} */\n    val ${camel(t.name)} = Color(${argb(t.hex)})`).join('\n')}
 }
 
-${ktNum('space', 'KardecSpace', '.dp')}${ktNum('radius', 'KardecRadius', '.dp')}${ktNum('size', 'KardecSize', '.dp')}/** Milliseconds. Skip movement when the person turned animations off. */
+${ktNum('space', 'KardecSpace', '.dp')}${ktNum('rhythm', 'KardecRhythm', '.dp')}${ktNum('layout', 'KardecLayout', '.dp')}${ktNum('radius', 'KardecRadius', '.dp')}${ktNum('size', 'KardecSize', '.dp')}/** Milliseconds. Skip movement when the person turned animations off. */
 object KardecDuration {
 ${groups.duration.map(t => `    const val ${id(t.name)} = ${Math.round(t.value.value * 1000)}`).join('\n')}
 }
 
-/** Pass the three font families made from the files in fonts/. */
-class KardecType(display: FontFamily, ui: FontFamily, read: FontFamily) {
+/** Pass the font families made from the files in fonts/app/. */
+class KardecType(display: FontFamily, ui: FontFamily, read: FontFamily, mono: FontFamily) {
 ${groups.type.map(t => { const f = typeJs[t.name]; return `    /** ${t.about} */\n    val ${camel(t.name)} = TextStyle(fontFamily = ${fontOf(t)}, fontSize = ${f.size}.sp, lineHeight = ${f.lineHeight}.em, fontWeight = FontWeight.W${f.weight}${f.italic ? ', fontStyle = FontStyle.Italic' : ''})`; }).join('\n')}
 }
 `;
@@ -154,7 +154,7 @@ const about = Object.fromEntries(Object.entries(M.light.colors).map(([k, t]) => 
 for (const m of modes) out[`figma/1 Color/${m.name}.json`] = fig(mix(m, accents[0]), about);
 for (const [n, m] of [['Light', M.light], ['Dark', M.dark]]) for (const a of accents) out[`figma/${n === 'Light' ? 2 : 3} Accent ${n.toLowerCase()}/${a.name}.json`] = fig(Object.fromEntries(accentKeys.map(k => [k, mix(m, a)[k]])), about);
 out['figma/4 Fixed color/Value.json'] = fig(Object.fromEntries([...raw.map(t => [t.name, t.hex]), ...Object.values(fixed).map(t => [t.name, t.hex])]));
-const figSize = compact => JSON.stringify({ ...Object.fromEntries(['space', 'radius', 'size', 'breakpoint'].map(g => [g, Object.fromEntries(groups[g].map(t => [t.name, { $type: 'dimension', $value: compact && densities[0].tokens.find(d => d.css === t.css)?.value || t.value, $description: t.about }]))])), text: Object.fromEntries(groups.type.map(t => [t.name, { $type: 'dimension', $value: t.value.fontSize }])), font: Object.fromEntries(groups.font.map(t => [t.name, { $type: 'fontFamily', $value: t.value[0] }])) }, null, 1) + '\n';
+const figSize = compact => JSON.stringify({ ...Object.fromEntries(['space', 'rhythm', 'layout', 'radius', 'size', 'breakpoint'].map(g => [g, Object.fromEntries(groups[g].map(t => [t.name, { $type: 'dimension', $value: compact && densities[0].tokens.find(d => d.css === t.css)?.value || t.value, $description: t.about }]))])), text: Object.fromEntries(groups.type.map(t => [t.name, { $type: 'dimension', $value: t.value.fontSize }])), font: Object.fromEntries(groups.font.map(t => [t.name, { $type: 'fontFamily', $value: t.value[0] }])) }, null, 1) + '\n';
 out['figma/5 Size and type/Comfortable.json'] = figSize(false); out['figma/5 Size and type/Compact.json'] = figSize(true);
 
 /* A page to look at every part on your own computer */
@@ -168,7 +168,7 @@ out['preview.html'] = `<!DOCTYPE html>
 <title>Kardec design system</title>
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="kardec.css">
-<style>body{margin:0}.part{padding-block:var(--space-8);border-bottom:1px solid var(--line)}.part>.k-body p+p{margin-top:var(--space-2)}.demo{padding:var(--space-4);margin-top:var(--space-4);border:1px solid var(--line)}</style>
+<style>body{margin:0}.part{padding-block:var(--space-xl);border-bottom:1px solid var(--line)}.part>.k-body p+p{margin-top:var(--space-xs)}.demo{padding:var(--space-md);margin-top:var(--space-md);border:1px solid var(--line)}</style>
 </head>
 <body class="k-page">
 <header class="k-topbar"><h1 class="k-title-2">Kardec design system</h1><div class="k-row" style="margin-inline-start:auto">${[['theme', 'Mode', opts(modes, 'Follow the device')], ['accent', 'Accent', opts(accents)], ['density', 'Density', opts(densities, 'Comfortable')]].map(([k, n, o]) => `<label>${n} <select data-k="${k}" style="min-height:44px;background:var(--surface);color:var(--ink)">${o}</select></label>`).join('')}</div></header>

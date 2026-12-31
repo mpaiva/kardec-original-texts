@@ -1,6 +1,6 @@
 # How to use this system
 
-This system is for reading Allan Kardec's books, and for asking about them, on websites, phones and other apps. It keeps the look of kardec.dev: cloth-bound books on a rose shelf, plum ink, and pages that put the words first.
+This system is for reading Allan Kardec's books, and for asking about them, on websites, phones and other apps. Its values start from the Last Call Gifts design tokens: the same spacing, corners, type sizes, shadows, movement and base colors. Here the pages are white and the accent is blue, `#1565C0`.
 
 ## The three ideas
 
@@ -15,7 +15,7 @@ Four settings change the look without touching a component:
 | Setting | Options | Use it for |
 | --- | --- | --- |
 | Mode | Light, Dark, Paper, High contrast light, High contrast dark | What the reader prefers. With none set, the website follows the device. |
-| Accent | Plum, Garnet, Blue, Green, Violet, Amber, Slate | One app, one book or one section. |
+| Accent | Blue, Garnet, Navy, Green, Violet, Amber, Slate | Blue is the house accent. The others are for one app, one book or one section. |
 | Density | Comfortable, Compact | Compact is for desktop tools used with a mouse. |
 | Reading size | 0.85 to 1.5 | The reader's own text size. |
 
@@ -32,16 +32,17 @@ Any mode works with any accent. High contrast modes keep their own colors and ig
 
 ## Type
 
-- `display` and the titles are Old Standard TT, a face in the style of 19th century print. Keep headings short.
-- `body`, `label` and `small` are Figtree. Nothing is smaller than 14 px.
-- `reading` is Literata, a face made for long reading. Keep lines at `size-measure` or narrower.
+- `display` and the titles are Bricolage Grotesque, extra bold, as in Last Call Gifts. Keep headings short.
+- `body`, `label` and `small` are Public Sans. Nothing is smaller than 14 px, and words inside anything you tap are at least 16 px, except the lettering on small book covers.
+- Bold (`weight-control-selected`) marks what is selected or current. A choice at rest is regular.
+- `reading` is Literata, a face made for long reading. It is the one font that does not come from Last Call Gifts, which has no long texts. Keep lines at `size-measure` or narrower.
 - Text grows with the reader's settings. Never fix the height of a box that holds words.
 
 ## Space, shape and movement
 
-- Use the `space` steps. Inside a group use 1 to 4, between groups 6 to 10, between sections 14 or 16.
-- Corners are small, like a book: `radius-md` for buttons and notes, `radius-lg` for sheets and dialogs only.
-- Separate rows with a `line`. Only books, sheets, dialogs and toasts cast a shadow.
+- Use the `space` steps inside a component, from `2xs` (4) to `4xl` (96), and the `rhythm` steps between blocks and sections of a page. Everything sits on a 4 px grid.
+- Buttons and chips are pills: `radius-pill`. Fields use `radius-control` and boxes use `radius-container`, both 8 px.
+- Separate rows with a `line`. Only books, toasts (`shadow-md`), sheets (`shadow-lg`) and dialogs (`shadow-xl`) cast a shadow.
 - Movement is short and never needed to understand something. It stops when the person asks for less motion.
 - The focus ring is a solid `focus` line, `size-focus` thick. Never remove it.
 

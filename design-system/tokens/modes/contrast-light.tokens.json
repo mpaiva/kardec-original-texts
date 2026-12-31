@@ -24,11 +24,11 @@
       "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
     },
     "shelf": {
-      "$value": "{primitive.plum.750}",
+      "$value": "{primitive.blue.9}",
       "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
     },
     "highlight": {
-      "$value": "{primitive.gold.110}",
+      "$value": "{primitive.yellow.2}",
       "$description": "Behind the words a search found. Text on it: ink."
     },
     "ink": {
@@ -36,7 +36,7 @@
       "$description": "Main text and headings, on surface, surface-soft, surface-raised, band and highlight."
     },
     "ink-soft": {
-      "$value": "{primitive.plum.700}",
+      "$value": "{primitive.neutral.8}",
       "$description": "Second-level text: notes, editions, captions and placeholders. On surface, surface-soft and surface-raised, not on band."
     },
     "on-shelf": {
@@ -44,7 +44,7 @@
       "$description": "Text and links on shelf."
     },
     "line": {
-      "$value": "{primitive.rose.560}",
+      "$value": "{primitive.neutral.6}",
       "$description": "Thin divider between rows. Decoration only: never the only sign that something is a control."
     },
     "line-control": {
@@ -52,11 +52,11 @@
       "$description": "Border of fields and outline buttons. At least 3:1 on surface, surface-soft and band."
     },
     "accent": {
-      "$value": "{primitive.plum.650}",
+      "$value": "{primitive.blue.8}",
       "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
     },
     "accent-hover": {
-      "$value": "{primitive.plum.750}",
+      "$value": "{primitive.blue.9}",
       "$description": "The main button while the pointer is over it or it is pressed."
     },
     "on-accent": {
@@ -64,11 +64,11 @@
       "$description": "Text and icons on accent and accent-hover."
     },
     "focus": {
-      "$value": "{primitive.plum.650}",
+      "$value": "{primitive.blue.8}",
       "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
     },
     "success": {
-      "$value": "{primitive.green.650}",
+      "$value": "{primitive.success.8}",
       "$description": "Checked and confirmed: a quote that matches the book. Always with an icon and words. On surface, surface-soft and success-soft."
     },
     "success-soft": {
@@ -76,7 +76,7 @@
       "$description": "Background of a success message. Text on it: ink, success."
     },
     "warning": {
-      "$value": "{primitive.amber.650}",
+      "$value": "{primitive.warning.9}",
       "$description": "Needs care: an AI translation nobody has checked. Always with an icon and words. On surface, surface-soft and warning-soft."
     },
     "warning-soft": {
@@ -84,7 +84,7 @@
       "$description": "Background of a warning message. Text on it: ink, warning."
     },
     "danger": {
-      "$value": "{primitive.red.600}",
+      "$value": "{primitive.danger.8}",
       "$description": "Something failed or will be removed. Always with an icon and words. On surface, surface-soft and danger-soft."
     },
     "danger-soft": {

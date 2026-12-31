@@ -74,12 +74,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.3529,
-    0.1412,
-    0.251
+    0.0471,
+    0.2471,
+    0.4706
    ],
    "alpha": 1,
-   "hex": "#5a2440"
+   "hex": "#0c3f78"
   },
   "$description": "Behind the words a search found. Text on it: ink."
  },
@@ -103,11 +103,11 @@
    "colorSpace": "srgb",
    "components": [
     0.902,
-    0.8353,
-    0.9098
+    0.8863,
+    0.851
    ],
    "alpha": 1,
-   "hex": "#e6d5e8"
+   "hex": "#e6e2d9"
   },
   "$description": "Second-level text: notes, editions, captions and placeholders. On surface, surface-soft and surface-raised, not on band."
  },
@@ -130,12 +130,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.7255,
-    0.6392,
-    0.7294
+    0.6824,
+    0.6667,
+    0.6353
    ],
    "alpha": 1,
-   "hex": "#b9a3ba"
+   "hex": "#aeaaa2"
   },
   "$description": "Thin divider between rows. Decoration only: never the only sign that something is a control."
  },
@@ -158,12 +158,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    1,
-    0.7608,
-    0.9686
+    0.7765,
+    0.8549,
+    0.9412
    ],
    "alpha": 1,
-   "hex": "#ffc2f7"
+   "hex": "#c6daf0"
   },
   "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
  },
@@ -172,12 +172,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    1,
-    0.8902,
-    0.9843
+    0.9176,
+    0.9451,
+    0.9765
    ],
    "alpha": 1,
-   "hex": "#ffe3fb"
+   "hex": "#eaf1f9"
   },
   "$description": "The main button while the pointer is over it or it is pressed."
  },
@@ -186,12 +186,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.1059,
     0,
-    0.0784
+    0,
+    0
    ],
    "alpha": 1,
-   "hex": "#1b0014"
+   "hex": "#000000"
   },
   "$description": "Text and icons on accent and accent-hover."
  },
@@ -200,12 +200,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    1,
-    0.7608,
-    0.9686
+    0.7765,
+    0.8549,
+    0.9412
    ],
    "alpha": 1,
-   "hex": "#ffc2f7"
+   "hex": "#c6daf0"
   },
   "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
  },
@@ -214,12 +214,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    0.651,
-    0.9412,
-    0.7725
+    0.7843,
+    0.8902,
+    0.8275
    ],
    "alpha": 1,
-   "hex": "#a6f0c5"
+   "hex": "#c8e3d3"
   },
   "$description": "Checked and confirmed: a quote that matches the book. Always with an icon and words. On surface, surface-soft and success-soft."
  },
@@ -242,12 +242,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    1,
-    0.8392,
-    0.5412
+    0.9451,
+    0.8706,
+    0.7569
    ],
    "alpha": 1,
-   "hex": "#ffd68a"
+   "hex": "#f1dec1"
   },
   "$description": "Needs care: an AI translation nobody has checked. Always with an icon and words. On surface, surface-soft and warning-soft."
  },
@@ -270,12 +270,12 @@
   "$value": {
    "colorSpace": "srgb",
    "components": [
-    1,
-    0.7529,
+    0.9294,
+    0.7922,
     0.7843
    ],
    "alpha": 1,
-   "hex": "#ffc0c8"
+   "hex": "#edcac8"
   },
   "$description": "Something failed or will be removed. Always with an icon and words. On surface, surface-soft and danger-soft."
  },

@@ -18,7 +18,7 @@
         "$value": "{primitive.ochre.550}"
       },
       "band": {
-        "$value": "{primitive.ochre.100}"
+        "$value": "{primitive.ochre.50}"
       },
       "highlight": {
         "$value": "{primitive.ochre.100}"

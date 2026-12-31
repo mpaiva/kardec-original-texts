@@ -1,8 +1,0 @@
-{
-  "$description": "The house accent, used on kardec.dev.",
-  "$extensions": {
-    "dev.kardec": {
-      "name": "Plum"
-    }
-  }
-}
