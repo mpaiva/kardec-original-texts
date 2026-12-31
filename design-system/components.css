@@ -24,6 +24,7 @@
 
 /* Icon */
 .k-icon { display: inline-block; flex: none; width: var(--size-icon); height: var(--size-icon); background: currentColor; mask: var(--icon) center / contain no-repeat; }
+.k-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .k-icon-lg { width: var(--size-icon-lg); height: var(--size-icon-lg); }
 
 /* Button */
@@ -125,6 +126,8 @@ a.k-cover:hover { transform: translateY(-6px); }
 .k-action { display: inline-flex; align-items: center; gap: var(--space-2xs); min-width: var(--size-target); min-height: var(--size-target); padding: 0; border: 0; background: none; color: var(--accent); font: var(--type-tab); cursor: pointer; }
 .k-action:hover { text-decoration: underline; text-underline-offset: 4px; }
 .k-action .k-icon { width: 16px; height: 16px; }
+.k-action-icon { justify-content: center; }
+.k-action-icon .k-icon { width: 22px; height: 22px; }
 .k-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--space-md) var(--space-2xl); }
 .k-pair > div > .k-small { margin-bottom: var(--space-2xs); }
 .k-quote { padding-block: var(--space-md); border-block: var(--size-border) solid var(--line); display: grid; gap: var(--space-xs); }
