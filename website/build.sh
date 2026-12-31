@@ -4,4 +4,4 @@ set -e
 cd "$(dirname "$0")"
 mkdir -p site/data
 node scripts/build-data.mjs ../plugins/kardec-original-texts/skills/kardec-original-texts/references site/data
-node scripts/build-api.mjs site
+node scripts/build-api.mjs site ../translations

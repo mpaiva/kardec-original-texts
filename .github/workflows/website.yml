@@ -1,9 +1,9 @@
-# Builds the website and the API from the Markdown texts, then puts them on GitHub Pages.
+# Builds the website and the API from the Markdown texts and the translations, then puts them on GitHub Pages.
 name: Website
 on:
   push:
     branches: [main]
-    paths: ['website/**', 'plugins/kardec-original-texts/skills/**', '.github/workflows/website.yml']
+    paths: ['website/**', 'translations/**', 'plugins/kardec-original-texts/skills/**', '.github/workflows/website.yml']
   workflow_dispatch:
 permissions:
   contents: read

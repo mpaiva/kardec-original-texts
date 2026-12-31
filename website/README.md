@@ -11,7 +11,7 @@ A simple website to read, search and question six books by Allan Kardec, from th
 
 You need Node.js. From the top folder of the repository:
 
-1. `sh website/build.sh` makes the book data and the API from the plugin's Markdown files. It stops with an error if an item number is missing or if any text changes.
+1. `sh website/build.sh` makes the book data and the API from the plugin's Markdown files and the translations. It stops with an error if an item number is missing or if any text changes.
 2. `npx serve website/site` starts the website on your computer.
 
 GitHub does the same build each time the website or the texts change on the main branch, and puts the result online.
@@ -24,10 +24,15 @@ This project is independent. It is not affiliated with Anthropic or any Spiritis
 
 ## API for other apps
 
-The build also makes a read-only API, as plain JSON files. The addresses start with https://kardec.dev/
+The build also makes a free, read-only API, as plain JSON files. The [guide for developers](https://kardec.dev/api/) explains the addresses, the passages, the translations and the licenses. Its source is in `website/api/`.
 
-- `api/v1/books.json` lists the six books.
-- `api/v1/books/<book>.json` lists the chapters of one book, with titles in four languages.
-- `api/v1/chapters/<chapter>.json` gives the French text of one chapter, passage by passage, with item numbers, edition and licence.
+## Passage ids
 
-Passage ids, such as `spirits-livre-2-chapitre-04-n166`, should stay the same inside version 1, so that apps can link to them. There is no search address yet, because search needs a server.
+`website/passage-ids.json` fixes the id of every passage and how many paragraphs it has. Ids are public addresses, so they must never change or be used again for another passage.
+
+- **Correcting words** needs nothing else.
+- **Adding, joining or splitting paragraphs** stops the build and prints the two versions. Change the paragraph count in `passage-ids.json` by hand. Give a new unnumbered passage a name that the chapter has never used, such as `p65`.
+
+## Translations
+
+The build reads the [translations folder](../translations/README.md) and stops if a translation does not match the French.

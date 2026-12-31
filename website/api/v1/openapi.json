@@ -1,0 +1,874 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Kardec API",
+  "version": "1.1.0",
+  "description": "Six books by Allan Kardec, passage by passage, from the original French editions, with translations. Free and read-only. Guide: https://kardec.dev/api/",
+  "license": {
+   "name": "Texts: public domain or CC BY-SA 4.0, as given in each answer. Code: MIT.",
+   "url": "https://kardec.dev/api/"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://kardec.dev/api/v1"
+  }
+ ],
+ "security": [],
+ "paths": {
+  "/books.json": {
+   "get": {
+    "operationId": "listBooks",
+    "summary": "The six books",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Books"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/books/{book}.json": {
+   "get": {
+    "operationId": "getBook",
+    "summary": "The chapters of one book",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Book"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "There is no such file. For a translated chapter, it is not translated yet."
+     }
+    },
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/book"
+     }
+    ]
+   }
+  },
+  "/chapters/{chapter}.json": {
+   "get": {
+    "operationId": "getChapter",
+    "summary": "The French text of one chapter",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Chapter"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "There is no such file. For a translated chapter, it is not translated yet."
+     }
+    },
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/chapter"
+     }
+    ]
+   }
+  },
+  "/languages.json": {
+   "get": {
+    "operationId": "listLanguages",
+    "summary": "The languages and their progress",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Languages"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/{language}/books/{book}.json": {
+   "get": {
+    "operationId": "getTranslatedBook",
+    "summary": "The chapters of one book in a language, with progress",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TranslatedBook"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "There is no such file. For a translated chapter, it is not translated yet."
+     }
+    },
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/language"
+     },
+     {
+      "$ref": "#/components/parameters/book"
+     }
+    ]
+   }
+  },
+  "/{language}/chapters/{chapter}.json": {
+   "get": {
+    "operationId": "getTranslatedChapter",
+    "summary": "The translation of one chapter",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TranslatedChapter"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "There is no such file. For a translated chapter, it is not translated yet."
+     }
+    },
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/language"
+     },
+     {
+      "$ref": "#/components/parameters/chapter"
+     }
+    ]
+   }
+  }
+ },
+ "components": {
+  "parameters": {
+   "book": {
+    "name": "book",
+    "in": "path",
+    "required": true,
+    "schema": {
+     "type": "string",
+     "enum": [
+      "spirits",
+      "mediums",
+      "gospel",
+      "heaven",
+      "genesis",
+      "what-is"
+     ]
+    },
+    "example": "spirits"
+   },
+   "chapter": {
+    "name": "chapter",
+    "in": "path",
+    "required": true,
+    "description": "A chapter id from the list of chapters of a book.",
+    "schema": {
+     "type": "string"
+    },
+    "example": "spirits-livre-1-chapitre-01"
+   },
+   "language": {
+    "name": "language",
+    "in": "path",
+    "required": true,
+    "schema": {
+     "type": "string",
+     "enum": [
+      "en",
+      "pt",
+      "es",
+      "fil"
+     ]
+    },
+    "example": "en"
+   }
+  },
+  "schemas": {
+   "Books": {
+    "type": "object",
+    "required": [
+     "version",
+     "note",
+     "languages_url",
+     "books"
+    ],
+    "properties": {
+     "version": {
+      "type": "integer"
+     },
+     "note": {
+      "type": "string"
+     },
+     "languages_url": {
+      "type": "string"
+     },
+     "books": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "title",
+        "author",
+        "year",
+        "edition",
+        "language",
+        "licence",
+        "url"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "object",
+         "description": "Titles by language code. The French is from the book. The others are translations made for this project.",
+         "additionalProperties": {
+          "type": "string"
+         }
+        },
+        "author": {
+         "type": "string"
+        },
+        "year": {
+         "type": "integer"
+        },
+        "edition": {
+         "type": "string"
+        },
+        "language": {
+         "type": "string"
+        },
+        "licence": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   },
+   "Book": {
+    "type": "object",
+    "required": [
+     "id",
+     "title",
+     "author",
+     "year",
+     "edition",
+     "language",
+     "licence",
+     "chapters"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "title": {
+      "type": "object",
+      "description": "Titles by language code. The French is from the book. The others are translations made for this project.",
+      "additionalProperties": {
+       "type": "string"
+      }
+     },
+     "author": {
+      "type": "string"
+     },
+     "year": {
+      "type": "integer"
+     },
+     "edition": {
+      "type": "string"
+     },
+     "language": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string"
+     },
+     "chapters": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "title",
+        "first_number",
+        "last_number",
+        "url"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "object",
+         "description": "Titles by language code. The French is from the book. The others are translations made for this project.",
+         "additionalProperties": {
+          "type": "string"
+         }
+        },
+        "first_number": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "last_number": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   },
+   "Chapter": {
+    "type": "object",
+    "required": [
+     "id",
+     "title",
+     "first_number",
+     "last_number",
+     "book",
+     "edition",
+     "pages",
+     "language",
+     "licence",
+     "translations",
+     "passages"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "title": {
+      "type": "object",
+      "description": "Titles by language code. The French is from the book. The others are translations made for this project.",
+      "additionalProperties": {
+       "type": "string"
+      }
+     },
+     "first_number": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "last_number": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "book": {
+      "type": "string"
+     },
+     "edition": {
+      "type": "string"
+     },
+     "pages": {
+      "type": "string"
+     },
+     "language": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string"
+     },
+     "translations": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "language",
+        "url"
+       ],
+       "properties": {
+        "language": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "passages": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/Passage"
+      }
+     }
+    }
+   },
+   "Passage": {
+    "type": "object",
+    "required": [
+     "id",
+     "number",
+     "section",
+     "text",
+     "fingerprint"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Never changes in version 1."
+     },
+     "number": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "description": "Item number printed in the book."
+     },
+     "section": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Heading above the passage."
+     },
+     "text": {
+      "type": "string",
+      "description": "Paragraphs are separated by a blank line."
+     },
+     "fingerprint": {
+      "type": "string",
+      "description": "Changes only when the French text is corrected."
+     }
+    }
+   },
+   "Languages": {
+    "type": "object",
+    "required": [
+     "version",
+     "note",
+     "languages"
+    ],
+    "properties": {
+     "version": {
+      "type": "integer"
+     },
+     "note": {
+      "type": "string"
+     },
+     "languages": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "code",
+        "name",
+        "original"
+       ],
+       "properties": {
+        "code": {
+         "type": "string"
+        },
+        "name": {
+         "type": "string"
+        },
+        "original": {
+         "type": "boolean"
+        },
+        "url": {
+         "type": "string"
+        },
+        "available": {
+         "type": "boolean",
+         "description": "True when at least one passage is translated."
+        },
+        "books": {
+         "type": "array",
+         "items": {
+          "$ref": "#/components/schemas/BookProgress"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "BookProgress": {
+    "type": "object",
+    "required": [
+     "id",
+     "title",
+     "passages",
+     "translated",
+     "machine",
+     "checked",
+     "reviewed",
+     "outdated",
+     "url"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "passages": {
+      "type": "integer"
+     },
+     "translated": {
+      "type": "integer"
+     },
+     "machine": {
+      "type": "integer"
+     },
+     "checked": {
+      "type": "integer"
+     },
+     "reviewed": {
+      "type": "integer"
+     },
+     "outdated": {
+      "type": "integer"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   },
+   "TranslatedBook": {
+    "type": "object",
+    "required": [
+     "id",
+     "title",
+     "passages",
+     "translated",
+     "machine",
+     "checked",
+     "reviewed",
+     "outdated",
+     "french_title",
+     "author",
+     "year",
+     "language",
+     "licence",
+     "licence_url",
+     "source",
+     "chapters"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "passages": {
+      "type": "integer"
+     },
+     "translated": {
+      "type": "integer"
+     },
+     "machine": {
+      "type": "integer"
+     },
+     "checked": {
+      "type": "integer"
+     },
+     "reviewed": {
+      "type": "integer"
+     },
+     "outdated": {
+      "type": "integer"
+     },
+     "french_title": {
+      "type": "string"
+     },
+     "author": {
+      "type": "string"
+     },
+     "year": {
+      "type": "integer"
+     },
+     "language": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string"
+     },
+     "licence_url": {
+      "type": "string"
+     },
+     "source": {
+      "type": "object",
+      "required": [
+       "language",
+       "edition",
+       "url"
+      ],
+      "properties": {
+       "language": {
+        "type": "string"
+       },
+       "edition": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      }
+     },
+     "chapters": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "title",
+        "first_number",
+        "last_number",
+        "passages",
+        "translated",
+        "machine",
+        "checked",
+        "reviewed",
+        "outdated",
+        "url",
+        "french_url"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "first_number": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "last_number": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "passages": {
+         "type": "integer"
+        },
+        "translated": {
+         "type": "integer"
+        },
+        "machine": {
+         "type": "integer"
+        },
+        "checked": {
+         "type": "integer"
+        },
+        "reviewed": {
+         "type": "integer"
+        },
+        "outdated": {
+         "type": "integer"
+        },
+        "url": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "Null when the chapter is not translated yet."
+        },
+        "french_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   },
+   "TranslatedChapter": {
+    "type": "object",
+    "required": [
+     "id",
+     "book",
+     "title",
+     "first_number",
+     "last_number",
+     "language",
+     "translator",
+     "licence",
+     "licence_url",
+     "source",
+     "passages"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "book": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "first_number": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "last_number": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "language": {
+      "type": "string"
+     },
+     "translator": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string"
+     },
+     "licence_url": {
+      "type": "string"
+     },
+     "source": {
+      "type": "object",
+      "required": [
+       "language",
+       "title",
+       "edition",
+       "url"
+      ],
+      "properties": {
+       "language": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "edition": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      }
+     },
+     "passages": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/TranslatedPassage"
+      }
+     }
+    }
+   },
+   "TranslatedPassage": {
+    "type": "object",
+    "required": [
+     "id",
+     "number",
+     "section",
+     "status",
+     "text"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "The same id as the French passage."
+     },
+     "number": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "section": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "missing",
+       "machine",
+       "checked",
+       "reviewed"
+      ],
+      "description": "Only reviewed means that a person read this exact passage against the French."
+     },
+     "reviewed_by": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "updated": {
+      "type": "string",
+      "description": "Date, such as 2026-12-31."
+     },
+     "outdated": {
+      "type": "boolean",
+      "description": "True when the French was corrected after the translation was made."
+     },
+     "source_fingerprint": {
+      "type": "string"
+     },
+     "text": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "The same number of paragraphs as the French. Null when the status is missing."
+     }
+    }
+   }
+  }
+ }
+}

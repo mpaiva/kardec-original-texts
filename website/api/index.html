@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kardec API for developers</title>
+<meta name="description" content="A free, read-only API with six books by Allan Kardec, passage by passage, from the original French editions.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Old+Standard+TT:wght@400;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+.docs{width:100%}.docs h2{margin:40px 0 10px}.docs h3{margin:26px 0 6px}
+.docs code{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--rose2);padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}
+.docs pre{background:var(--rose2);padding:14px 16px;border-radius:4px;overflow-x:auto}.docs pre code{background:none;padding:0;overflow-wrap:normal}
+.docs table{width:100%;min-width:0}.docs td code{overflow-wrap:break-word}.docs td:first-child{min-width:104px}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Kardec</a><nav><a href="../">Books</a><a href="./" aria-current="page">API</a></nav></header>
+<main class="read docs">
+<h1>Kardec API</h1>
+<p>Use six books by Allan Kardec in your own app. The API is free and read-only. It needs no account and no key, and it answers in JSON. Web pages on any site can call it.</p>
+<p>The text is the original French, from editions printed while Kardec was alive. Translations are being added, and each passage says who has checked it.</p>
+
+<h2>Try it</h2>
+<p>Every address starts with <code>https://kardec.dev/api/v1/</code>. This gets the first chapter of <i>Le Livre des Esprits</i> and prints item 1:</p>
+<pre><code>const api = 'https://kardec.dev/api/v1/';
+const chapter = await (await fetch(api + 'chapters/spirits-livre-1-chapitre-01.json')).json();
+const item = chapter.passages.find(p =&gt; p.number === 1);
+console.log(item.text);</code></pre>
+
+<h2>Addresses</h2>
+<div class="scroll"><table>
+<thead><tr><th>Address</th><th>What it gives</th></tr></thead>
+<tbody>
+<tr><td><a href="v1/books.json"><code>books.json</code></a></td><td>The six books, with edition and license</td></tr>
+<tr><td><a href="v1/books/spirits.json"><code>books/{book}.json</code></a></td><td>The chapters of one book</td></tr>
+<tr><td><a href="v1/chapters/spirits-livre-1-chapitre-01.json"><code>chapters/{chapter}.json</code></a></td><td>The French text of one chapter, passage by passage</td></tr>
+<tr><td><a href="v1/languages.json"><code>languages.json</code></a></td><td>The languages, and how much of each book is translated and reviewed</td></tr>
+<tr><td><a href="v1/en/books/spirits.json"><code>{language}/books/{book}.json</code></a></td><td>The chapters of one book in a language, with progress</td></tr>
+<tr><td><code>{language}/chapters/{chapter}.json</code></td><td>The translation of one chapter</td></tr>
+</tbody></table></div>
+<p>Books: <code>spirits</code>, <code>mediums</code>, <code>gospel</code>, <code>heaven</code>, <code>genesis</code>, <code>what-is</code>. Languages: <code>en</code>, <code>pt</code>, <code>es</code>, <code>fil</code>. The <code>url</code> values inside the answers are relative to <code>https://kardec.dev/api/v1/</code>.</p>
+<p>There is also a <a href="v1/openapi.json">description of the API in OpenAPI format</a>, for tools that read it.</p>
+
+<h2>Passages</h2>
+<p>A passage is one numbered item, or a short piece of text where the book has no number.</p>
+<ul>
+<li><b>id</b> never changes in version 1, so you can save it and link to it. To open a passage on the website, use <code>https://kardec.dev/#</code> and the id.</li>
+<li><b>number</b> is the item number printed in the book, or <code>null</code>.</li>
+<li><b>section</b> is the heading above the passage, or <code>null</code>.</li>
+<li><b>text</b> has its paragraphs separated by a blank line. A paragraph that starts with <code>&gt;</code> is a note, and one between <code>*</code> marks is the chapter summary.</li>
+<li><b>fingerprint</b> changes only when the French text is corrected.</li>
+</ul>
+
+<h2>Translations</h2>
+<p>A translated chapter has the same passage ids as the French, and each passage has the same number of paragraphs. You can show the two side by side.</p>
+<p>Before you ask for a chapter, look at its <code>url</code> in <code>{language}/books/{book}.json</code>. It is <code>null</code> when the chapter is not translated yet, and asking for it gives a 404 error. The API never gives you French in place of a translation.</p>
+<p>Show the <b>status</b> of a passage to your readers:</p>
+<div class="scroll"><table>
+<thead><tr><th>Status</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td><code>missing</code></td><td>Not translated yet. The text is <code>null</code>.</td></tr>
+<tr><td><code>machine</code></td><td>Translated by AI. No person has checked it.</td></tr>
+<tr><td><code>checked</code></td><td>Also compared with the French, and a person found few errors in a sample of the translation.</td></tr>
+<tr><td><code>reviewed</code></td><td>A person fluent in both languages read this exact passage against the French.</td></tr>
+</tbody></table></div>
+<p>When <b>outdated</b> is <code>true</code>, the French was corrected after the translation was made.</p>
+
+<h2>License and credit</h2>
+<ul>
+<li>The French text of five books is in the public domain.</li>
+<li><i>Le Livre des Esprits</i> comes from French Wikisource, with corrections, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Credit Wikisource and say what you change.</li>
+<li>Translations are under CC BY-SA 4.0. Credit "Kardec Original Texts, kardec.dev" and keep the same license if you change them.</li>
+</ul>
+<p>When you quote a translation, also give the book, the edition and the item number. The words that Kardec published are the French ones.</p>
+
+<h2>Changes and limits</h2>
+<ul>
+<li>In version 1, addresses, ids and fields stay. New fields may be added, so ignore the ones you do not know.</li>
+<li>There is no search yet.</li>
+<li>The files are hosted on GitHub Pages. Keep a copy of what you use often, and do not send very large numbers of requests.</li>
+</ul>
+<p>Found an error, or want to review a translation? <a href="https://github.com/mpaiva/kardec-original-texts/issues">Open an issue on GitHub</a>.</p>
+</main>
+<footer><p>Independent and open source. Not affiliated with any Spiritist organization.</p></footer>
+</body>
+</html>

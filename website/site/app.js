@@ -133,7 +133,7 @@ const aboutPage = () => el('div', { className: 'read about' }, el('h1', {}, ui()
 let turnNo = 0;
 async function render() {
   const mine = ++turnNo, u = ui(), h = decodeURIComponent(location.hash.slice(1)); document.documentElement.lang = lang; $('lang').value = lang;
-  $('nav-books').textContent = u.books; $('nav-ask').textContent = u.ask; $('nav-about').textContent = u.about; $('foot').replaceChildren(el('p', {}, u.foot + ' ', el('a', { href: '#about' }, u.about), ' · ', el('a', { href: REPO }, u.code)));
+  $('nav-books').textContent = u.books; $('nav-ask').textContent = u.ask; $('nav-about').textContent = u.about; $('foot').replaceChildren(el('p', {}, u.foot + ' ', el('a', { href: '#about' }, u.about), ' · ', el('a', { href: REPO }, u.code), ' · ', el('a', { href: 'api/' }, 'API')));
   const b = book(h), c = toc.filter(c => h === c.id || h.startsWith(c.id + '-')).sort((a, z) => z.id.length - a.id.length)[0]; let page;
   Tr.start();
   try { page = h === 'ask' ? [askPage()] : h === 'about' ? [aboutPage()] : b ? bookPage(b) : c ? await chapter(c, h !== c.id && h) : home(); } catch { page = [el('p', { className: 'wrap wait' }, u.fail)]; }

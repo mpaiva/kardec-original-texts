@@ -18,6 +18,12 @@ Rules for the texts:
 - Never add item numbers that the edition does not have.
 - Do not add comments, introductions or footnotes that are not Kardec's.
 
+If you add, join or split paragraphs, also update the [list of passage ids](website/README.md#passage-ids).
+
+## Correct or review a translation
+
+The [guide to the translations](translations/README.md) explains the files and the rules.
+
 ## Change the instructions
 
 The instructions are in `SKILL.md`. Explain the problem you saw, with the question you asked and the answer you got. Then test your change with questions in more than one language.
@@ -54,7 +60,7 @@ The [guide to the scripts](scripts/README.md) explains the other ones.
 
 ## Licenses
 
-By contributing, you agree that your changes to the code and instructions are under the MIT License, and that your changes to the files of *Le Livre des Esprits* are under the Creative Commons Attribution-ShareAlike 4.0 license.
+By contributing, you agree that your changes to the code and instructions are under the MIT License, and that your changes to the translations and to the files of *Le Livre des Esprits* are under the Creative Commons Attribution-ShareAlike 4.0 license.
 
 ## Be kind
 
