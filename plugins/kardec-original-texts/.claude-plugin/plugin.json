@@ -2,7 +2,7 @@
   "name": "kardec-original-texts",
   "displayName": "Kardec Original Texts",
   "description": "Answers questions about Allan Kardec's Spiritism using only his original French texts, with quotes, translations and exact citations.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Marcelo Paiva",
     "url": "https://github.com/mpaiva"
