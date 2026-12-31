@@ -1,0 +1,14 @@
+{
+  "name": "kardec-original-texts-marketplace",
+  "owner": {
+    "name": "Marcelo Paiva"
+  },
+  "description": "Plugin that answers questions about Allan Kardec's Spiritism from his original French texts.",
+  "plugins": [
+    {
+      "name": "kardec-original-texts",
+      "source": "./plugins/kardec-original-texts",
+      "description": "Answers questions about Allan Kardec's Spiritism using only his original French texts, with quotes, translations and exact citations."
+    }
+  ]
+}
