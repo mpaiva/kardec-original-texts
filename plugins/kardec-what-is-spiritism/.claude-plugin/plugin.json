@@ -1,0 +1,25 @@
+{
+  "name": "kardec-what-is-spiritism",
+  "displayName": "Kardec: What Is Spiritism",
+  "description": "Answers questions about Allan Kardec's introduction to Spiritism, Qu'est-ce que le spiritisme (What Is Spiritism), from the original French text of 1868, with quotes, translations and exact citations. Covers this one book.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Marcelo Paiva",
+    "url": "https://github.com/mpaiva"
+  },
+  "homepage": "https://github.com/mpaiva/kardec-original-texts/tree/main/plugins/kardec-what-is-spiritism",
+  "repository": "https://github.com/mpaiva/kardec-original-texts",
+  "license": "MIT",
+  "keywords": [
+    "allan-kardec",
+    "spiritism",
+    "espiritismo",
+    "spiritisme",
+    "french",
+    "primary-sources",
+    "public-domain",
+    "religion",
+    "philosophy",
+    "history"
+  ]
+}

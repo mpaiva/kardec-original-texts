@@ -3,12 +3,17 @@
   "owner": {
     "name": "Marcelo Paiva"
   },
-  "description": "Plugin that answers questions about Allan Kardec's Spiritism from his original French texts.",
+  "description": "Plugins that answer questions about Allan Kardec's Spiritism from his original French texts.",
   "plugins": [
     {
       "name": "kardec-original-texts",
       "source": "./plugins/kardec-original-texts",
       "description": "Answers questions about Allan Kardec's Spiritism using only his original French texts, with quotes, translations and exact citations."
+    },
+    {
+      "name": "kardec-what-is-spiritism",
+      "source": "./plugins/kardec-what-is-spiritism",
+      "description": "Answers questions about Allan Kardec's introduction to Spiritism, Qu'est-ce que le spiritisme (What Is Spiritism), from the original French text of 1868, with quotes, translations and exact citations. Covers this one book."
     }
   ]
 }

@@ -72,6 +72,14 @@ If your version of Claude Code is older than 2.1.275, use these two commands ins
 
 Then ask a question. If the skill does not answer, start a new session.
 
+### The small edition, with one book
+
+There is also a small plugin that holds only *Qu'est-ce que le spiritisme*, Kardec's short introduction. Choose it if you want a lighter start. You only need one of the two, and the full plugin already includes this book. The [page about the small edition](plugins/kardec-what-is-spiritism/README.md) explains what it covers.
+
+```
+/plugin install kardec-what-is-spiritism --marketplace mpaiva/kardec-original-texts
+```
+
 ### In Claude on the web or desktop, without Claude Code
 
 1. In Claude, turn on code execution in **Settings > Capabilities**. Claude needs it to open the files. The skill itself contains no code.

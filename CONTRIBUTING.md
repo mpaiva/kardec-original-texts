@@ -6,7 +6,7 @@ Thank you for helping. The most useful contribution is a correction to the texts
 
 1. Find the page image of the edition we use. The [notice on sources and editions](plugins/kardec-original-texts/NOTICE.md) has the links.
 2. Compare the word or line with the page image.
-3. Change the file in `plugins/kardec-original-texts/skills/kardec-original-texts/references/`.
+3. Change the file in `plugins/kardec-original-texts/skills/kardec-original-texts/references/`. *Qu'est-ce que le spiritisme* is also in the small plugin, so copy your change to the same file in `plugins/kardec-what-is-spiritism/skills/kardec-what-is-spiritism/references/`.
 4. In your pull request, give the work, the chapter, the item number and the page number of the edition.
 
 Rules for the texts:
@@ -32,6 +32,10 @@ python3 scripts/check_references.py
 
 ```bash
 claude plugin validate plugins/kardec-original-texts
+```
+
+```bash
+claude plugin validate plugins/kardec-what-is-spiritism
 ```
 
 To check the French quotes in an answer, save the answer to a file and run:

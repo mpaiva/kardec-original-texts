@@ -11,6 +11,8 @@ from textlib import PLUGIN, REFERENCES, ROOT, body, chapter_files
 MAX_FILE = 200_000
 MAX_PLUGIN_FILES = 500
 MAX_REPO = 50 * 1024 * 1024
+# The small plugin holds a copy of one book. Both copies must stay the same.
+ONE_BOOK = ROOT / "plugins" / "kardec-what-is-spiritism" / "skills" / "kardec-what-is-spiritism" / "references"
 MISSING_IN_EDITION = {("le-livre-des-esprits", 1011)}
 
 
@@ -35,6 +37,12 @@ def main():
                     problems.append(f"{name}: item {n} not found")
     problems += [f"INDEX.md: no entry for {n}" for n in sorted(names - linked)]
     problems += [f"INDEX.md: link to a missing file {n}" for n in sorted(linked - names)]
+
+    copy = {p.relative_to(ONE_BOOK).as_posix(): p for p in ONE_BOOK.glob("*/*.md")}
+    book = {n for n in names if n.startswith("qu-est-ce-que-le-spiritisme/")}
+    for name in sorted(book | set(copy)):
+        if name not in copy or name not in book or copy[name].read_bytes() != (REFERENCES / name).read_bytes():
+            problems.append(f"{name}: not the same in the two plugins")
 
     files = [p for p in PLUGIN.rglob("*") if p.is_file()]
     if len(files) >= MAX_PLUGIN_FILES:
