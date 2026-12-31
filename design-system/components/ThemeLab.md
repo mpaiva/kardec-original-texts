@@ -23,7 +23,7 @@ You provide `data-theme`, `data-accent` and `data-density` on any element. Leave
 <header class="k-topbar"><a class="k-name" href="#lab">Kardec</a><nav aria-label="Example"><a href="#lab" aria-current="page">Books</a><a href="#lab">Ask</a></nav></header>
 <div class="k-hero"><h2 class="k-title-1">What happens to the soul after death?</h2><form class="k-ask" onsubmit="return false"><input class="k-input" aria-label="Ask or search" placeholder="Ask or search in your own words"><button class="k-button k-button-main">Ask</button></form></div>
 <div class="k-stack" style="padding:var(--space-md)">
-<div class="k-read"><p><span class="k-read-num">1.</span> What is God?</p><p>“God is the supreme intelligence, the first cause of all things (1).”</p></div>
+<div class="k-read"><p class="k-read-question"><span class="k-read-num">1.</span> What is God?</p><p>“God is the supreme intelligence, the first cause of all things (1).”</p></div>
 <div class="k-note"><p class="k-label k-label-warning"><span class="k-icon k-icon-warning"></span>Translated by AI. No person has checked it yet.</p></div>
 <div class="k-row"><button class="k-button">Read in French</button><button class="k-button k-button-quiet"><span class="k-icon k-icon-copy"></span>Copy</button><button class="k-chip" aria-pressed="true">Prayer</button></div>
 </div></div></div>

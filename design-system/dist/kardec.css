@@ -1046,7 +1046,7 @@ a.k-cover:hover { transform: translateY(-6px); }
 /* Reading */
 .k-read { font: var(--type-reading); font-size: calc(1.125rem * var(--reading-scale)); overflow-wrap: break-word; }
 .k-read > * + * { margin-top: .8em; }
-.k-read-num { font-weight: 600; }
+.k-read-num, .k-read-question { font-weight: 600; }
 .k-read-note { padding-inline-start: var(--space-md); color: var(--ink-soft); font: var(--type-reading-note); font-size: .89em; }
 .k-read-summary { color: var(--ink-soft); font: var(--type-reading-summary); font-size: 1em; }
 .k-passage { padding: var(--space-sm) 0; scroll-margin-top: 76px; }

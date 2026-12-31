@@ -33,18 +33,24 @@ const crisis = q => /suicid|kill myself|end my life|want to die|me matar|quero m
 async function copy(text, btn) { const was = btn.textContent; try { await navigator.clipboard.writeText(text); btn.textContent = ui().copied; } catch { btn.textContent = ui().nocopy; } setTimeout(() => btn.textContent = was, 2500); }
 
 /* One block of book text: paragraph, note, table or summary */
-function block(t, n) {
+// Says if a paragraph is a question, so that it stands out from its answer. It looks at the French, so every language gives the same result.
+function isQuestion(r, i) {
+  const t = r.t[i], asks = /\?\s*(\(\d+\))?$|\?[^?.]*!$/.test(t), answered = r.t[i + 1]?.startsWith('«'); if (/^[>|*«]/.test(t)) return false;
+  if (r.id.startsWith('spirits-livre-') && r.n && (!i || t.startsWith('— '))) return asks || !!answered;
+  return asks && (!!answered || !i && r.n > 0 && /^what-is-chapitre-0[23]/.test(r.id));
+}
+function block(t, n, question) {
   t = t.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0'); // keeps French punctuation on the same line
   if (t.startsWith('|')) { const rows = t.split('\n').filter(l => !/^\|[-| :]+\|$/.test(l)).map(l => l.replace(/^\||\|$/g, '').split('|')); return el('div', { className: 'scroll' }, el('table', {}, rows.map((r, i) => el('tr', {}, r.map(c => el(i ? 'td' : 'th', {}, c.trim())))))); }
   if (t.startsWith('>')) return el('blockquote', { className: 'k-read-note' }, t.replace(/^> ?/gm, ''));
   if (/^\*[^*]+\*$/.test(t)) return el('p', { className: 'k-read-summary' }, el('em', {}, t.slice(1, -1)));
   const m = n && t.match(/^(\d+(?:\.|°))( .*)$/s);
-  return m ? el('p', {}, el('span', { className: 'k-read-num' }, m[1]), m[2]) : el('p', {}, t.replace(/\*\*/g, ''));
+  return m ? el('p', question ? { className: 'k-read-question' } : {}, el('span', { className: 'k-read-num' }, m[1]), m[2]) : el('p', question ? { className: 'k-read-question' } : {}, t.replace(/\*\*/g, ''));
 }
 const EXPLAIN = () => `Explain this French passage by Allan Kardec in ${ui().name}, in 3 to 5 short plain sentences for a beginner. Say what the text claims, as what Kardec taught and not as proven fact. Use only this passage. If it uses outdated or offensive 19th century ideas, say so briefly and respectfully. Reply with plain text only, no em-dashes.`;
 function itemView(r) {
   const out = el('div', {}), fr = el('div', { className: 'k-read' }), box = el('div', { className: 'k-passage', id: r.id }, fr);
-  const units = r.t.map((t, i) => { const h = el('div', {}); fr.append(h); return Tr.attach(h, r.id + '.' + i, t, x => block(x, i === 0 && r.n)); });
+  const units = r.t.map((t, i) => { const h = el('div', {}); fr.append(h); return Tr.attach(h, r.id + '.' + i, t, x => block(x, i === 0 && r.n, isQuestion(r, i))); });
   const explain = el('button', { className: 'k-action', on: { click: async e => {
     const b = e.target; if (out.firstChild) return out.replaceChildren();
     b.disabled = true; const p = el('div', { className: 'k-note tr' }, ui().busy); out.replaceChildren(p);
