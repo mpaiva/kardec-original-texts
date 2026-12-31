@@ -27,6 +27,9 @@ main { flex: 1; outline: 0; }
 .continue > .k-icon:first-child { background: var(--accent); }
 .toc .continue { margin-block: var(--space-md); border-bottom: var(--size-border-control) solid var(--line-control); }
 
+.questions .k-action { text-align: start; }
+.questions .more { color: var(--ink-soft); }
+
 /* Book page */
 .bookhead { background: var(--band); padding: var(--space-xl) max(var(--space-md), 4vw); }
 .bookhead > div { display: grid; grid-template-columns: 150px 1fr; gap: var(--space-xl); align-items: center; max-width: var(--size-page); margin: auto; }
