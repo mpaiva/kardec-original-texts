@@ -1,16 +1,15 @@
-// Favorites and sharing. A favorite is a passage id, or "q:" and the English words of a suggested question.
+// Favorites and sharing, for the passages of the books. A favorite is a passage id.
 // The list stays in this browser. The picture to share is drawn here too, so nothing is sent anywhere.
 const Fav = {
-  all() { try { const v = JSON.parse(store.get('favorites')); return Array.isArray(v) ? v.filter(k => typeof k === 'string') : []; } catch { return []; } },
+  all() { try { const v = JSON.parse(store.get('favorites')); return Array.isArray(v) ? v.filter(k => typeof k === 'string' && !k.startsWith('q:')) : []; } catch { return []; } },
   has(key) { return this.all().includes(key); },
   toggle(key) { const a = this.all(), on = !a.includes(key); store.set('favorites', JSON.stringify(on ? [key, ...a] : a.filter(k => k !== key))); if (on) navigator.storage?.persist?.().catch(() => {}); return on; },
-  // The heart and the share button that go under a question or a passage.
+  // The heart and the share button that go under a passage.
   buttons(key, card) {
     const icon = el('span', { className: 'k-icon' }), draw = on => { icon.className = 'k-icon k-icon-' + (on ? 'heart-full' : 'heart'); heart.ariaPressed = on; };
     const heart = el('button', { className: 'k-action k-action-icon', ariaLabel: ui().fav, title: ui().fav, on: { click: () => draw(this.toggle(key)) } }, icon); draw(this.has(key));
     return [heart, el('button', { className: 'k-action k-action-icon', ariaLabel: ui().share, title: ui().share, on: { click: () => Share.open(card()) } }, el('span', { className: 'k-icon k-icon-share' }))];
   },
-  question(q) { return this.buttons('q:' + q.en, () => ({ text: q[lang], top: ui().hook, link: '', book: BOOKS.find(b => q.at[0].startsWith(b.id + '-'))?.id || 'spirits' })); },
   passage(r) { return this.buttons(r.id, () => {
     const t = Tr.shown() && Tr.get(r.id + '.0'), s = (t || r.t[0]).replace(/^> ?|^\*|\*$/g, '').replace(/^\d+(?:\.|°) /, '').replace(/\s+/g, ' '), c = toc.find(c => c.id === r.c), b = book(c.b);
     // A question is shown whole. From other passages the picture takes the first words.
@@ -19,10 +18,8 @@ const Fav = {
   async page() {
     const u = ui(), keys = this.all(), head = el('h1', { className: 'k-title-1' }, u.favs);
     if (!keys.length) return el('div', { className: 'k-column' }, el('div', { className: 'k-empty' }, head, el('p', { className: 'k-body' }, u.favnone), el('a', { className: 'k-button k-button-main', href: '#' }, u.books)));
-    if (keys.some(k => !k.startsWith('q:'))) await loadAll();
-    const rows = keys.map(k => k.startsWith('q:') ? { q: QUESTIONS.find(q => q.en === k.slice(2)) } : { r: Search.byId.get(k) }).filter(x => x.q || x.r); await readyFor({ list: rows.flatMap(x => x.r || []) });
-    return el('div', { className: 'k-column' }, head, el('p', { className: 'k-small' }, u.favwhere), rows.map(({ q, r }) => el('div', { className: 'k-result' },
-      q ? el('button', { className: 'k-action favq', on: { click: () => ask(q[lang]) } }, q[lang]) : [el('a', { href: '#' + r.id }, cite(r)), snip(r, { words: [], pins: [r] })], el('div', { className: 'k-actions' }, q ? this.question(q) : this.passage(r)))));
+    await loadAll(); const rows = keys.map(k => Search.byId.get(k)).filter(Boolean); await readyFor({ list: rows });
+    return el('div', { className: 'k-column' }, head, el('p', { className: 'k-small' }, u.favwhere), rows.map(r => el('div', { className: 'k-result' }, el('a', { href: '#' + r.id }, cite(r)), snip(r, { words: [], pins: [r] }), el('div', { className: 'k-actions' }, this.passage(r)))));
   }
 };
 
@@ -35,7 +32,7 @@ const Share = {
     const box = this.box = el('dialog', { className: 'k-dialog share', ariaLabel: u.share }, el('div', { className: 'k-sheet-head' }, el('h2', { className: 'k-title-3' }, u.share), el('button', { className: 'k-button k-button-round', ariaLabel: u.close, on: { click: () => box.close() } }, el('span', { className: 'k-icon k-icon-lg k-icon-close' }))),
       this.canvas, el('div', { className: 'picks' }, pick('style', u.look, [['cover', u.looks[0]], ['blue', u.looks[1]], ['light', u.looks[2]]]), pick('shape', u.shape, [['post', 'Post'], ['story', 'Story']])),
       el('div', { className: 'k-row' }, can && el('button', { className: 'k-button k-button-main', on: { click: () => this.file && navigator.share({ files: [this.file] }).catch(() => {}) } }, el('span', { className: 'k-icon k-icon-share' }), u.shareimg),
-        el('button', { className: 'k-button' + (can ? '' : ' k-button-main'), on: { click: () => this.save() } }, el('span', { className: 'k-icon k-icon-download' }), u.saveimg), card.link && el('button', { className: 'k-button', on: { click: e => copy(card.link, e.target) } }, u.link)));
+        el('button', { className: 'k-button' + (can ? '' : ' k-button-main'), on: { click: () => this.save() } }, el('span', { className: 'k-icon k-icon-download' }), u.saveimg), el('button', { className: 'k-button', on: { click: e => copy(card.link, e.target) } }, u.link)));
     box.addEventListener('click', e => { if (e.target === box) box.close(); }); box.addEventListener('close', () => { box.remove(); this.turn++; });
     document.body.append(box); box.showModal(); this.draw();
   },

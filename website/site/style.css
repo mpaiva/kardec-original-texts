@@ -28,10 +28,8 @@ main { flex: 1; outline: 0; }
 .continue > .k-icon:first-child { background: var(--accent); }
 .toc .continue { margin-block: var(--space-md); border-bottom: var(--size-border-control) solid var(--line-control); }
 
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-md); }
-.cards li { display: flex; flex-direction: column; justify-content: space-between; padding: var(--space-xs) var(--space-md) 0; border: var(--size-border) solid var(--line); border-radius: var(--radius-container); background: var(--surface); }
-.cards .ask-this, .favq { width: 100%; padding-block: var(--space-xs); text-align: start; font: var(--type-topic); }
-.cards .k-actions, .k-result .k-actions { gap: 0 var(--space-xs); margin-inline-start: -11px; }
+.questions .k-action { text-align: start; }
+.k-result .k-actions { gap: 0 var(--space-xs); margin-inline-start: -11px; }
 .questions .more { margin-top: var(--space-xs); color: var(--ink); }
 #nav-fav { color: var(--ink); text-decoration: none; }
 #nav-fav[aria-current] { color: var(--accent); }
@@ -97,10 +95,6 @@ td, th { border: 1px solid var(--line); padding: var(--space-xs) var(--space-sm)
 @media (max-width: 600px) {
   .bookhead > div { grid-template-columns: 96px 1fr; gap: var(--space-md); align-items: start; }
   .bookhead .k-cover span { display: none; }
-}
-@media (max-width: 700px) {
-  .cards { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(78%, 290px); gap: var(--space-sm); margin-inline: calc(-1 * max(var(--space-md), 4vw)); padding-inline: max(var(--space-md), 4vw); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(var(--space-md), 4vw); scrollbar-width: none; }
-  .cards li { scroll-snap-align: start; }
 }
 @media (max-width: 700px) {
   .k-topbar { gap: 0 var(--space-xs); padding-inline: var(--space-sm); }

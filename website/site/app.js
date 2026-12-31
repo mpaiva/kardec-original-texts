@@ -81,7 +81,7 @@ function newQuestions(count = 3) {
   store.set('questions', JSON.stringify(left)); shown = next;
 }
 function questionList() {
-  const list = el('ul', { className: 'cards', ariaLive: 'polite' }), fill = () => { list.replaceChildren(...shown.map(i => QUESTIONS[i]).map(q => el('li', {}, el('button', { className: 'k-action ask-this', on: { click: () => ask(q[lang]) } }, q[lang]), el('div', { className: 'k-actions' }, Fav.question(q))))); list.scrollLeft = 0; };
+  const list = el('div', { className: 'k-actions', ariaLive: 'polite' }), fill = () => list.replaceChildren(...shown.map(i => el('button', { className: 'k-action', on: { click: () => ask(QUESTIONS[i][lang]) } }, QUESTIONS[i][lang])));
   fill(); return el('div', { className: 'questions' }, list, el('button', { className: 'k-action more', on: { click: () => { newQuestions(); fill(); } } }, el('span', { className: 'k-icon k-icon-shuffle' }), ui().moreq));
 }
 // Puts the passages chosen for a suggested question before the ones that the search finds.
@@ -152,7 +152,7 @@ async function results(q, topic) {
 const openAsk = () => { if (location.hash === '#ask') render(); else location.hash = 'ask'; };
 async function ask(q) {
   live?.abort(); const stopper = live = new AbortController();
-  const out = el('div', { className: 'answer', ariaLive: 'polite' }), step = el('p', { className: 'k-waiting' }, ui().load), stop = el('button', { className: 'k-button', hidden: true, on: { click: () => stopper.abort() } }, ui().stop), known = QUESTIONS.find(x => x[lang] === q), turn = { q, view: el('section', { className: 'turn' }, ...[el('h2', { className: 'k-title-2' }, q), known && el('div', { className: 'k-actions' }, Fav.question(known)), crisis(q), out, step, stop].filter(Boolean)) };
+  const out = el('div', { className: 'answer', ariaLive: 'polite' }), step = el('p', { className: 'k-waiting' }, ui().load), stop = el('button', { className: 'k-button', hidden: true, on: { click: () => stopper.abort() } }, ui().stop), turn = { q, view: el('section', { className: 'turn' }, ...[el('h2', { className: 'k-title-2' }, q), crisis(q), out, step, stop].filter(Boolean)) };
   const past = chat.filter(t => t.a).slice(-4); chat.push(turn); draft = ''; openAsk();
   try { await loadAll(); } catch { step.textContent = ui().fail; return; }
   const found = findFor(q); step.textContent = ui().write; await Promise.all([Ask.ready, readyFor(found)]);
