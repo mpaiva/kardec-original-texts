@@ -77,7 +77,7 @@ td, th { border: 1px solid var(--line); padding: var(--space-xs) var(--space-sm)
   .bookhead > div { grid-template-columns: 96px 1fr; gap: var(--space-md); align-items: start; }
   .bookhead .k-cover span { display: none; }
 }
-@media (max-width: 560px) {
+@media (max-width: 640px) {
   .k-topbar { gap: 0 var(--space-xs); padding-inline: var(--space-sm); }
   .k-topbar .k-name { font: var(--type-title-3); }
   #nav-about { display: none; }
