@@ -46,7 +46,7 @@ The plugin is text only. It runs no code, collects no data and sends nothing to 
 
 ## Source and license
 
-The text is in the public domain. The instructions are under the MIT License. `NOTICE.md` has the edition, a link to the page images, and what was done to the text.
+The text is in the public domain. The instructions are under the MIT License. `NOTICE.md` has the edition, a link to the page scans, and what was done to the text.
 
 ## Independence
 

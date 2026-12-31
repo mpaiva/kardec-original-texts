@@ -10,11 +10,11 @@
 
 *Qu'est-ce que le spiritisme*, 8th edition, Paris, Didier et Cie, 1868. It was published during Kardec's life.
 
-The page images are in the [scan of the 1868 edition at Google Books](https://books.google.com/books?id=XLVvYJeqDssC).
+The pages can be seen in the [scan of the 1868 edition at Google Books](https://books.google.com/books?id=XLVvYJeqDssC).
 
 ## What was done to the text
 
-The text was read by machine from the page images, several times, and the readings were compared. Doubtful places were checked on the page images and corrected.
+The text was read by machine from the page scans, several times, and the readings were compared. Doubtful places were checked on the page scans and corrected.
 
 **Kept:** spelling, accents, chapter titles, item numbers and Kardec's own footnotes. Mistakes printed in the book are kept too.
 
