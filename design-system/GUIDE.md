@@ -14,12 +14,12 @@ Four settings change the look without touching a component:
 
 | Setting | Options | Use it for |
 | --- | --- | --- |
-| Mode | Light, Dark, Paper, High contrast light, High contrast dark | What the reader prefers. With none set, the website follows the device. |
+| Mode | Light, Dark, Paper, High contrast light, High contrast dark | What the reader prefers. Light is the default. |
 | Accent | Blue, Garnet, Navy, Green, Violet, Amber, Slate | Blue is the house accent. The others are for one app, one book or one section. |
 | Density | Comfortable, Compact | Compact is for desktop tools used with a mouse. |
 | Reading size | 0.85 to 1.5 | The reader's own text size. |
 
-Light and Dark are the two everyday themes, and every screen must work in both. Start by following the device, and let people choose with ThemeSwitch.
+Light and Dark are the two everyday themes, and every screen must work in both. Start in Light, and let people choose Dark or the setting of their device with ThemeSwitch.
 
 Any mode works with any accent. High contrast modes keep their own colors and ignore the accent.
 

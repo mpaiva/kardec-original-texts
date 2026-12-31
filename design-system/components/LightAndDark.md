@@ -6,7 +6,7 @@ height: 700
 
 The two everyday themes, side by side with the same parts. Light is white pages with `#1565C0`. Dark is near-black pages with a lighter blue, `#A3C2E6`, because the first one is too dim to read there.
 
-You provide `data-theme="light"` or `data-theme="dark"` on the page, or on any part of it. With no `data-theme`, the page follows the device. ThemeSwitch lets people choose.
+You provide `data-theme="light"` or `data-theme="dark"` on the page, or on any part of it. With no `data-theme`, the page is light. ThemeSwitch lets people choose.
 
 **Do** check a new screen in both. **Don't** write a color for one theme inside a screen. Use the token, and both themes follow.
 

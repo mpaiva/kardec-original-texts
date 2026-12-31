@@ -6,7 +6,7 @@ height: 740
 
 Try the whole system in one place: pick a mode, an accent and a density, and every part below follows. Only attributes change, never the components.
 
-You provide `data-theme`, `data-accent` and `data-density` on any element. Leave `data-theme` out and the page follows the device, including its contrast setting.
+You provide `data-theme`, `data-accent` and `data-density` on any element. Leave `data-theme` out and the page is light, or high contrast light when the device asks for more contrast.
 
 **Do** give a new app its own accent file and keep the rest. **Do** put `data-theme` and `data-accent` on the same element. **Don't** restyle a component inside one app. Change the token, or add a component here.
 

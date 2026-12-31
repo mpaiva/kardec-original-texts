@@ -31,13 +31,13 @@ On the web, change the look with attributes. Put `data-theme` and `data-accent` 
 
 ### Light and dark
 
-Without `data-theme`, the page follows the device: light or dark, and high contrast when the person asks for it. To let people choose, load `dist/theme.js` in the `head` and add the [ThemeSwitch](components/ThemeSwitch.md):
+Light is the default. Without `data-theme` the page is light, or high contrast light when the device asks for more contrast. With `data-theme="device"` on `html`, it follows the light or dark setting of the device. To let people choose, load `dist/theme.js` in the `head` and add the [ThemeSwitch](components/ThemeSwitch.md):
 
 ```html
 <script src="theme.js"></script>
 ```
 
-It remembers the choice on the device. In apps, turn the device settings into a mode:
+It starts in light and remembers the choice on the device. Apps start in light too. When a person chooses to follow the device, turn its settings into a mode:
 
 | For | How |
 | --- | --- |

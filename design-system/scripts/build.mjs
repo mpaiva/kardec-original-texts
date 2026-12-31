@@ -20,18 +20,18 @@ const everywhere = Object.entries(cssValue).filter(([g]) => g !== 'breakpoint').
 const scheme = m => 'color-scheme: ' + (m.dark ? 'dark' : 'light') + ';';
 const modeRows = m => [scheme(m), ...vars(mix(m, accents[0]))];
 const accentRows = (m, a) => { const c = mix(m, a); return vars(Object.fromEntries(accentKeys.map(k => [k, c[k]]))); };
-const M = Object.fromEntries(modes.map(m => [m.id, m])), auto = [['(prefers-color-scheme: dark)', 'dark'], ['(prefers-contrast: more)', 'contrast-light'], ['(prefers-contrast: more) and (prefers-color-scheme: dark)', 'contrast-dark']];
+const M = Object.fromEntries(modes.map(m => [m.id, m])), DEVICE = ':root[data-theme="device"]', auto = [['(prefers-color-scheme: dark)', 'dark', [DEVICE]], ['(prefers-contrast: more)', 'contrast-light', [':root:not([data-theme])', DEVICE]], ['(prefers-contrast: more) and (prefers-color-scheme: dark)', 'contrast-dark', [DEVICE]]];
 const indent = s => s.trimEnd().replace(/^/gm, '  ') + '\n';
 const TYPE = ':root, [data-theme], [data-accent]';
 const themeCss = [
   block(':root, [data-theme="light"]', modeRows(M.light)),
   ...modes.filter(m => m.id !== 'light').map(m => block(`[data-theme="${m.id}"]`, modeRows(m))),
-  '/* With no data-theme, the page follows the settings of the device. */\n',
-  ...auto.map(([q, id]) => `@media ${q} {\n${indent(block(':root:not([data-theme])', modeRows(M[id])))}}\n`)].join('');
+  '/* Light is the default. Only data-theme="device" follows the light or dark setting of the device. High contrast is kept in both. */\n',
+  ...auto.map(([q, id, sel]) => `@media ${q} {\n${indent(block(sel.join(', '), modeRows(M[id])))}}\n`)].join('');
 const accentCss = accents.map(a => [
   block(`[data-accent="${a.id}"]`, accentRows(M.light, a)),
   ...modes.filter(m => m.id !== 'light').map(m => block(`[data-theme="${m.id}"][data-accent="${a.id}"], [data-theme="${m.id}"] [data-accent="${a.id}"]:not([data-theme])`, accentRows(m, a))),
-  ...auto.map(([q, id]) => `@media ${q} {\n${indent(block(`:root[data-accent="${a.id}"]:not([data-theme]), :root:not([data-theme]) [data-accent="${a.id}"]:not([data-theme])`, accentRows(M[id], a)))}}\n`)].join('')).join('');
+  ...auto.map(([q, id, sel]) => `@media ${q} {\n${indent(block(sel.flatMap(s => [`${s}[data-accent="${a.id}"]`, `${s} [data-accent="${a.id}"]:not([data-theme])`]).join(', '), accentRows(M[id], a)))}}\n`)].join('')).join('');
 const typeCss = block(TYPE, groups.type.map(t => typeVar(t, t.value.fontSize.value))) + `@media (min-width: ${px(groups.breakpoint.find(t => t.name === 'medium').value)}) {\n${indent(block(TYPE, groups.type.filter(t => t.extra.wide).map(t => typeVar(t, t.extra.wide, t.extra.wideLine))))}}\n`;
 const densityCss = densities.map(d => block(`[data-density="${d.id}"]`, d.tokens.map(t => `--${t.css}: ${px(t.value)};`))).join('');
 const fixedCss = block(':root', [...vars(Object.fromEntries(Object.values(fixed).map(t => [t.name, t.hex]))), ...everywhere, '--reading-scale: 1;']);
@@ -184,7 +184,7 @@ out['preview.html'] = `<!DOCTYPE html>
 <style>body{margin:0}.part{padding-block:var(--space-xl);border-bottom:1px solid var(--line)}.part>.k-body p+p{margin-top:var(--space-xs)}.demo{padding:var(--space-md);margin-top:var(--space-md);border:1px solid var(--line)}</style>
 </head>
 <body class="k-page">
-<header class="k-topbar"><h1 class="k-title-2">Kardec design system</h1><div class="k-row" style="margin-inline-start:auto">${[['theme', 'Mode', opts(modes, 'Follow the device')], ['accent', 'Accent', opts(accents)], ['density', 'Density', opts(densities, 'Comfortable')]].map(([k, n, o]) => `<label>${n} <select data-k="${k}" style="min-height:44px;background:var(--surface);color:var(--ink)">${o}</select></label>`).join('')}</div></header>
+<header class="k-topbar"><h1 class="k-title-2">Kardec design system</h1><div class="k-row" style="margin-inline-start:auto">${[['theme', 'Mode', opts([...modes, { id: 'device', name: 'Follow the device' }])], ['accent', 'Accent', opts(accents)], ['density', 'Density', opts(densities, 'Comfortable')]].map(([k, n, o]) => `<label>${n} <select data-k="${k}" style="min-height:44px;background:var(--surface);color:var(--ink)">${o}</select></label>`).join('')}</div></header>
 <main class="k-wrap">
 ${parts.map((p, i) => `<section class="part" id="${p.name}"><h2 class="k-title-2">${p.name}</h2><div class="k-body">${md(p.doc)}</div><div class="demo">\n${p.html.replace(/ href="#"/g, ` href="#${p.name}"`)}\n</div></section>`).join('\n')}
 </main>
