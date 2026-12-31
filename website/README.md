@@ -24,7 +24,7 @@ This project is independent. It is not affiliated with Anthropic or any Spiritis
 
 ## API for other apps
 
-The build also makes a read-only API, as plain JSON files. The addresses start with https://mpaiva.github.io/kardec-original-texts/
+The build also makes a read-only API, as plain JSON files. The addresses start with https://kardec.dev/
 
 - `api/v1/books.json` lists the six books.
 - `api/v1/books/<book>.json` lists the chapters of one book, with titles in four languages.

@@ -89,7 +89,7 @@ There is also a small plugin that holds only *Qu'est-ce que le spiritisme*, Kard
 
 ## Website and API
 
-The same texts are also a [simple website to read and search the six books](https://mpaiva.github.io/kardec-original-texts/), with menus in English, Portuguese, Spanish and French. Developers can use the texts in their own apps through a free, read-only API. The [website guide](website/README.md) explains both.
+The same texts are also a [simple website to read and search the six books](https://kardec.dev/), with menus in English, Portuguese, Spanish and French. Developers can use the texts in their own apps through a free, read-only API. The [website guide](website/README.md) explains both.
 
 ## Sources and editions
 
