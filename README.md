@@ -20,6 +20,14 @@ If the texts do not answer your question, Claude says so. It should not guess or
 
 You do not need to know French.
 
+## Content notice
+
+Please read this before you use the plugin. Kardec's books were written in France in the 1850s and 1860s, and some parts can be hard to read.
+
+- **19th century language and ideas.** Some passages use words and ideas about race, peoples, women, disability and mental illness that are wrong and can hurt. They are quoted and translated as written, with a separate historical note. Quoting them does not mean agreeing with them.
+- **Suicide and death.** The books discuss suicide, grief and death, sometimes in harsh terms. *Le Ciel et l'Enfer* has a whole chapter on people who died by suicide. These are religious and moral views of the time, not medical or psychological advice. If you are thinking about harming yourself, please contact your local emergency number, a crisis line or someone you trust now.
+- **Religion.** The books teach a religious and philosophical doctrine, and they criticize some beliefs of other religions. The plugin presents what Kardec taught. It does not claim that it is true, and it does not ask you to believe it.
+
 ## Example questions
 
 **English**
@@ -93,7 +101,7 @@ The [notice on sources and editions](plugins/kardec-original-texts/NOTICE.md) ha
 - **Item numbers may differ from your book.** Other editions number some items differently. *Le Ciel et l'Enfer* has almost no item numbers in the first edition.
 - **Only six works are included.** Kardec's other writings are in the roadmap.
 - **Translations are made by Claude.** They are not official translations.
-- **Some passages are offensive today.** They reflect 19th century ideas about race, peoples, women and illness. They are quoted as written, with a short historical note.
+- **Some passages can be upsetting.** See the [content notice](#content-notice) above.
 - **This is not advice.** The texts are not medical, psychological or legal advice.
 
 ## Privacy

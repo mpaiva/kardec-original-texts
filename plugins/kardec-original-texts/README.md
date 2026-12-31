@@ -11,6 +11,14 @@ This plugin adds one skill to Claude. It answers questions about Allan Kardec's 
 
 The six works are *Le Livre des Esprits* (1860), *Le Livre des Médiums* (1862), *L'Évangile selon le spiritisme* (1866), *Le Ciel et l'Enfer* (1865), *La Genèse* (1868) and *Qu'est-ce que le spiritisme* (1868).
 
+## Content notice
+
+Please read this before you use the plugin. Kardec's books were written in France in the 1850s and 1860s, and some parts can be hard to read.
+
+- **19th century language and ideas.** Some passages use words and ideas about race, peoples, women, disability and mental illness that are wrong and can hurt. They are quoted and translated as written, with a separate historical note. Quoting them does not mean agreeing with them.
+- **Suicide and death.** The books discuss suicide, grief and death, sometimes in harsh terms. *Le Ciel et l'Enfer* has a whole chapter on people who died by suicide. These are religious and moral views of the time, not medical or psychological advice. If you are thinking about harming yourself, please contact your local emergency number, a crisis line or someone you trust now.
+- **Religion.** The books teach a religious and philosophical doctrine, and they criticize some beliefs of other religions. The plugin presents what Kardec taught. It does not claim that it is true, and it does not ask you to believe it.
+
 ## How to install it
 
 In Claude Code, type:
