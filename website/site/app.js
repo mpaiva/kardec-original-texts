@@ -1,0 +1,151 @@
+const $ = id => document.getElementById(id), store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+// Builds an element. Text is always set as text, never as HTML.
+const el = (tag, props = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (k === 'on') for (const [n, f] of Object.entries(v)) e.addEventListener(n, f); else if (k in e && k !== 'style') e[k] = v; else e.setAttribute(k, v); e.append(...kids.flat(Infinity).filter(x => x !== null && x !== undefined && x !== false && x !== '')); return e; };
+let lang = store.get('lang') || (navigator.language || 'en').slice(0, 2); if (!UI[lang]) lang = 'en';
+let toc = [], size = +store.get('size') || 1, chat = [], live = null, draft = '';
+const loaded = {}, ui = () => UI[lang], book = id => BOOKS.find(b => b.id === id);
+const REPO = 'https://github.com/mpaiva/kardec-original-texts';
+
+/* Names and citations */
+const chNum = c => +(c.id.match(/chapitre-(\d+)/)?.[1] || 0);
+const group = c => { if (c.b === 'genesis') { const n = chNum(c); return n ? 'genesis-' + (n < 13 ? 'a' : n < 16 ? 'b' : 'c') : ''; } return c.id.match(/^.+-(?:livre|partie)-\d/)?.[0] || ''; };
+const frParts = c => { const m = c.t.match(/^(?:(.*?)\. )?(Chapitre (?:premier|[IVXL]+))\. (.*)$/); if (!m) return { g: '', t: c.t }; return { g: m[1] || '', t: m[3].replace(/^[IVX]+\. /, '').replace(/^Petite conférence spirite\. /, '') }; };
+const chTitle = (c, l = lang) => l === 'fr' ? frParts(c).t : TITLES[c.id][l];
+const groupTitle = (c, l = lang) => { const g = group(c); return g ? (l === 'fr' ? frParts(c).g : GROUPS[g][l]) : ''; };
+const roman = n => { let s = ''; for (const [v, r] of [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) while (n >= v) { s += r; n -= v; } return s; };
+const edition = (b, l = lang) => (b.ed ? UI[l].ord[b.ed] + ' ' : '') + UI[l].ed + ', ' + b.y;
+const cite = (r, l = lang) => {
+  const c = toc.find(c => c.id === r.c), b = book(c.b), n = chNum(c), g = c.id.match(/(livre|partie)-(\d)/), P = { livre: { en: 'Book', pt: 'Livro', es: 'Libro', fr: 'Livre' }, partie: { en: 'Part', pt: 'Parte', es: 'Parte', fr: 'Partie' } };
+  const bits = [b.fr + ' (' + b.y + ')', g && P[g[1]][l] + ' ' + g[2], n ? UI[l].ch + ' ' + roman(n) : chTitle(c, l)];
+  if (r.n) bits.push((l === 'en' ? 'no. ' : 'nº ').replace('º', l === 'fr' ? '°' : 'º') + r.n); else if (r.h) bits.push(r.h.replace(/\.$/, '')); else if (n) bits.push(chTitle(c, l));
+  return bits.filter(Boolean).join(', ');
+};
+
+/* Loading */
+async function getJson(f) { const r = await fetch('data/' + f); if (!r.ok) throw new Error(f); return r.json(); }
+const loadBook = id => loaded[id] ??= getJson(id + '.json').then(rows => (Search.add(rows), rows)).catch(e => { delete loaded[id]; throw e; });
+const loadAll = () => Promise.all(BOOKS.map(b => loadBook(b.id)));
+
+/* Pieces */
+const cover = b => el('a', { className: 'cover', href: '#' + b.id, style: '--c:' + b.c, lang }, el('b', {}, b[lang]), el('span', {}, String(b.y)));
+const askForm = (label, value = '') => { const i = el('input', { id: 'q', type: 'text', placeholder: label, ariaLabel: label, value, autocomplete: 'off', on: { input: e => draft = e.target.value } }); return el('form', { className: 'ask', on: { submit: e => { e.preventDefault(); if (i.value.trim()) ask(i.value.trim()); } } }, i, el('button', { className: 'go' }, ui().go)); };
+const crisis = q => /suicid|kill myself|end my life|want to die|me matar|quero morrer|acabar com a minha vida|matarme|quiero morir|quitarme la vida|me tuer|envie de mourir|en finir/i.test(q) && el('div', { className: 'note' }, el('p', {}, ui().crisis + ' ', el('a', { href: 'https://findahelpline.com', rel: 'noopener' }, 'findahelpline.com'), '.'));
+async function copy(text, btn) { const was = btn.textContent; try { await navigator.clipboard.writeText(text); btn.textContent = ui().copied; } catch { btn.textContent = ui().nocopy; } setTimeout(() => btn.textContent = was, 2500); }
+
+/* One block of book text: paragraph, note, table or summary */
+function block(t, n) {
+  t = t.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0'); // keeps French punctuation on the same line
+  if (t.startsWith('|')) { const rows = t.split('\n').filter(l => !/^\|[-| :]+\|$/.test(l)).map(l => l.replace(/^\||\|$/g, '').split('|')); return el('div', { className: 'scroll' }, el('table', {}, rows.map((r, i) => el('tr', {}, r.map(c => el(i ? 'td' : 'th', {}, c.trim())))))); }
+  if (t.startsWith('>')) return el('blockquote', {}, t.replace(/^> ?/gm, ''));
+  if (/^\*[^*]+\*$/.test(t)) return el('p', { className: 'soft' }, el('em', {}, t.slice(1, -1)));
+  const m = n && t.match(/^(\d+(?:\.|°))( .*)$/s);
+  return m ? el('p', {}, el('span', { className: 'n' }, m[1]), m[2]) : el('p', {}, t.replace(/\*\*/g, ''));
+}
+const EXPLAIN = () => `Explain this French passage by Allan Kardec in ${ui().name}, in 3 to 5 short plain sentences for a beginner. Say what the text claims, as what Kardec taught and not as proven fact. Use only this passage. If it uses outdated or offensive 19th century ideas, say so briefly and respectfully. Reply with plain text only, no em-dashes.`;
+function itemView(r) {
+  const out = el('div', {}), fr = el('div', { className: 'fr' }), box = el('div', { className: 'item', id: r.id }, fr);
+  const units = r.t.map((t, i) => { const h = el('div', {}); fr.append(h); return Tr.attach(h, r.id + '.' + i, t, x => block(x, i === 0 && r.n)); });
+  const explain = el('button', { on: { click: async e => {
+    const b = e.target; if (out.firstChild) return out.replaceChildren();
+    b.disabled = true; const p = el('div', { className: 'tr' }, ui().busy); out.replaceChildren(p);
+    try { const a = await Ask.sample(EXPLAIN() + '\n\nPassage:\n' + r.t.join('\n\n'), { onText: ({ text }) => p.textContent = text }); p.textContent = a.text; p.append(el('small', {}, ui().exl)); }
+    catch (x) { p.textContent = x?.code === 'rate_limited' ? ui().trlimit : ui().trfail; } b.disabled = false; } } }, ui().ex);
+  const original = el('button', { on: { click: e => { const f = !units[0].french; units.forEach(u => { u.french = f; u.show(); }); e.target.textContent = f ? ui().showtr : ui().showfr; } } }, ui().showfr);
+  // Copy always gives the French words, and adds the translation when there is one.
+  const c = el('button', { on: { click: e => { const t = Tr.active() ? r.t.map((_, i) => Tr.get(r.id + '.' + i)) : []; copy('« ' + r.t.join('\n\n') + ' »\n\n' + (t.length && t.every(Boolean) ? t.join('\n\n') + '\n(' + ui().trl + ')\n\n' : '') + cite(r), e.target); } } }, ui().cp);
+  box.append(el('div', { className: 'acts' }, Tr.active() && original, Ask.sample && explain, c), out); return box;
+}
+
+/* Pages */
+function home() {
+  const u = ui();
+  return [el('section', { className: 'hero' }, el('div', { className: 'wrap' }, el('h1', {}, u.title), el('p', {}, u.lead), askForm(u.ph, draft), el('div', { className: 'try' }, u.tryq.map(q => el('button', { on: { click: () => ask(q) } }, q))), el('div', { className: 'shelf' }, BOOKS.map(cover))), el('div', { className: 'board' })),
+    el('section', { className: 'topics wrap' }, el('h2', {}, u.topics), el('ul', {}, TOPICS.filter(t => t.en).map(t => el('li', {}, el('button', { on: { click: () => results(t[lang], t) } }, t[lang])))))];
+}
+function bookPage(b) {
+  const u = ui(), list = toc.filter(c => c.b === b.id); let g = '';
+  const cont = b.id === 'spirits' || b.id === 'mediums' || b.id === 'what-is', max = Math.max(...list.map(c => c.hi || 0));
+  // The conclusion file sorts early by name, so it goes last here.
+  const rows = [...list.filter(c => !c.id.endsWith('conclusion')), ...list.filter(c => c.id.endsWith('conclusion'))].map(c => {
+    const gt = groupTitle(c), n = chNum(c), h = gt !== g && gt ? el('h2', {}, gt) : null; g = gt;
+    return [h, el('a', { href: '#' + c.id }, el('i', {}, n && !c.id.includes('entretien') ? roman(n) : ''), el('b', {}, chTitle(c), lang !== 'fr' && el('small', { lang: 'fr' }, frParts(c).t)), el('small', {}, c.lo ? u.num + ' ' + c.lo + (c.hi > c.lo ? '-' + c.hi : '') : ''))]; });
+  const inp = el('input', { id: 'num', type: 'number', min: 1, max, inputMode: 'numeric', ariaLabel: u.n });
+  return [el('section', { className: 'bookhead' }, el('div', { className: 'wrap' }, cover(b), el('div', {}, el('h1', {}, b[lang]), el('p', { className: 'soft' }, (lang !== 'fr' ? b.fr + '. ' : '') + edition(b)), el('p', {}, b.d[lang]),
+    cont && el('form', { className: 'jump', on: { submit: e => { e.preventDefault(); const n = +inp.value, c = list.find(c => c.lo && n >= c.lo && n <= c.hi); if (c) location.hash = c.id + '-n' + n; } } }, el('label', { htmlFor: 'num' }, u.n), inp, el('button', {}, u.open)))),
+    ), el('section', { className: 'toc wrap' }, rows)];
+}
+async function chapter(c, target) {
+  const u = ui(), b = book(c.b), rows = (await Promise.all([loadBook(c.b), Ask.ready]))[0].filter(r => r.c === c.id), order = [...toc.filter(x => x.b === c.b && !x.id.endsWith('conclusion')), ...toc.filter(x => x.b === c.b && x.id.endsWith('conclusion'))], i = order.indexOf(c), n = chNum(c);
+  let h = ''; const body = el('div', {}); body.style.setProperty('--size', size);
+  for (const r of rows) { if (r.h && r.h !== h) { const hd = el('div', { className: 'fr' }); body.append(hd); Tr.attach(hd, r.id + '.h', r.h, x => el('h2', {}, x)); } h = r.h; body.append(itemView(r)); }
+  if (target) body.querySelector('#' + CSS.escape(target))?.classList.add('hit');
+  const zoom = d => () => { size = Math.min(1.5, Math.max(.85, +(size + d).toFixed(2))); store.set('size', size); body.style.setProperty('--size', size); };
+  return [el('article', { className: 'read' }, el('p', { className: 'crumb' }, el('a', { href: '#' + b.id }, b[lang]), groupTitle(c) && ' / ' + groupTitle(c)), el('h1', {}, chTitle(c)),
+    el('p', { className: 'soft' }, [n && !c.id.includes('entretien') && u.ch + ' ' + roman(n), lang !== 'fr' && u.orig + ': ' + frParts(c).t, edition(b)].filter(Boolean).join('. ')),
+    el('div', { className: 'tools' }, el('span', { className: 'soft' }, u.size), el('button', { ariaLabel: u.size + ' -', on: { click: zoom(-.1) } }, 'A−'), el('button', { ariaLabel: u.size + ' +', on: { click: zoom(.1) } }, 'A+'), lang !== 'fr' && Ask.sample && el('button', { id: 'both', on: { click: () => { Tr.on = !Tr.on; store.set('fr', Tr.on ? '0' : '1'); render(); } } }, Tr.on ? u.allfr : u.alltr)),
+    lang !== 'fr' && el('p', { className: 'soft', id: 'trline' }, Tr.active() ? u.trnote : Ask.sample ? '' : u.noai),
+    c.id === 'heaven-partie-2-chapitre-05' && el('div', { className: 'note' }, el('p', {}, u.old), el('p', {}, u.crisis + ' ', el('a', { href: 'https://findahelpline.com' }, 'findahelpline.com'), '.')), body,
+    el('div', { className: 'pn' }, order[i - 1] && el('a', { className: 'btn', href: '#' + order[i - 1].id }, '← ' + chTitle(order[i - 1])), order[i + 1] && el('a', { className: 'btn', href: '#' + order[i + 1].id }, chTitle(order[i + 1]) + ' →')))];
+}
+const marked = (s, words) => { const f = [...s].map(c => { const k = fold(c); return k.length === 1 ? k : k[0] || ' '; }).join(''), out = []; let i = 0; while (i < s.length) { let bi = -1, bw = ''; for (const w of words) { let j = f.indexOf(w, i); while (j > 0 && /[a-z]/.test(f[j - 1])) j = f.indexOf(w, j + 1); if (j >= 0 && (bi < 0 || j < bi)) { bi = j; bw = w; } } if (bi < 0) break; let e = bi + bw.length; while (/[a-z]/.test(f[e] || '')) e++; out.push(s.slice(i, bi), el('mark', {}, s.slice(bi, e))); i = e; } out.push(s.slice(i)); return out; };
+const snip = (r, found) => { const s = Search.snippet(r, found.words), p = el('p', {}); if (!Tr.watch) Tr.start(); Tr.attach(p, r.id + '.s' + s.length + s.slice(0, 24), s, (x, t) => t ? x : marked(x, found.words)); return p; };
+const list = (q, found) => found.list.length ? [el('h3', {}, ui().res), found.list.map(r => el('div', { className: 'res' }, el('a', { href: '#' + r.id }, cite(r)), snip(r, found)))] : [el('p', {}, ui().none)];
+const ownAi = (q, found) => found.list.length ? el('div', { className: 'note' }, el('h3', {}, ui().ownai), el('p', {}, ui().ownp), el('button', { className: 'go', on: { click: e => copy(Ask.prompt(q, found.list, found.words), e.target) } }, ui().ownb)) : '';
+function answerView(text, done) {
+  return Ask.parse(text).map((x, i, all) => {
+    if (x.p) return /^(QUOTE|TRANSL|SOURCE?)/.test(x.p) && !done ? '' : el('p', {}, x.p);
+    if (!done && i === all.length - 1 && !x.id) return '';
+    const r = Ask.check(x.q, x.id); if (!r) return done ? el('p', { className: 'soft' }, ui().badq) : '';
+    return el('div', { className: 'quote' }, el('p', { className: 'fr', lang: 'fr' }, '« ' + x.q.replace(/^[«"“]\s*|\s*[»"”]$/g, '') + ' »'), x.tr && el('p', {}, x.tr, el('small', {}, ui().trl)), el('p', { className: 'src' }, el('a', { href: '#' + r.id, title: ui().srcs }, cite(r)), el('span', { className: 'ok' }, ui().okq)));
+  });
+}
+const askPage = () => el('div', { className: 'askpage' }, el('h1', {}, ui().ask), askForm(chat.length ? ui().more : ui().ph, draft), el('p', { className: 'soft', id: 'ailine', hidden: !Ask.sample }, ui().ailine), el('div', { id: 'turns' }, [...chat].reverse().map(t => t.view)));
+async function results(q, topic) {
+  const turn = { q, view: el('section', { className: 'turn' }, el('h2', {}, q), el('p', { className: 'soft' }, ui().load)) }; chat.push(turn); draft = ''; openAsk();
+  try { await loadAll(); } catch { turn.view.lastChild.textContent = ui().fail; return; }
+  await Ask.ready;
+  const f = Search.find(new Map(topic.f.map((w, i) => [fold(w), i ? 1 : 1.6]))); turn.view.replaceChildren(...[el('h2', {}, q), crisis(q), ...list(q, f).flat(), !Ask.sample && ownAi(q, f)].filter(Boolean));
+}
+const openAsk = () => { if (location.hash === '#ask') render(); else location.hash = 'ask'; };
+async function ask(q) {
+  live?.abort(); const stopper = live = new AbortController();
+  const out = el('div', { className: 'answer', ariaLive: 'polite' }), step = el('p', { className: 'soft' }, ui().load), stop = el('button', { hidden: true, on: { click: () => stopper.abort() } }, ui().stop), turn = { q, view: el('section', { className: 'turn' }, ...[el('h2', {}, q), crisis(q), out, step, stop].filter(Boolean)) };
+  const past = chat.filter(t => t.a).slice(-4); chat.push(turn); draft = ''; openAsk();
+  try { await loadAll(); } catch { step.textContent = ui().fail; return; }
+  const found = Search.find(Search.terms(q)); step.textContent = ui().write; await Ask.ready;
+  if (stopper.signal.aborted) return step.remove();
+  if (!Ask.sample) { step.remove(); const f = ownAi(q, found); out.append(...[...list(q, found).flat(), f].filter(Boolean)); return; }
+  stop.hidden = false; $('ailine')?.removeAttribute('hidden');
+  try {
+    const a = await Ask.run([...past.flatMap(t => [{ role: 'user', content: t.q }, { role: 'assistant', content: t.a }]), { role: 'user', content: q }], { signal: stopper.signal, onStep: s => step.textContent = s + '…', onText: t => out.replaceChildren(...answerView(t, false).filter(Boolean)) });
+    turn.a = a.text; out.replaceChildren(...answerView(a.text, true).filter(Boolean));
+  } catch (x) { if (!stopper.signal.aborted) out.replaceChildren(...[el('p', {}, x?.code === 'rate_limited' ? ui().limit : ui().err), ...list(q, found).flat(), ownAi(q, found)].filter(Boolean)); }
+  step.remove(); stop.remove();
+}
+const ABOUT = {
+en:[['What this is','A simple way to read and question six books by Allan Kardec, from French editions printed while Kardec was alive. Chapter titles in English are our own translations. The original books are in French. On claude.ai, Claude translates them as you read, and the French is one tap away.'],['How answers work','The AI searches the books, reads the passages, then answers. The page compares each quote with the book letter by letter and removes any that do not match. The explanation and the translation can still be wrong, so open the passage and check. These are the teachings of Kardec, not proven facts.'],['Old language','The books are from the 1860s. Some passages about race, women, illness and suicide are outdated or offensive. They are shown as printed.'],['Your privacy','There is no account and no tracking. Your language, text size and translations stay in your browser. If you ask the AI, your question goes to Claude under your own account.'],['Texts and licence',"Kardec's texts are in the public domain. The transcription of Le Livre des Esprits comes from French Wikisource under the CC BY-SA 4.0 licence, with corrections. The code is under the MIT licence."]],
+pt:[['O que é','Um jeito simples de ler e consultar seis livros de Allan Kardec, em edições francesas impressas enquanto Kardec estava vivo. Os títulos dos capítulos em português são traduções nossas. Os livros originais estão em francês. No claude.ai, o Claude traduz enquanto você lê, e o francês fica a um toque.'],['Como funcionam as respostas','A IA pesquisa os livros, lê os trechos e depois responde. A página compara cada citação com o livro, letra por letra, e retira as que não correspondem. A explicação e a tradução ainda podem ter erros, então abra o trecho e confira. São os ensinamentos de Kardec, não fatos comprovados.'],['Linguagem antiga','Os livros são dos anos 1860. Alguns trechos sobre raça, mulheres, doença e suicídio são ultrapassados ou ofensivos. Aparecem como foram impressos.'],['Sua privacidade','Não há conta nem rastreamento. O idioma, o tamanho do texto e as traduções ficam no seu navegador. Se você perguntar à IA, a pergunta vai para o Claude na sua própria conta.'],['Textos e licença','Os textos de Kardec estão em domínio público. A transcrição de Le Livre des Esprits vem do Wikisource em francês, sob a licença CC BY-SA 4.0, com correções. O código está sob a licença MIT.']],
+es:[['Qué es','Una forma sencilla de leer y consultar seis libros de Allan Kardec, en ediciones francesas impresas en vida de Kardec. Los títulos de los capítulos en español son traducciones nuestras. Los libros originales están en francés. En claude.ai, Claude los traduce mientras lee, y el francés queda a un toque.'],['Cómo funcionan las respuestas','La IA busca en los libros, lee los pasajes y luego responde. La página compara cada cita con el libro, letra por letra, y quita las que no coinciden. La explicación y la traducción pueden tener errores, así que abra el pasaje y compruebe. Son las enseñanzas de Kardec, no hechos probados.'],['Lenguaje antiguo','Los libros son de la década de 1860. Algunos pasajes sobre raza, mujeres, enfermedad y suicidio son anticuados u ofensivos. Se muestran como se imprimieron.'],['Su privacidad','No hay cuenta ni rastreo. El idioma, el tamaño del texto y las traducciones quedan en su navegador. Si pregunta a la IA, la pregunta va a Claude con su propia cuenta.'],['Textos y licencia','Los textos de Kardec son de dominio público. La transcripción de Le Livre des Esprits viene de Wikisource en francés, con licencia CC BY-SA 4.0 y correcciones. El código tiene licencia MIT.']],
+fr:[['Ce que c\'est','Un moyen simple de lire et d\'interroger six livres d\'Allan Kardec, dans des éditions imprimées de son vivant.'],['Comment marchent les réponses','L\'IA cherche dans les livres, lit les passages, puis répond. La page compare chaque citation au livre, lettre par lettre, et retire celles qui ne correspondent pas. L\'explication peut contenir des erreurs : ouvrez le passage pour vérifier. Ce sont les enseignements de Kardec, non des faits prouvés.'],['Langage ancien','Les livres datent des années 1860. Certains passages sur les races, les femmes, la maladie et le suicide sont dépassés ou offensants. Ils sont montrés tels qu\'imprimés.'],['Vie privée','Pas de compte, pas de suivi. La langue et la taille du texte restent dans votre navigateur. Si vous interrogez l\'IA, la question va à Claude avec votre propre compte.'],['Textes et licence','Les textes de Kardec sont dans le domaine public. La transcription du Livre des Esprits vient de Wikisource, sous licence CC BY-SA 4.0, avec des corrections. Le code est sous licence MIT.']]};
+const aboutPage = () => el('div', { className: 'read about' }, el('h1', {}, ui().about), ABOUT[lang].map(([h, p]) => [el('h2', {}, h), el('p', {}, p)]), el('h2', {}, ui().books), BOOKS.map(b => el('p', {}, b.fr + ', ' + edition(b))), el('p', {}, el('a', { href: REPO }, ui().code)));
+
+/* Routing: each page has a plain #name */
+let turnNo = 0;
+async function render() {
+  const mine = ++turnNo, u = ui(), h = decodeURIComponent(location.hash.slice(1)); document.documentElement.lang = lang; $('lang').value = lang;
+  $('nav-books').textContent = u.books; $('nav-ask').textContent = u.ask; $('nav-about').textContent = u.about; $('foot').replaceChildren(el('p', {}, u.foot + ' ', el('a', { href: '#about' }, u.about), ' · ', el('a', { href: REPO }, u.code)));
+  const b = book(h), c = toc.filter(c => h === c.id || h.startsWith(c.id + '-')).sort((a, z) => z.id.length - a.id.length)[0]; let page;
+  Tr.start();
+  try { page = h === 'ask' ? [askPage()] : h === 'about' ? [aboutPage()] : b ? bookPage(b) : c ? await chapter(c, h !== c.id && h) : home(); } catch { page = [el('p', { className: 'wrap wait' }, u.fail)]; }
+  if (mine !== turnNo) return;
+  $('view').replaceChildren(...page.flat(Infinity).filter(Boolean));
+  for (const [id, on] of [['nav-ask', h === 'ask'], ['nav-about', h === 'about'], ['nav-books', h !== 'ask' && h !== 'about']]) on ? $(id).setAttribute('aria-current', 'page') : $(id).removeAttribute('aria-current');
+  const hit = document.querySelector('.hit'); hit ? hit.scrollIntoView() : scrollTo(0, 0);
+}
+$('lang').addEventListener('change', e => { lang = e.target.value; store.set('lang', lang); render(); });
+addEventListener('hashchange', render); Tr.on = store.get('fr') !== '1';
+window.claude?.hot?.snapshot?.(() => ({ draft }));
+(async () => {
+  draft = window.claude?.hot?.data?.draft || ''; Ask.init().then(s => { if (s) $('ailine')?.removeAttribute('hidden'); });
+  try { toc = await getJson('toc.json'); await render(); loadAll().catch(() => {}); } catch { $('wait').textContent = ui().fail; }
+})();

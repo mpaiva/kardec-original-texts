@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kardec in his own words</title>
+<meta name="claude:search" content="A reading and study website for six books by Allan Kardec. Readers browse by book and chapter, read a translation made by Claude or the original French, search by topic in English, Portuguese, Spanish or French, and ask questions answered with word for word quotes and links to the passage. The home page shows a shelf of six cloth-bound books on a rose background. Also known as a Spiritism library, a Kardec reader or a simpler Kardecpedia.">
+<meta name="description" content="Read, search and ask about Allan Kardec's six main books, from the original French text.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Old+Standard+TT:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">Kardec</a>
+  <nav><a href="#" id="nav-books"></a><a href="#ask" id="nav-ask"></a><a href="#about" id="nav-about"></a></nav>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option><option value="fr">Français</option></select>
+</header>
+<main id="view" tabindex="-1"><p class="wrap wait" id="wait">Loading the books…</p></main>
+<footer id="foot"></footer>
+<script src="titles.js"></script>
+<script src="words.js"></script>
+<script src="search.js"></script>
+<script src="ask.js"></script>
+<script src="translate.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

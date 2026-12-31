@@ -87,6 +87,10 @@ There is also a small plugin that holds only *Qu'est-ce que le spiritisme*, Kard
 3. Upload the zip file as a skill. The menus change over time, so follow the [help article about using skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 4. Ask a question in a new conversation.
 
+## Website and API
+
+The same texts are also a [simple website to read and search the six books](https://mpaiva.github.io/kardec-original-texts/), with menus in English, Portuguese, Spanish and French. Developers can use the texts in their own apps through a free, read-only API. The [website guide](website/README.md) explains both.
+
 ## Sources and editions
 
 All editions were published during Kardec's life. He died on March 31, 1869.

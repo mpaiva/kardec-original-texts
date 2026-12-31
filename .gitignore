@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 /sources/
 /work/
+
+# Made by the website build
+/website/site/data/
+/website/site/api/
