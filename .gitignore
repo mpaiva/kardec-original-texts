@@ -8,3 +8,5 @@ __pycache__/
 /website/site/data/
 /website/site/api/
 /website/site/design/
+/website/site/icons/
+/website/site/sw.js
