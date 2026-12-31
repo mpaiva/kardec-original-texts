@@ -1031,7 +1031,7 @@ select.k-input { appearance: none; padding-inline-end: var(--space-2xl); }
 /* Books */
 .k-cover { --edge: color-mix(in srgb, var(--gilt) 60%, transparent); position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 2 / 2.95; padding: 12% 7% 9% 12%; border-radius: var(--radius-xs); background: linear-gradient(90deg, color-mix(in srgb, var(--cloth), black 25%) 0 5%, color-mix(in srgb, var(--cloth), white 12%) 6%, transparent 9%), var(--cloth); box-shadow: var(--shadow-book); color: var(--gilt); container-type: inline-size; text-align: center; text-decoration: none; transition: transform var(--duration-base) var(--ease-standard); }
 .k-cover::after { content: ""; position: absolute; inset: 4% 5% 4% 10%; border: 1px solid var(--edge); pointer-events: none; }
-.k-cover b { font: 600 1rem/1.12 var(--font-read); font-variation-settings: "opsz" 72; letter-spacing: -.01em; font-size: clamp(.8125rem, 15cqi, 1.75rem); line-height: 1.12; hyphens: auto; overflow-wrap: break-word; }
+.k-cover b { font: 600 1rem/1.12 var(--font-read); font-variation-settings: "opsz" 72; letter-spacing: -.01em; font-size: clamp(.8125rem, 15cqi, 1.75rem); line-height: 1.12; hyphens: auto; hyphenate-limit-chars: 8 4 3; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 3; overflow-wrap: break-word; }
 .k-cover span { padding-bottom: 6%; font: var(--type-small); }
 a.k-cover:hover { transform: translateY(-6px); }
 .k-cover-spirits { --cloth: var(--cloth-spirits); } .k-cover-mediums { --cloth: var(--cloth-mediums); } .k-cover-gospel { --cloth: var(--cloth-gospel); }
