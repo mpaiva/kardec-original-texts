@@ -1,0 +1,60 @@
+{
+  "$description": "The Mediums' Book cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Blue"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.blue.600}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.blue.700}"
+      },
+      "focus": {
+        "$value": "{primitive.blue.600}"
+      },
+      "band": {
+        "$value": "{primitive.blue.150}"
+      },
+      "highlight": {
+        "$value": "{primitive.blue.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.blue.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.blue.600}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.blue.200}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.blue.100}"
+      },
+      "focus": {
+        "$value": "{primitive.blue.200}"
+      },
+      "band": {
+        "$value": "{primitive.blue.650}"
+      },
+      "highlight": {
+        "$value": "{primitive.blue.650}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.blue.750}"
+      },
+      "shelf": {
+        "$value": "{primitive.blue.800}"
+      }
+    }
+  }
+}

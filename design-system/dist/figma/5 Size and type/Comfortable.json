@@ -1,0 +1,333 @@
+{
+ "space": {
+  "1": {
+   "$type": "dimension",
+   "$value": {
+    "value": 4,
+    "unit": "px"
+   },
+   "$description": "Between an icon and its word."
+  },
+  "2": {
+   "$type": "dimension",
+   "$value": {
+    "value": 8,
+    "unit": "px"
+   },
+   "$description": "Between controls in a row."
+  },
+  "3": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Inside fields and rows."
+  },
+  "4": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   },
+   "$description": "Inside notes and cards, and the page edge on phones."
+  },
+  "5": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   },
+   "$description": "Between two short links."
+  },
+  "6": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Between groups in a page."
+  },
+  "8": {
+   "$type": "dimension",
+   "$value": {
+    "value": 32,
+    "unit": "px"
+   },
+   "$description": "Page edge on wide screens."
+  },
+  "10": {
+   "$type": "dimension",
+   "$value": {
+    "value": 40,
+    "unit": "px"
+   },
+   "$description": "Between sections on phones."
+  },
+  "14": {
+   "$type": "dimension",
+   "$value": {
+    "value": 56,
+    "unit": "px"
+   },
+   "$description": "Between sections on wide screens."
+  },
+  "16": {
+   "$type": "dimension",
+   "$value": {
+    "value": 64,
+    "unit": "px"
+   },
+   "$description": "Under the last thing on a page."
+  }
+ },
+ "radius": {
+  "sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 2,
+    "unit": "px"
+   },
+   "$description": "Book corners and marked text."
+  },
+  "md": {
+   "$type": "dimension",
+   "$value": {
+    "value": 4,
+    "unit": "px"
+   },
+   "$description": "Buttons, fields and notes."
+  },
+  "lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Dialogs and bottom sheets."
+  },
+  "full": {
+   "$type": "dimension",
+   "$value": {
+    "value": 999,
+    "unit": "px"
+   },
+   "$description": "Switches, filter chips and round buttons."
+  }
+ },
+ "size": {
+  "target": {
+   "$type": "dimension",
+   "$value": {
+    "value": 44,
+    "unit": "px"
+   },
+   "$description": "Smallest height and width of anything you tap."
+  },
+  "control": {
+   "$type": "dimension",
+   "$value": {
+    "value": 44,
+    "unit": "px"
+   },
+   "$description": "Height of buttons and fields."
+  },
+  "control-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 52,
+    "unit": "px"
+   },
+   "$description": "Height of the main question field."
+  },
+  "row": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   },
+   "$description": "Space above and below the words in a list row."
+  },
+  "icon": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   },
+   "$description": "Icons beside words."
+  },
+  "icon-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   },
+   "$description": "Icons in bars and round buttons."
+  },
+  "measure": {
+   "$type": "dimension",
+   "$value": {
+    "value": 740,
+    "unit": "px"
+   },
+   "$description": "Widest column of book text."
+  },
+  "page": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1120,
+    "unit": "px"
+   },
+   "$description": "Widest page."
+  },
+  "border": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1,
+    "unit": "px"
+   },
+   "$description": "Dividers."
+  },
+  "border-control": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1.5,
+    "unit": "px"
+   },
+   "$description": "Fields and outline buttons."
+  },
+  "focus": {
+   "$type": "dimension",
+   "$value": {
+    "value": 3,
+    "unit": "px"
+   },
+   "$description": "Thickness of the focus ring."
+  }
+ },
+ "breakpoint": {
+  "md": {
+   "$type": "dimension",
+   "$value": {
+    "value": 760,
+    "unit": "px"
+   },
+   "$description": "From here: wide headings, six books in a row."
+  },
+  "lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1024,
+    "unit": "px"
+   },
+   "$description": "From here: French and translation side by side."
+  }
+ },
+ "text": {
+  "display": {
+   "$type": "dimension",
+   "$value": {
+    "value": 34,
+    "unit": "px"
+   }
+  },
+  "title-1": {
+   "$type": "dimension",
+   "$value": {
+    "value": 30,
+    "unit": "px"
+   }
+  },
+  "title-2": {
+   "$type": "dimension",
+   "$value": {
+    "value": 24,
+    "unit": "px"
+   }
+  },
+  "title-3": {
+   "$type": "dimension",
+   "$value": {
+    "value": 21,
+    "unit": "px"
+   }
+  },
+  "topic": {
+   "$type": "dimension",
+   "$value": {
+    "value": 19,
+    "unit": "px"
+   }
+  },
+  "lead": {
+   "$type": "dimension",
+   "$value": {
+    "value": 17,
+    "unit": "px"
+   }
+  },
+  "body": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "label": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "small": {
+   "$type": "dimension",
+   "$value": {
+    "value": 14,
+    "unit": "px"
+   }
+  },
+  "tab": {
+   "$type": "dimension",
+   "$value": {
+    "value": 14,
+    "unit": "px"
+   }
+  },
+  "reading": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  },
+  "reading-note": {
+   "$type": "dimension",
+   "$value": {
+    "value": 16,
+    "unit": "px"
+   }
+  },
+  "reading-summary": {
+   "$type": "dimension",
+   "$value": {
+    "value": 18,
+    "unit": "px"
+   }
+  }
+ },
+ "font": {
+  "display": {
+   "$type": "fontFamily",
+   "$value": "Old Standard TT"
+  },
+  "ui": {
+   "$type": "fontFamily",
+   "$value": "Figtree"
+  },
+  "read": {
+   "$type": "fontFamily",
+   "$value": "Literata"
+  }
+ }
+}

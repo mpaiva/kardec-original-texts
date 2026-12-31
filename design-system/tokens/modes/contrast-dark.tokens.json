@@ -1,0 +1,95 @@
+{
+  "$description": "Text at 7:1 or more on black. Accents do not change it.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "High contrast dark"
+    }
+  },
+  "color": {
+    "$type": "color",
+    "surface": {
+      "$value": "{primitive.black}",
+      "$description": "Page background. Text on it: ink, ink-soft, accent, success, warning, danger."
+    },
+    "surface-soft": {
+      "$value": "{primitive.black}",
+      "$description": "Quiet areas on the page: notes, explanations, the opened passage. Text on it: ink, ink-soft, accent."
+    },
+    "surface-raised": {
+      "$value": "{primitive.black}",
+      "$description": "Sheets, dialogs, menus and toasts that sit above the page. Text on it: ink, ink-soft, accent."
+    },
+    "band": {
+      "$value": "{primitive.black}",
+      "$description": "The colored band behind the top bar and the opening of the home page. Text on it: ink, accent."
+    },
+    "shelf": {
+      "$value": "{primitive.black}",
+      "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
+    },
+    "highlight": {
+      "$value": "{primitive.rose.650}",
+      "$description": "Behind the words a search found. Text on it: ink."
+    },
+    "ink": {
+      "$value": "{primitive.white}",
+      "$description": "Main text and headings, on surface, surface-soft, surface-raised, band and highlight."
+    },
+    "ink-soft": {
+      "$value": "{primitive.plum.100}",
+      "$description": "Second-level text: notes, editions, captions and placeholders. On surface, surface-soft and surface-raised, not on band."
+    },
+    "on-shelf": {
+      "$value": "{primitive.white}",
+      "$description": "Text and links on shelf."
+    },
+    "line": {
+      "$value": "{primitive.rose.250}",
+      "$description": "Thin divider between rows. Decoration only: never the only sign that something is a control."
+    },
+    "line-control": {
+      "$value": "{primitive.white}",
+      "$description": "Border of fields and outline buttons. At least 3:1 on surface, surface-soft and band."
+    },
+    "accent": {
+      "$value": "{primitive.plum.110}",
+      "$description": "Links, the main button and the selected state. On surface, surface-soft, surface-raised and band."
+    },
+    "accent-hover": {
+      "$value": "{primitive.plum.60}",
+      "$description": "The main button while the pointer is over it or it is pressed."
+    },
+    "on-accent": {
+      "$value": "{primitive.plum.850}",
+      "$description": "Text and icons on accent and accent-hover."
+    },
+    "focus": {
+      "$value": "{primitive.plum.110}",
+      "$description": "The focus ring. At least 3:1 on surface, surface-soft, surface-raised and band."
+    },
+    "success": {
+      "$value": "{primitive.green.110}",
+      "$description": "Checked and confirmed: a quote that matches the book. Always with an icon and words. On surface, surface-soft and success-soft."
+    },
+    "success-soft": {
+      "$value": "{primitive.black}",
+      "$description": "Background of a success message. Text on it: ink, success."
+    },
+    "warning": {
+      "$value": "{primitive.amber.110}",
+      "$description": "Needs care: an AI translation nobody has checked. Always with an icon and words. On surface, surface-soft and warning-soft."
+    },
+    "warning-soft": {
+      "$value": "{primitive.black}",
+      "$description": "Background of a warning message. Text on it: ink, warning."
+    },
+    "danger": {
+      "$value": "{primitive.red.150}",
+      "$description": "Something failed or will be removed. Always with an icon and words. On surface, surface-soft and danger-soft."
+    },
+    "danger-soft": {
+      "$value": "{primitive.black}",
+      "$description": "Background of an error message. Text on it: ink, danger."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$description": "What Is Spiritism cloth.",
+  "$extensions": {
+    "dev.kardec": {
+      "name": "Slate"
+    }
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.slate.650}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.slate.750}"
+      },
+      "focus": {
+        "$value": "{primitive.slate.650}"
+      },
+      "band": {
+        "$value": "{primitive.slate.150}"
+      },
+      "highlight": {
+        "$value": "{primitive.slate.150}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.slate.50}"
+      },
+      "shelf": {
+        "$value": "{primitive.slate.750}"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "accent": {
+        "$value": "{primitive.slate.160}"
+      },
+      "accent-hover": {
+        "$value": "{primitive.slate.100}"
+      },
+      "focus": {
+        "$value": "{primitive.slate.160}"
+      },
+      "band": {
+        "$value": "{primitive.slate.650}"
+      },
+      "highlight": {
+        "$value": "{primitive.slate.650}"
+      },
+      "surface-soft": {
+        "$value": "{primitive.slate.760}"
+      },
+      "shelf": {
+        "$value": "{primitive.slate.850}"
+      }
+    }
+  }
+}

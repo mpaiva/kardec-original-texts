@@ -1,0 +1,654 @@
+{
+  "$description": "Everything that stays the same in every mode and accent.",
+  "color": {
+    "$type": "color",
+    "cloth-spirits": {
+      "$value": "{primitive.garnet.600}",
+      "$description": "Cloth cover of The Spirits' Book. Text on it: gilt. The same in every mode."
+    },
+    "cloth-mediums": {
+      "$value": "{primitive.blue.600}",
+      "$description": "Cloth cover of The Mediums' Book. Text on it: gilt. The same in every mode."
+    },
+    "cloth-gospel": {
+      "$value": "{primitive.jade.600}",
+      "$description": "Cloth cover of The Gospel According to Spiritism. Text on it: gilt. The same in every mode."
+    },
+    "cloth-heaven": {
+      "$value": "{primitive.violet.650}",
+      "$description": "Cloth cover of Heaven and Hell. Text on it: gilt. The same in every mode."
+    },
+    "cloth-genesis": {
+      "$value": "{primitive.ochre.500}",
+      "$description": "Cloth cover of Genesis. Text on it: gilt. The same in every mode."
+    },
+    "cloth-what-is": {
+      "$value": "{primitive.slate.750}",
+      "$description": "Cloth cover of What Is Spiritism. Text on it: gilt. The same in every mode."
+    },
+    "gilt": {
+      "$value": "{primitive.gold.100}",
+      "$description": "Lettering and frame on every cloth cover. Never on the page."
+    },
+    "scrim": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1059,
+          0.0588,
+          0.1255
+        ],
+        "alpha": 0.6,
+        "hex": "#1b0f20"
+      },
+      "$description": "Behind a dialog or bottom sheet."
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Between an icon and its word."
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Between controls in a row."
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Inside fields and rows."
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "Inside notes and cards, and the page edge on phones."
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "Between two short links."
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Between groups in a page."
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "Page edge on wide screens."
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "Between sections on phones."
+    },
+    "14": {
+      "$value": {
+        "value": 56,
+        "unit": "px"
+      },
+      "$description": "Between sections on wide screens."
+    },
+    "16": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "Under the last thing on a page."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "Book corners and marked text."
+    },
+    "md": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Buttons, fields and notes."
+    },
+    "lg": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Dialogs and bottom sheets."
+    },
+    "full": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      },
+      "$description": "Switches, filter chips and round buttons."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "target": {
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "Smallest height and width of anything you tap."
+    },
+    "control": {
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "Height of buttons and fields."
+    },
+    "control-lg": {
+      "$value": {
+        "value": 52,
+        "unit": "px"
+      },
+      "$description": "Height of the main question field."
+    },
+    "row": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Space above and below the words in a list row."
+    },
+    "icon": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "Icons beside words."
+    },
+    "icon-lg": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Icons in bars and round buttons."
+    },
+    "measure": {
+      "$value": {
+        "value": 740,
+        "unit": "px"
+      },
+      "$description": "Widest column of book text."
+    },
+    "page": {
+      "$value": {
+        "value": 1120,
+        "unit": "px"
+      },
+      "$description": "Widest page."
+    },
+    "border": {
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "Dividers."
+    },
+    "border-control": {
+      "$value": {
+        "value": 1.5,
+        "unit": "px"
+      },
+      "$description": "Fields and outline buttons."
+    },
+    "focus": {
+      "$value": {
+        "value": 3,
+        "unit": "px"
+      },
+      "$description": "Thickness of the focus ring."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": {
+        "value": 0.12,
+        "unit": "s"
+      },
+      "$description": "Color changes on press and hover."
+    },
+    "base": {
+      "$value": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "$description": "A book lifting, a switch moving."
+    },
+    "slow": {
+      "$value": {
+        "value": 0.32,
+        "unit": "s"
+      },
+      "$description": "A sheet or dialog opening."
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$description": "Every movement."
+    }
+  },
+  "layer": {
+    "$type": "number",
+    "bar": {
+      "$value": 10,
+      "$description": "Top bar and tab bar."
+    },
+    "sheet": {
+      "$value": 20,
+      "$description": "Sheets and dialogs."
+    },
+    "toast": {
+      "$value": 30,
+      "$description": "Short messages, above everything."
+    }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "md": {
+      "$value": {
+        "value": 760,
+        "unit": "px"
+      },
+      "$description": "From here: wide headings, six books in a row."
+    },
+    "lg": {
+      "$value": {
+        "value": 1024,
+        "unit": "px"
+      },
+      "$description": "From here: French and translation side by side."
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "display": {
+      "$value": [
+        "Old Standard TT",
+        "Georgia",
+        "serif"
+      ],
+      "$description": "Headings, book titles and topic names."
+    },
+    "ui": {
+      "$value": [
+        "Figtree",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "Menus, buttons, labels and explanations."
+    },
+    "read": {
+      "$value": [
+        "Literata",
+        "Georgia",
+        "serif"
+      ],
+      "$description": "The words of the books, in every language."
+    }
+  },
+  "type": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": {
+          "value": 34,
+          "unit": "px"
+        },
+        "lineHeight": 1.08,
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "The one big line on a home or book page.",
+      "$extensions": {
+        "dev.kardec": {
+          "wide": 52
+        }
+      }
+    },
+    "title-1": {
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": {
+          "value": 30,
+          "unit": "px"
+        },
+        "lineHeight": 1.12,
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Page title.",
+      "$extensions": {
+        "dev.kardec": {
+          "wide": 40
+        }
+      }
+    },
+    "title-2": {
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": {
+          "value": 24,
+          "unit": "px"
+        },
+        "lineHeight": 1.2,
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Section heading.",
+      "$extensions": {
+        "dev.kardec": {
+          "wide": 28
+        }
+      }
+    },
+    "title-3": {
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": {
+          "value": 21,
+          "unit": "px"
+        },
+        "lineHeight": 1.25,
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Small heading."
+    },
+    "topic": {
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": {
+          "value": 19,
+          "unit": "px"
+        },
+        "lineHeight": 1.3,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Topic names and chapter titles in lists."
+    },
+    "lead": {
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "lineHeight": 1.5,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "The sentence under a page title."
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "lineHeight": 1.55,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Interface text and explanations."
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "lineHeight": 1.25,
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Main buttons and field labels."
+    },
+    "small": {
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "lineHeight": 1.45,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Editions, captions and notes. The smallest text allowed."
+    },
+    "tab": {
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "lineHeight": 1.2,
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Labels in the phone tab bar and actions under a passage."
+    },
+    "reading": {
+      "$value": {
+        "fontFamily": "{font.read}",
+        "fontSize": {
+          "value": 18,
+          "unit": "px"
+        },
+        "lineHeight": 1.65,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "The words of the books. The reader can scale it from 0.85 to 1.5."
+    },
+    "reading-note": {
+      "$value": {
+        "fontFamily": "{font.read}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "lineHeight": 1.6,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Kardec's notes inside a passage."
+    },
+    "reading-summary": {
+      "$value": {
+        "fontFamily": "{font.read}",
+        "fontSize": {
+          "value": 18,
+          "unit": "px"
+        },
+        "lineHeight": 1.65,
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "The chapter summary printed under a title.",
+      "$extensions": {
+        "dev.kardec": {
+          "style": "italic"
+        }
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "book": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.2,
+            "hex": "#000000"
+          },
+          "offsetX": {
+            "value": 7,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -3,
+            "unit": "px"
+          }
+        }
+      ],
+      "$description": "The page edge beside a book cover."
+    },
+    "raised": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.16,
+            "hex": "#000000"
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 8,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.2,
+            "hex": "#000000"
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 12,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 32,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$description": "Sheets, dialogs and toasts. Nothing else casts a shadow."
+    }
+  }
+}

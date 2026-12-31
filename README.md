@@ -91,6 +91,10 @@ There is also a small plugin that holds only *Qu'est-ce que le spiritisme*, Kard
 
 The same texts are also a [simple website to read and search the six books](https://kardec.dev/), with menus in English, Portuguese, Spanish and French. Developers can use the texts in their own apps through a free, read-only API, explained in the [guide for developers](https://kardec.dev/api/). [Translations](translations/README.md) are kept in this repository. The [website guide](website/README.md) explains how all of it is built.
 
+## Design system
+
+The [design system](design-system/README.md) has the colors, type, components and design tokens for apps built on these texts, on the web and on phones.
+
 ## Sources and editions
 
 All editions were published during Kardec's life. He died on March 31, 1869.

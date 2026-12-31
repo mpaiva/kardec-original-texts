@@ -1,0 +1,6 @@
+/* The three font families, stored here so no page has to ask another company for them. */
+@font-face { font-family: "Figtree"; src: url("Figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("Literata.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("Literata-Italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Old Standard TT"; src: url("OldStandardTT-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Old Standard TT"; src: url("OldStandardTT-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
