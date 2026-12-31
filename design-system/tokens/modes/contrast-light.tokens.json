@@ -28,7 +28,7 @@
       "$description": "The shelf board under the books, and the footer. Text on it: on-shelf."
     },
     "highlight": {
-      "$value": "{primitive.rose.110}",
+      "$value": "{primitive.gold.110}",
       "$description": "Behind the words a search found. Text on it: ink."
     },
     "ink": {

@@ -753,19 +753,6 @@
    "hex": "#e6d5dc"
   }
  },
- "rose-110": {
-  "$type": "color",
-  "$value": {
-   "colorSpace": "srgb",
-   "components": [
-    1,
-    0.8784,
-    0.5412
-   ],
-   "alpha": 1,
-   "hex": "#ffe08a"
-  }
- },
  "rose-150": {
   "$type": "color",
   "$value": {
@@ -1453,6 +1440,19 @@
    ],
    "alpha": 1,
    "hex": "#f7dfa6"
+  }
+ },
+ "gold-110": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    0.8784,
+    0.5412
+   ],
+   "alpha": 1,
+   "hex": "#ffe08a"
   }
  },
  "cloth-spirits": {
