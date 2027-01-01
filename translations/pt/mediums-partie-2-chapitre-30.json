@@ -1,0 +1,217 @@
+{
+ "language": "pt",
+ "chapter": "mediums-partie-2-chapitre-30",
+ "title": "Regulamento da Sociedade Parisiense de Estudos Espíritas",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "Fondée le 1er avril 1858, et autorisée par arrêté de M. le Préfet de police, en date du 13 avril 1858, d'après l'avis de S. E. M. le Ministre de l'intérieur et de la sûreté générale.": "Fundada em 1° de abril de 1858, e autorizada por decreto do Sr. Prefeito de Polícia, datado de 13 de abril de 1858, segundo o parecer de S. Ex.ª o Sr. Ministro do Interior e da Segurança Geral.",
+  "CHAPITRE PREMIER. — But et formation de la Société.": "CAPÍTULO PRIMEIRO. — Fim e formação da Sociedade.",
+  "CHAPITRE II. — Administration.": "CAPÍTULO II. — Administração.",
+  "CHAPITRE III. — Des séances.": "CAPÍTULO III. — Das sessões.",
+  "Chapitre IV. — Dispositions diverses.": "Capítulo IV. — Disposições diversas."
+ },
+ "passages": {
+  "p1": {
+   "source": "819d02f268a92d42",
+   "status": "machine",
+   "text": [
+    "Nota. Embora este regulamento seja fruto da experiência, não o damos como uma lei absoluta, mas unicamente para facilitar a formação das sociedades que quisessem constituir-se, e que poderão tirar dele as disposições que julgarem úteis e aplicáveis às circunstâncias que lhes são próprias. Por mais simplificada que seja sua organização, ela pode sê-lo ainda muito mais quando se trata, não de sociedades regularmente constituídas, mas de simples reuniões íntimas que só precisam estabelecer medidas de ordem, de precaução e de regularidade nos trabalhos.",
+    "Damo-lo igualmente para orientação das pessoas que quisessem pôr-se em relação com a Sociedade parisiense, quer como correspondentes, quer a título de membros da Sociedade."
+   ]
+  },
+  "p2": {
+   "source": "e23451183446c438",
+   "status": "machine",
+   "text": [
+    "ARTIGO 1°. — A Sociedade tem por objeto o estudo de todos os fenômenos relativos às manifestações espíritas, e sua aplicação às ciências morais, físicas, históricas e psicológicas. As questões políticas, de controvérsia religiosa e de economia social são nela proibidas.",
+    "Toma por título: Sociedade Parisiense de Estudos Espíritas.",
+    "Art. 2. — A Sociedade se compõe de membros titulares, de associados livres e de membros correspondentes.",
+    "Pode conferir o título de membro honorário às pessoas residentes na França ou no estrangeiro que, por sua posição ou seus trabalhos, possam prestar-lhe serviços assinalados.",
+    "Os membros honorários são submetidos todos os anos a uma reeleição. ART. 3. — A Sociedade só admite as pessoas que simpatizam com seus princípios e com o fim de seus trabalhos; as que já estão iniciadas nos princípios fundamentais da ciência espírita, ou que estão seriamente animadas do desejo de se instruir nela. Em consequência, exclui quem quer que pudesse trazer elementos de perturbação ao seio das reuniões, quer por um espírito de hostilidade e de oposição sistemática, quer por qualquer outra causa, e fazer assim perder tempo em discussões inúteis."
+   ]
+  },
+  "p3": {
+   "source": "04522e5876831a09",
+   "status": "machine",
+   "text": [
+    "Todos os membros se devem reciprocamente benevolência e bom trato; devem, em todas as circunstâncias, colocar o bem geral acima das questões pessoais e de amor-próprio.",
+    "Art. 4. — Para ser admitido como associado livre, é preciso dirigir ao Presidente um pedido escrito, recomendado por escrito por dois membros titulares que se tornem fiadores das intenções do postulante.",
+    "A carta de pedido deve relatar sumariamente: 1° se o postulante já possui conhecimentos em matéria de espiritismo; 2° o estado de suas convicções sobre os pontos fundamentais da ciência; 3° o compromisso de se conformar em tudo ao regulamento.",
+    "O pedido é submetido ao comitê, que o examina e propõe, se for o caso, a admissão, o adiamento ou a rejeição.",
+    "O adiamento é obrigatório para todo candidato que não possuísse nenhum dos elementos da ciência espírita, e não simpatizasse com os princípios da Sociedade:"
+   ]
+  },
+  "p4": {
+   "source": "3daca9e0f9137c81",
+   "status": "machine",
+   "text": [
+    "Os associados livres têm direito de assistir a todas as sessões, de participar dos trabalhos e das discussões que têm por objeto o estudo; mas, em nenhum caso, têm voz deliberativa no que concerne aos negócios da Sociedade.",
+    "Os associados livres só ficam comprometidos pelo ano de sua admissão, e sua permanência na Sociedade deve ser ratificada no fim desse primeiro ano.",
+    "Art. 5. — Para ser membro titular, é preciso ter sido pelo menos durante um ano associado livre, ter assistido a mais da metade das sessões e ter dado, durante esse tempo, provas notórias de seus conhecimentos e de suas convicções em matéria de espiritismo, de sua adesão aos princípios da Sociedade, e de sua vontade de agir em todas as circunstâncias, em relação a seus colegas, segundo os princípios da caridade e da moral espírita.",
+    "Os associados livres que tiverem assistido regularmente durante seis meses às sessões da Sociedade poderão ser admitidos como membros titulares se, de resto, preencherem as outras condições."
+   ]
+  },
+  "p5": {
+   "source": "24a5d7d2ad88d175",
+   "status": "machine",
+   "text": [
+    "A admissão é proposta de ofício pelo comitê, com o assentimento do associado, se for, além disso, apoiada por três outros membros titulares. É em seguida pronunciada, se for o caso, pela Sociedade, em escrutínio secreto, após um relatório verbal do comitê.",
+    "Só os membros titulares têm voz deliberativa, e só eles gozam da faculdade concedida pelo artigo 25.",
+    "Art. 6. — A Sociedade limitará, se o julgar conveniente, o número dos associados livres e dos membros titulares.",
+    "Art. 7. — Os membros correspondentes são aqueles que, não residindo em Paris, estão em relação com a Sociedade e lhe fornecem documentos úteis para seus estudos. Podem ser nomeados por apresentação de um único membro titular."
+   ]
+  },
+  "p6": {
+   "source": "58f46ee04b3cdd15",
+   "status": "machine",
+   "text": [
+    "ART. 8. — A Sociedade é administrada por um Presidente-diretor, assistido pelos membros da mesa diretora e por um comitê.",
+    "Art. 9. — A mesa diretora se compõe de:",
+    "1 Presidente. — 1 Vice-presidente. — 1 Secretário principal. — 2 Secretários adjuntos. — 1 Tesoureiro.",
+    "Poderão, além disso, ser nomeados um ou vários Presidentes honorários.",
+    "Na falta do Presidente e do Vice-presidente, as sessões poderão ser presididas por um dos membros do comitê.",
+    "ART. 10. — O Presidente-diretor deve todos os seus cuidados aos interesses da Sociedade e da ciência espírita. Tem a direção geral e a alta fiscalização da administração, assim como a conservação dos arquivos.",
+    "O Presidente é nomeado por três anos, e os outros membros da mesa diretora por um ano, e são indefinidamente reelegíveis.",
+    "ART. 11. — O comitê é composto dos membros da mesa diretora e de cinco outros membros titulares, escolhidos de preferência entre aqueles que tiverem trazido um concurso ativo aos trabalhos da Sociedade, prestado serviços à causa do espiritismo, ou dado provas de seu espírito benevolente e conciliador. Esses cinco membros são, como os membros da mesa diretora, nomeados por um ano e reelegíveis."
+   ]
+  },
+  "p7": {
+   "source": "3c105ffa4a50d8dd",
+   "status": "machine",
+   "text": [
+    "O comitê é presidido de direito pelo Presidente-diretor ou, na falta dele, pelo Vice-presidente ou por aquele de seus membros que for designado para esse fim.",
+    "O comitê é encarregado do exame prévio de todas as questões e propostas administrativas e outras a submeter à Sociedade; controla as receitas e as despesas da Sociedade e as contas do Tesoureiro; autoriza as despesas correntes e determina todas as medidas de ordem que forem julgadas necessárias.",
+    "Examina, além disso, os trabalhos e assuntos de estudo propostos pelos diferentes membros, prepara outros por sua vez, e fixa a ordem das sessões, de acordo com o Presidente.",
+    "O Presidente pode sempre opor-se a que certos assuntos sejam tratados e postos na ordem do dia, com a ressalva de recorrer à Sociedade, que decidirá.",
+    "O comitê se reúne regularmente antes da abertura das sessões para o exame das coisas correntes e, além disso, em qualquer outro momento que julgar conveniente."
+   ]
+  },
+  "p8": {
+   "source": "7e48305423e6aa0b",
+   "status": "machine",
+   "text": [
+    "Os membros da mesa diretora e do comitê que tiverem estado ausentes durante três meses consecutivos sem terem dado aviso são considerados como tendo renunciado a suas funções, e se providenciará sua substituição.",
+    "ART. 12. — As decisões, quer da Sociedade, quer do comitê, são tomadas por maioria absoluta dos membros presentes; em caso de empate, o voto do Presidente é preponderante.",
+    "O comitê pode deliberar quando quatro de seus membros estão presentes.",
+    "O escrutínio secreto é de direito se for reclamado por cinco membros.",
+    "Art. 13. — De três em três meses, seis membros, escolhidos entre os titulares ou os associados livres, são designados para exercer as funções de comissários.",
+    "Os comissários são encarregados de velar pela ordem e pela boa condução das sessões, e de verificar o direito de entrada de toda pessoa estranha que se apresente para assistir a elas.",
+    "Para esse fim, os membros designados se entenderão para que um deles esteja presente na abertura das sessões."
+   ]
+  },
+  "p9": {
+   "source": "7eb1a7eef09238e6",
+   "status": "machine",
+   "text": [
+    "ART. 14. — O ano social começa em 1° de abril.",
+    "As nomeações da mesa diretora e do comitê serão feitas na primeira sessão do mês de maio. Os membros em exercício continuarão em suas funções até essa época.",
+    "Art. 15. — Para prover às despesas da Sociedade, é paga uma cotização anual de 24 fr. pelos titulares e de 20 fr. pelos associados livres.",
+    "Os membros titulares, quando de sua recepção, pagam, além disso, um direito de entrada de 10 fr., pago uma só vez.",
+    "A cotização é paga integralmente pelo ano corrente.",
+    "Os membros admitidos no decorrer do ano só terão de pagar, por esse primeiro ano, os trimestres a vencer, inclusive o de sua admissão.",
+    "Quando o marido e a mulher são recebidos como associados livres ou titulares, exige-se apenas uma cotização e meia pelos dois.",
+    "De seis em seis meses, em 1° de abril e em 1° de outubro, o Tesoureiro presta contas ao comitê do emprego e da situação dos fundos."
+   ]
+  },
+  "p10": {
+   "source": "ab10ffb899edb451",
+   "status": "machine",
+   "text": [
+    "Estando pagas as despesas correntes com aluguéis e outros gastos obrigatórios, se houver um excedente, a Sociedade determinará seu emprego.",
+    "ART. 16. — É entregue a todos os membros recebidos, associados livres ou titulares, um cartão de admissão que comprova seu título. Esse cartão fica depositado com o Tesoureiro, onde o novo membro pode retirá-lo pagando sua cotização e o direito de entrada. O novo membro só pode assistir às sessões depois de ter retirado seu cartão. Se não o tiver retirado um mês após sua nomeação, é considerado demissionário.",
+    "Será igualmente reputado demissionário todo membro que não tiver pago sua cotização anual no primeiro mês da renovação do ano social, após um aviso do Tesoureiro que tenha ficado sem efeito."
+   ]
+  },
+  "p11": {
+   "source": "0264f7977d6b3bed",
+   "status": "machine",
+   "text": [
+    "ART. 17. — As sessões da Sociedade ocorrem todas as sextas-feiras, às oito horas da noite, salvo modificação, se for o caso.",
+    "As sessões são particulares ou gerais; nunca são públicas.",
+    "Toda pessoa que faça parte da Sociedade, a qualquer título, deve, em cada sessão, pôr seu nome numa lista de presença.",
+    "Art. 18. — O silêncio e o recolhimento são rigorosamente exigidos durante as sessões e, principalmente, durante os estudos. Ninguém pode tomar a palavra sem a ter obtido do Presidente.",
+    "Todas as perguntas dirigidas aos Espíritos devem sê-lo por intermédio do Presidente, que pode recusar-se a fazê-las, segundo as circunstâncias.",
+    "São especialmente proibidas todas as perguntas fúteis, de interesse pessoal, de pura curiosidade, ou feitas com vistas a submeter os Espíritos a provas, assim como todas as que não têm um fim de utilidade geral do ponto de vista dos estudos."
+   ]
+  },
+  "p12": {
+   "source": "e76d945d5c227230",
+   "status": "machine",
+   "text": [
+    "São igualmente proibidas todas as discussões que desviassem do objeto especial de que se trata.",
+    "Art. 19. — Todo membro tem o direito de pedir a chamada à ordem contra quem quer que se afastasse das conveniências na discussão, ou perturbasse as sessões de qualquer maneira. A chamada é imediatamente posta em votação; se for adotada, é inscrita na ata.",
+    "Três chamadas à ordem no espaço de um ano acarretam de direito a exclusão do membro que nelas tiver incorrido, seja qual for seu título.",
+    "Art. 20. — Nenhuma comunicação espírita obtida fora da Sociedade pode ser lida antes de ter sido submetida, quer ao Presidente, quer ao comitê, que podem admitir ou recusar sua leitura.",
+    "Uma cópia de toda comunicação estranha à Sociedade cuja leitura tiver sido autorizada deve ficar depositada nos arquivos.",
+    "Todas as comunicações obtidas durante as sessões pertencem à Sociedade; os médiuns que as escreveram podem tirar cópia delas."
+   ]
+  },
+  "p13": {
+   "source": "27815bca0ca86e3a",
+   "status": "machine",
+   "text": [
+    "Art. 21. — As sessões particulares são reservadas aos membros da Sociedade; ocorrem na 1ª, na 3ª e, se for o caso, na 5ª sexta-feira de cada mês.",
+    "A Sociedade reserva para as sessões particulares todas as questões concernentes a seus negócios administrativos, assim como os assuntos de estudo que exigem mais tranquilidade e concentração, ou que julga conveniente aprofundar antes de apresentá-los diante de pessoas estranhas.",
+    "Têm direito de assistir às sessões particulares, além dos membros titulares e dos associados livres, os membros correspondentes temporariamente em Paris, e os médiuns que prestam seu concurso à Sociedade.",
+    "Nenhuma pessoa estranha à Sociedade é admitida às sessões particulares, salvo em casos excepcionais e com o assentimento prévio do Presidente.",
+    "Art. 22. — As sessões gerais ocorrem na 2ª e na 4ª sexta-feira de cada mês.",
+    "Nas sessões gerais, a Sociedade autoriza a admissão de ouvintes estranhos à Sociedade, que podem assistir a elas temporariamente sem fazer parte dela. Pode retirar essa autorização quando o julgar conveniente."
+   ]
+  },
+  "p14": {
+   "source": "93449a0d5ab2923b",
+   "status": "machine",
+   "text": [
+    "Ninguém pode assistir às sessões como ouvinte sem ser apresentado ao Presidente por um membro da Sociedade, que se torna fiador de seu cuidado em não causar perturbação nem interrupção.",
+    "A Sociedade só admite, como ouvintes, as pessoas que aspiram a tornar-se membros, ou que são simpáticas a seus trabalhos, e já suficientemente iniciadas na ciência espírita para compreendê-los. A admissão deve ser recusada de maneira absoluta a quem quer que só fosse atraído por um motivo de curiosidade, ou cujas opiniões fossem hostis.",
+    "A palavra é proibida aos ouvintes, salvo em casos excepcionais, avaliados pelo Presidente. Aquele que perturbasse a ordem de qualquer maneira, ou manifestasse malevolência para com os trabalhos da Sociedade, poderia ser convidado a retirar-se e, em todos os casos, disso se faria menção na lista de admissão, e a entrada lhe seria proibida no futuro."
+   ]
+  },
+  "p15": {
+   "source": "eb38c9cec389b290",
+   "status": "machine",
+   "text": [
+    "Como o número dos ouvintes deve ser limitado pelo dos lugares disponíveis, os que puderem assistir às sessões deverão ser inscritos com antecedência num registro destinado a esse fim, com menção de seu endereço e da pessoa que os recomenda. Em consequência, todo pedido de entrada deverá ser dirigido, vários dias antes da sessão, ao Presidente, o único que expede as cartas de apresentação até o encerramento da lista.",
+    "As cartas de apresentação só podem servir para o dia indicado e para as pessoas designadas.",
+    "A entrada não pode ser concedida ao mesmo ouvinte para mais de duas sessões, salvo autorização do Presidente, e para casos excepcionais. O mesmo membro não pode apresentar mais de duas pessoas de cada vez. As entradas dadas pelo Presidente não são limitadas.",
+    "Os ouvintes não são mais admitidos após a abertura da sessão."
+   ]
+  },
+  "p16": {
+   "source": "d8ac3ac621df277b",
+   "status": "machine",
+   "text": [
+    "Art. 23. — Todos os membros da Sociedade lhe devem seu concurso. Em consequência, são convidados a recolher, em seu respectivo círculo de observações, os fatos antigos ou recentes que possam ter relação com o espiritismo, e a comunicá-los. Terão ao mesmo tempo a bondade de se informar, tanto quanto estiver em seu poder, da notoriedade dos ditos fatos.",
+    "São igualmente convidados a assinalar-lhe todas as publicações que possam ter uma relação mais ou menos direta com o objeto de seus trabalhos.",
+    "Art. 24. — A Sociedade faz um exame crítico das diversas obras publicadas sobre o espiritismo, quando o julga conveniente. Para esse fim, encarrega um de seus membros, associado livre ou titular, de lhe fazer uma resenha, que será impressa, se for o caso, na Revue spirite.",
+    "Art. 25. — A Sociedade criará uma biblioteca especial, composta das obras que lhe forem oferecidas e daquelas que adquirir."
+   ]
+  },
+  "p17": {
+   "source": "fd0e3e2f4b1b19d0",
+   "status": "machine",
+   "text": [
+    "Os membros titulares poderão vir à sede da Sociedade consultar quer a biblioteca, quer os arquivos, nos dias e horas que forem fixados para esse fim.",
+    "Art. 26. — Considerando a Sociedade que sua responsabilidade pode achar-se moralmente comprometida pelas publicações particulares de seus membros, ninguém pode tomar, num escrito qualquer, o título de membro da Sociedade sem ser autorizado por ela, e sem que ela tenha previamente tomado conhecimento do manuscrito. O comitê será encarregado de lhe fazer um relatório a esse respeito. Se a Sociedade julgar o escrito incompatível com seus princípios, o autor, depois de ter sido ouvido, será convidado, quer a modificá-lo, quer a renunciar à sua publicação, quer, enfim, a não se dar a conhecer como membro da Sociedade. Se não se submeter à decisão que for tomada, sua exclusão poderá ser pronunciada.",
+    "Todo escrito publicado por um membro da Sociedade sob o véu do anonimato, e sem nenhuma menção que possa dá-lo a conhecer como tal, entra na categoria das publicações comuns, cuja apreciação a Sociedade reserva para si. Todavia, sem querer entravar a livre emissão das opiniões pessoais, a Sociedade convida aqueles de seus membros que tivessem a intenção de fazer publicações desse gênero a pedir previamente seu parecer oficioso, no interesse da ciência."
+   ]
+  },
+  "p18": {
+   "source": "d2642ec6ae371476",
+   "status": "machine",
+   "text": [
+    "Art. 27. — A Sociedade, querendo manter em seu seio a unidade de princípios e o espírito de uma benevolência recíproca, poderá pronunciar a exclusão de todo membro que fosse uma causa de perturbação, ou se pusesse em hostilidade aberta com ela por escritos comprometedores para a doutrina, por opiniões subversivas, ou por uma maneira de agir que ela não pudesse aprovar. A exclusão só será, todavia, pronunciada após um aviso oficioso prévio que tenha ficado sem efeito, e depois de se ter ouvido o membro inculpado, se ele julgar conveniente explicar-se. A decisão será tomada em escrutínio secreto e por maioria de três quartos dos membros presentes.",
+    "ART. 28. — Todo membro que se retira voluntariamente no decorrer do ano não pode reclamar a diferença das cotizações pagas por ele; essa diferença será reembolsada em caso de exclusão pronunciada pela Sociedade.",
+    "Art. 29. — O presente regulamento poderá ser modificado, se for o caso. As propostas de modificações só poderão ser feitas à Sociedade por intermédio de seu Presidente, a quem deverão ser transmitidas, e no caso em que tenham sido admitidas pelo comitê."
+   ]
+  },
+  "p19": {
+   "source": "e954cef94df443e4",
+   "status": "machine",
+   "text": [
+    "A Sociedade pode, sem modificar seu regulamento nos pontos essenciais, adotar todas as medidas complementares que julgar úteis."
+   ]
+  }
+ }
+}
