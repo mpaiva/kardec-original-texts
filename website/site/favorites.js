@@ -17,9 +17,9 @@ const Fav = {
     return { text, book: b.id, top: b[lang] + ', ' + (r.n ? ui().no + ' ' + r.n : chNum(c) ? ui().ch + ' ' + roman(chNum(c)) : chTitle(c)), note: t ? ui().aitr : '', link: location.origin + location.pathname + '#' + r.id }; }); },
   async page() {
     const u = ui(), keys = this.all(), head = el('h1', { className: 'k-title-1' }, u.favs);
-    if (!keys.length) return el('div', { className: 'k-column' }, el('div', { className: 'k-empty' }, head, el('p', { className: 'k-body' }, u.favnone), el('a', { className: 'k-button k-button-main', href: '#' }, u.books)));
+    if (!keys.length) return el('div', { className: 'k-column' }, head, savedNav(), el('div', { className: 'k-empty' }, el('p', { className: 'k-body' }, u.favnone), el('a', { className: 'k-button k-button-main', href: '#' }, u.books)));
     await loadAll(); const rows = keys.map(k => Search.byId.get(k)).filter(Boolean); await readyFor({ list: rows });
-    return el('div', { className: 'k-column' }, head, el('p', { className: 'k-small' }, u.favwhere), rows.map(r => el('div', { className: 'k-result' }, el('a', { href: '#' + r.id }, cite(r)), snip(r, { words: [], pins: [r] }), el('div', { className: 'k-actions' }, this.passage(r)))));
+    return el('div', { className: 'k-column' }, head, savedNav(), el('p', { className: 'k-small' }, u.favwhere), rows.map(r => el('div', { className: 'k-result' }, el('a', { href: '#' + r.id }, cite(r)), snip(r, { words: [], pins: [r] }), el('div', { className: 'k-actions' }, this.passage(r)))));
   }
 };
 

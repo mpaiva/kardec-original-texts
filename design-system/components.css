@@ -184,6 +184,7 @@ dialog.k-sheet:not([open]), dialog.k-dialog:not([open]) { display: none; }
 
 @media (prefers-reduced-motion: reduce) { .k-page *, .k-page *::before, .k-page *::after { transition: none; } a.k-cover:hover { transform: none; } }
 @media (forced-colors: active) {
+  .k-mark { forced-color-adjust: none; background: Mark; color: MarkText; }
   .k-icon { forced-color-adjust: none; background: CanvasText; } button .k-icon { background: ButtonText; } a .k-icon { background: LinkText; }
   .k-button[aria-pressed="true"], .k-chip[aria-pressed="true"], .k-segments label:has(:checked) { forced-color-adjust: none; background: Highlight; color: HighlightText; } [aria-pressed="true"] .k-icon, .k-segments label:has(:checked) .k-icon { background: HighlightText; }
   .k-switch::after { forced-color-adjust: none; border-color: ButtonText; background: radial-gradient(circle at 13px 50%, ButtonText 8px, transparent 9px); } .k-switch[aria-checked="true"]::after { border-color: Highlight; background: radial-gradient(circle at 32px 50%, HighlightText 8px, transparent 9px) Highlight; }
