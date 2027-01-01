@@ -1,0 +1,537 @@
+{
+ "language": "pt",
+ "chapter": "spirits-introduction",
+ "title": "Introdução ao estudo da doutrina espírita",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "I": "I",
+  "II": "II",
+  "III": "III",
+  "IV": "IV",
+  "V": "V",
+  "VI": "VI",
+  "VII": "VII",
+  "VIII": "VIII",
+  "IX": "IX",
+  "X": "X",
+  "XI": "XI",
+  "XII": "XII",
+  "XIII": "XIII",
+  "XIV": "XIV",
+  "XV": "XV",
+  "XVI": "XVI",
+  "XVII": "XVII"
+ },
+ "passages": {
+  "p1": {
+   "source": "6c22f35983fb0609",
+   "status": "machine",
+   "text": [
+    "Para coisas novas são necessárias palavras novas; assim o exige a clareza da linguagem, para evitar a confusão inseparável do sentido múltiplo dos mesmos termos. As palavras espiritual, espiritualista, espiritualismo têm uma acepção bem definida; dar-lhes outra, nova, para aplicá-las à doutrina dos Espíritos seria multiplicar as causas, já tão numerosas, de anfibologia. Com efeito, o espiritualismo é o oposto do materialismo; quem quer que acredite ter em si outra coisa além da matéria é espiritualista; mas não se segue daí que creia na existência dos Espíritos ou em suas comunicações com o mundo visível. Em lugar das palavras ESPIRITUAL, ESPIRITUALISMO, empregamos, para designar esta última crença, as palavras espírita e espiritismo, cuja forma lembra a origem e o sentido radical, e que por isso mesmo têm a vantagem de ser perfeitamente inteligíveis, reservando à palavra espiritualismo sua acepção própria. Diremos, pois, que a doutrina espírita ou o espiritismo tem por princípios as relações do mundo material com os Espíritos ou seres do mundo invisível. Os adeptos do espiritismo serão os espíritas, ou, se quiserem, os espiritistas."
+   ]
+  },
+  "p2": {
+   "source": "2aee927edb96dcec",
+   "status": "machine",
+   "text": [
+    "Como especialidade, o Livro dos Espíritos contém a doutrina espírita; como generalidade, liga-se à doutrina espiritualista, da qual apresenta uma das fases. Essa é a razão pela qual traz no alto do seu título as palavras: Filosofia espiritualista."
+   ]
+  },
+  "p3": {
+   "source": "a20b94a196f398c9",
+   "status": "machine",
+   "text": [
+    "Há outra palavra sobre a qual importa igualmente que nos entendamos, porque é uma das chaves de abóbada de toda doutrina moral, e porque é objeto de numerosas controvérsias, por falta de uma acepção bem determinada: é a palavra alma. A divergência de opiniões sobre a natureza da alma vem da aplicação particular que cada um faz dessa palavra. Uma língua perfeita, em que cada ideia tivesse sua representação por um termo próprio, evitaria muitas discussões; com uma palavra para cada coisa, todos se entenderiam.",
+    "Segundo uns, a alma é o princípio da vida material orgânica; não tem existência própria e cessa com a vida: é o materialismo puro. Nesse sentido, e por comparação, dizem de um instrumento rachado que já não dá som: que não tem alma. Segundo essa opinião, a alma seria um efeito e não uma causa.",
+    "Outros pensam que a alma é o princípio da inteligência, agente universal do qual cada ser absorve uma porção. Segundo eles, não haveria em todo o universo senão uma só alma, que distribui centelhas entre os diversos seres inteligentes durante a vida deles; depois da morte, cada centelha volta à fonte comum, onde se confunde no todo, como os regatos e os rios voltam ao mar de onde saíram. Essa opinião difere da precedente em que, nessa hipótese, há em nós mais do que a matéria, e em que resta alguma coisa depois da morte; mas é mais ou menos como se nada restasse, visto que, não tendo mais individualidade, não teríamos mais consciência de nós mesmos. Nessa opinião, a alma universal seria Deus, e cada ser uma porção da Divindade; é uma variedade do panteísmo."
+   ]
+  },
+  "p4": {
+   "source": "a636b01b59345121",
+   "status": "machine",
+   "text": [
+    "Segundo outros, enfim, a alma é um ser moral, distinto, independente da matéria, e que conserva sua individualidade depois da morte. Essa acepção é, sem contestação, a mais geral, porque, sob um nome ou outro, a ideia desse ser que sobrevive ao corpo se encontra em estado de crença instintiva, e independente de todo ensino, entre todos os povos, seja qual for o grau da sua civilização. Essa doutrina, segundo a qual a alma é a causa e não o efeito, é a dos espiritualistas.",
+    "Sem discutir o mérito dessas opiniões, e considerando apenas o lado linguístico da coisa, diremos que essas três aplicações da palavra alma constituem três ideias distintas, que exigiriam, cada uma, um termo diferente. Essa palavra tem, pois, uma tríplice acepção, e cada um tem razão, do seu ponto de vista, na definição que dela dá; a culpa é da língua, que só tem uma palavra para três ideias. Para evitar todo equívoco, seria preciso restringir a acepção da palavra alma a uma dessas três ideias; não importa qual se escolha, o essencial é que nos entendamos; é uma questão de convenção. Julgamos mais lógico tomá-la em sua acepção mais comum; é por isso que chamamos ALMA ao ser imaterial e individual que reside em nós e que sobrevive ao corpo. Ainda que esse ser não existisse, e fosse apenas um produto da imaginação, seria preciso assim mesmo um termo para designá-lo."
+   ]
+  },
+  "p5": {
+   "source": "a270da8751424a24",
+   "status": "machine",
+   "text": [
+    "Na falta de uma palavra especial para cada um dos dois outros pontos, chamamos:",
+    "Princípio vital o princípio da vida material e orgânica, seja qual for a sua fonte, e que é comum a todos os seres vivos, desde as plantas até o homem. Podendo a vida existir com abstração da faculdade de pensar, o princípio vital é uma coisa distinta e independente. A palavra vitalidade não exprimiria a mesma ideia. Para uns, o princípio vital é uma propriedade da matéria, um efeito que se produz quando a matéria se acha em certas circunstâncias dadas; segundo outros, e é a ideia mais comum, ele reside num fluido especial, universalmente espalhado, e do qual cada ser absorve e assimila uma parte durante a vida, como vemos os corpos inertes absorverem a luz; seria então o fluido vital, que, segundo certas opiniões, não seria outra coisa senão o fluido elétrico animalizado, designado também pelos nomes de fluido magnético, fluido nervoso, etc."
+   ]
+  },
+  "p6": {
+   "source": "83210a9ef479bc09",
+   "status": "machine",
+   "text": [
+    "Seja como for, há um fato que não se pode contestar, pois é um resultado da observação: é que os seres orgânicos têm em si uma força íntima que produz o fenômeno da vida, enquanto essa força existe; que a vida material é comum a todos os seres orgânicos, e é independente da inteligência e do pensamento; que a inteligência e o pensamento são faculdades próprias de certas espécies orgânicas; enfim, que entre as espécies orgânicas dotadas de inteligência e de pensamento há uma dotada de um senso moral especial que lhe dá incontestável superioridade sobre as outras: é a espécie humana.",
+    "Compreende-se que, com uma acepção múltipla, a alma não exclui nem o materialismo, nem o panteísmo. O próprio espiritualista pode muito bem entender a alma segundo uma ou outra das duas primeiras definições, sem prejuízo do ser imaterial distinto, ao qual dará então um nome qualquer. Assim, essa palavra não representa uma opinião: é um proteu que cada um acomoda a seu gosto; daí a fonte de tantas disputas intermináveis."
+   ]
+  },
+  "p7": {
+   "source": "3bf82e08da21aeeb",
+   "status": "machine",
+   "text": [
+    "Evitar-se-ia igualmente a confusão, embora se usasse a palavra alma nos três casos, acrescentando-lhe um qualificativo que especificasse o ponto de vista sob o qual é encarada, ou a aplicação que dela se faz. Seria então uma palavra genérica, representando ao mesmo tempo o princípio da vida material, da inteligência e do senso moral, e que se distinguiria por um atributo, como os gases, por exemplo, que se distinguem acrescentando as palavras hidrogênio, oxigênio ou azoto. Poder-se-ia, pois, dizer, e talvez fosse o melhor, alma vital para o princípio da vida material, alma intelectual para o princípio da inteligência, e alma espírita para o princípio da nossa individualidade depois da morte. Como se vê, tudo isso é uma questão de palavras, mas uma questão muito importante para nos entendermos. Segundo isso, a alma vital seria comum a todos os seres orgânicos: plantas, animais e homens; a alma intelectual seria própria dos animais e dos homens, e a alma espírita pertenceria só ao homem."
+   ]
+  },
+  "p8": {
+   "source": "4db4c68e6111336e",
+   "status": "machine",
+   "text": [
+    "Julgamos dever insistir tanto mais nessas explicações quanto a doutrina espírita repousa naturalmente sobre a existência em nós de um ser independente da matéria e que sobrevive ao corpo. Como a palavra alma deve aparecer frequentemente no curso desta obra, importava fixar o sentido que lhe damos, a fim de evitar qualquer engano.",
+    "Passemos agora ao objeto principal desta instrução preliminar."
+   ]
+  },
+  "p9": {
+   "source": "893432776454420b",
+   "status": "machine",
+   "text": [
+    "A doutrina espírita, como toda coisa nova, tem seus adeptos e seus contraditores. Vamos tentar responder a algumas das objeções destes últimos, examinando o valor dos motivos em que se apoiam, sem ter, contudo, a pretensão de convencer a todos, pois há pessoas que creem que a luz foi feita só para elas. Dirigimo-nos às pessoas de boa-fé, sem ideias preconcebidas nem fixadas a todo custo, mas sinceramente desejosas de se instruir, e lhes demonstraremos que a maior parte das objeções que se opõem à doutrina provém de uma observação incompleta dos fatos e de um julgamento feito com excessiva leviandade e precipitação.",
+    "Lembremos primeiro, em poucas palavras, a série progressiva dos fenômenos que deram origem a esta doutrina.",
+    "O primeiro fato observado foi o de objetos diversos postos em movimento; designaram-no vulgarmente pelo nome de mesas girantes ou dança das mesas. Esse fenômeno, que parece ter sido observado primeiro na América, ou melhor, que se renovou nessa região, pois a história prova que remonta à mais alta antiguidade, produziu-se acompanhado de circunstâncias estranhas, tais como ruídos insólitos e pancadas dadas sem causa ostensiva conhecida. De lá, propagou-se rapidamente pela Europa e pelas outras partes do mundo; a princípio despertou muita incredulidade, mas a multiplicidade das experiências logo não permitiu mais duvidar da realidade."
+   ]
+  },
+  "p10": {
+   "source": "35ef892792ab253d",
+   "status": "machine",
+   "text": [
+    "Se esse fenômeno se tivesse limitado ao movimento dos objetos materiais, poderia explicar-se por uma causa puramente física. Estamos longe de conhecer todos os agentes ocultos da natureza, e todas as propriedades dos que conhecemos; a eletricidade, aliás, multiplica cada dia ao infinito os recursos que proporciona ao homem, e parece dever iluminar a ciência com uma luz nova. Não havia, pois, nada de impossível em que a eletricidade, modificada por certas circunstâncias, ou qualquer outro agente desconhecido, fosse a causa desse movimento. O fato de a reunião de várias pessoas aumentar a potência de ação parecia apoiar essa teoria, pois se podia considerar esse conjunto como uma pilha múltipla cuja potência está na razão do número dos elementos.",
+    "O movimento circular nada tinha de extraordinário: está na natureza; todos os astros se movem circularmente; poderíamos, pois, ter em ponto pequeno um reflexo do movimento geral do universo, ou, melhor dizendo, uma causa até então desconhecida podia produzir acidentalmente, para os pequenos objetos e em circunstâncias dadas, uma corrente análoga à que arrasta os mundos."
+   ]
+  },
+  "p11": {
+   "source": "0d361680b7a68186",
+   "status": "machine",
+   "text": [
+    "Mas o movimento nem sempre era circular; era muitas vezes brusco, desordenado, o objeto era violentamente sacudido, derrubado, levado numa direção qualquer e, contrariamente a todas as leis da estática, erguido do chão e mantido no espaço. Nada ainda, nesses fatos, que não se possa explicar pela potência de um agente físico invisível. Não vemos a eletricidade derrubar edifícios, desarraigar árvores, lançar longe os corpos mais pesados, atraí-los ou repeli-los?",
+    "Os ruídos insólitos, as pancadas, supondo que não fossem um dos efeitos ordinários da dilatação da madeira, ou de qualquer outra causa acidental, podiam também muito bem ser produzidos pelo acúmulo do fluido oculto: a eletricidade não produz os ruídos mais violentos?",
+    "Até aí, como se vê, tudo pode caber no domínio dos fatos puramente físicos e fisiológicos. Sem sair desse círculo de ideias, havia ali matéria para estudos sérios e dignos de prender a atenção dos sábios. Por que não foi assim? É penoso dizê-lo, mas isso se deve a causas que provam, entre mil fatos semelhantes, a leviandade do espírito humano. Em primeiro lugar, a vulgaridade do objeto principal que serviu de base às primeiras experimentações talvez não seja estranha a isso. Que influência não teve muitas vezes uma palavra sobre as coisas mais graves! Sem considerar que o movimento podia ser imprimido a um objeto qualquer, prevaleceu a ideia das mesas, sem dúvida porque era o objeto mais cômodo, e porque é mais natural sentar-se em torno de uma mesa do que de qualquer outro móvel. Ora, os homens superiores são às vezes tão pueris que não haveria nada de impossível em que certos espíritos de elite tenham julgado abaixo deles ocupar-se do que se convencionou chamar a dança das mesas. É até provável que, se o fenômeno observado por Galvani o tivesse sido por homens comuns e tivesse ficado caracterizado por um nome burlesco, ainda estaria relegado ao lado da varinha divinatória. Qual é, com efeito, o sábio que não teria julgado rebaixar-se ocupando-se da dança das rãs?"
+   ]
+  },
+  "p12": {
+   "source": "2a465ca105166272",
+   "status": "machine",
+   "text": [
+    "Alguns, no entanto, bastante modestos para convir que a natureza bem poderia não lhes ter dito a sua última palavra, quiseram ver, para desencargo de consciência; mas aconteceu que o fenômeno nem sempre correspondeu à sua expectativa, e, do fato de não se ter produzido constantemente à sua vontade e segundo o seu modo de experimentação, concluíram pela negativa; apesar da sua sentença, as mesas, já que há mesas, continuam a girar, e podemos dizer com Galileu: e no entanto elas se movem! Diremos mais: é que os fatos se multiplicaram de tal modo que têm hoje direito de cidadania, e que só se trata agora de encontrar para eles uma explicação racional. Pode-se induzir alguma coisa contra a realidade do fenômeno do fato de ele não se produzir de maneira sempre idêntica segundo a vontade e as exigências do observador? Os fenômenos de eletricidade e de química não estão subordinados a certas condições, e deve-se negá-los porque não se produzem fora dessas condições? Há, pois, algo de espantoso em que o fenômeno do movimento dos objetos pelo fluido humano também tenha suas condições de ser, e deixe de se produzir quando o observador, colocando-se em seu próprio ponto de vista, pretende fazê-lo marchar ao sabor do seu capricho, ou sujeitá-lo às leis dos fenômenos conhecidos, sem considerar que para fatos novos pode e deve haver leis novas? Ora, para conhecer essas leis, é preciso estudar as circunstâncias em que os fatos se produzem, e esse estudo só pode ser fruto de uma observação constante, atenta e muitas vezes bastante longa."
+   ]
+  },
+  "p13": {
+   "source": "df7094abee727c1b",
+   "status": "machine",
+   "text": [
+    "Mas, objetam certas pessoas, muitas vezes há fraude evidente. Perguntar-lhes-emos primeiro se estão bem certas de que há fraude, e se não tomaram por tal efeitos que não conseguiam explicar, mais ou menos como aquele camponês que tomava um sábio professor de física, que fazia experiências, por um hábil escamoteador. Mesmo supondo que isso tenha podido acontecer algumas vezes, seria uma razão para negar o fato? Deve-se negar a física porque há prestidigitadores que se enfeitam com o título de físicos? É preciso, aliás, levar em conta o caráter das pessoas e o interesse que poderiam ter em enganar. Seria, então, uma brincadeira? Pode-se muito bem brincar por um instante, mas uma brincadeira indefinidamente prolongada seria tão fastidiosa para o mistificador quanto para o mistificado. Haveria, de resto, numa mistificação que se propaga de uma ponta do mundo à outra, e entre as pessoas mais graves, mais honradas e mais esclarecidas, algo pelo menos tão extraordinário quanto o próprio fenômeno."
+   ]
+  },
+  "p14": {
+   "source": "30e8b41dd5e5c4ca",
+   "status": "machine",
+   "text": [
+    "Se os fenômenos que nos ocupam se tivessem limitado ao movimento dos objetos, teriam ficado, como dissemos, no domínio das ciências físicas; mas não é assim: estava-lhes reservado pôr-nos no caminho de fatos de uma ordem estranha. Acreditou-se descobrir, não sabemos por iniciativa de quem, que o impulso dado aos objetos não era apenas o produto de uma força mecânica cega, mas que havia nesse movimento a intervenção de uma causa inteligente. Uma vez aberto esse caminho, era um campo inteiramente novo de observações; era o véu levantado sobre muitos mistérios. Há, com efeito, uma potência inteligente? Tal é a questão. Se essa potência existe, qual é ela, qual é sua natureza, sua origem? Está acima da humanidade? Tais são as outras questões que decorrem da primeira.",
+    "As primeiras manifestações inteligentes ocorreram por meio de mesas que se erguiam e davam com um pé um número determinado de pancadas, respondendo assim por sim ou por não, segundo a convenção, a uma pergunta feita. Até aí nada de convincente, por certo, para os céticos, pois se podia acreditar num efeito do acaso. Obtiveram-se depois respostas mais desenvolvidas pelas letras do alfabeto: dando o objeto móvel um número de pancadas correspondente ao número de ordem de cada letra, chegava-se assim a formular palavras e frases, que respondiam a perguntas feitas. A exatidão das respostas, sua correlação com a pergunta, causaram espanto. O ser misterioso que assim respondia, interrogado sobre sua natureza, declarou que era Espírito ou gênio, deu-se um nome e forneceu diversas informações a seu respeito. Esta é uma circunstância muito importante de notar. Ninguém, portanto, imaginou os Espíritos como um meio de explicar o fenômeno; é o próprio fenômeno que revela a palavra. Fazem-se muitas vezes, nas ciências exatas, hipóteses para ter uma base de raciocínio; ora, não é esse o caso aqui."
+   ]
+  },
+  "p15": {
+   "source": "a2380c80d2ae7057",
+   "status": "machine",
+   "text": [
+    "Esse meio de correspondência era demorado e incômodo. O Espírito, e esta é mais uma circunstância digna de nota, indicou outro. Foi um desses seres invisíveis que deu o conselho de adaptar um lápis a uma cesta ou a outro objeto. Essa cesta, pousada sobre uma folha de papel, é posta em movimento pela mesma potência oculta que faz mover as mesas; mas, em vez de um simples movimento regular, o lápis traça por si mesmo caracteres que formam palavras, frases e discursos inteiros de várias páginas, tratando das mais altas questões de filosofia, de moral, de metafísica, de psicologia, etc., e isso com tanta rapidez como se se escrevesse com a mão.",
+    "Esse conselho foi dado simultaneamente na América, na França e em diversas regiões. Eis os termos em que foi dado em Paris, em 10 de junho de 1853, a um dos mais fervorosos adeptos da doutrina, que já havia vários anos, e desde 1849, se ocupava da evocação dos Espíritos: “Vai buscar, no quarto ao lado, a cestinha; prende nela um lápis; coloca-o sobre o papel; põe os dedos na borda.” Depois, alguns instantes mais tarde, a cesta pôs-se em movimento e o lápis escreveu muito legivelmente esta frase: “O que vos digo aqui, eu vos proíbo expressamente de dizê-lo a quem quer que seja; na primeira vez que eu escrever, escreverei melhor.”"
+   ]
+  },
+  "p16": {
+   "source": "b09247b83fc6af5a",
+   "status": "machine",
+   "text": [
+    "Como o objeto ao qual se adapta o lápis é apenas um instrumento, sua natureza e sua forma não têm nenhuma importância; procurou-se a disposição mais cômoda; é assim que muitas pessoas usam uma pequena prancheta.",
+    "A cesta, ou a prancheta, só pode ser posta em movimento sob a influência de certas pessoas dotadas, a esse respeito, de um poder especial, e que se designam pelo nome de médiuns, isto é, meio, ou intermediários entre os Espíritos e os homens. As condições que dão esse poder especial dependem de causas ao mesmo tempo físicas e morais, ainda imperfeitamente conhecidas, pois se encontram médiuns de todas as idades, de ambos os sexos e em todos os graus de desenvolvimento intelectual. Essa faculdade, de resto, se desenvolve pelo exercício."
+   ]
+  },
+  "p17": {
+   "source": "b580e2bfc16e66ce",
+   "status": "machine",
+   "text": [
+    "Mais tarde se reconheceu que a cesta e a prancheta formavam, na realidade, apenas um apêndice da mão, e o médium, tomando diretamente o lápis, pôs-se a escrever por um impulso involuntário e quase febril. Por esse meio as comunicações tornaram-se mais rápidas, mais fáceis e mais completas; é hoje o mais difundido, tanto mais que o número das pessoas dotadas dessa aptidão é muito considerável e se multiplica todos os dias. A experiência, enfim, deu a conhecer várias outras variedades na faculdade mediadora, e soube-se que as comunicações podiam igualmente dar-se pela palavra, pela audição, pela visão, pelo tato, etc., e até pela escrita direta dos Espíritos, isto é, sem o concurso da mão do médium nem do lápis.",
+    "Obtido o fato, restava verificar um ponto essencial: o papel do médium nas respostas, e a parte que nelas pode tomar mecânica e moralmente. Duas circunstâncias capitais, que não podem escapar a um observador atento, podem resolver a questão. A primeira é a maneira pela qual a cesta se move sob a influência dele, pela simples imposição dos dedos sobre a borda; o exame demonstra a impossibilidade de qualquer direção. Essa impossibilidade torna-se sobretudo patente quando duas ou três pessoas se colocam ao mesmo tempo na mesma cesta; seria preciso entre elas uma concordância de movimento verdadeiramente fenomenal; seria preciso, além disso, concordância de pensamentos, para que pudessem entender-se sobre a resposta a dar à pergunta feita. Outro fato, não menos singular, vem ainda aumentar a dificuldade: é a mudança radical da letra segundo o Espírito que se manifesta, e, cada vez que o mesmo Espírito volta, sua letra se reproduz. Seria preciso, pois, que o médium se tivesse aplicado a mudar a própria letra de vinte maneiras diferentes, e sobretudo que pudesse lembrar-se da que pertence a este ou àquele Espírito."
+   ]
+  },
+  "p18": {
+   "source": "f0fc5ead76953511",
+   "status": "machine",
+   "text": [
+    "A segunda circunstância resulta da própria natureza das respostas, que estão, na maior parte das vezes, sobretudo quando se trata de questões abstratas ou científicas, notoriamente fora dos conhecimentos e às vezes do alcance intelectual do médium, que, de resto, na maioria dos casos, não tem consciência do que se escreve sob sua influência; que muitas vezes nem sequer ouve ou não compreende a pergunta feita, visto que ela pode sê-lo numa língua que lhe é estranha, ou mesmo mentalmente, e que a resposta pode ser dada nessa língua. Acontece muitas vezes, enfim, que a cesta escreve espontaneamente, sem pergunta prévia, sobre um assunto qualquer e inteiramente inesperado.",
+    "Essas respostas, em certos casos, têm tal cunho de sabedoria, de profundidade e de oportunidade, revelam pensamentos tão elevados, tão sublimes, que só podem emanar de uma inteligência superior, marcada pela mais pura moralidade; outras vezes são tão levianas, tão frívolas, tão vulgares mesmo, que a razão se recusa a crer que possam proceder da mesma fonte. Essa diversidade de linguagem só pode explicar-se pela diversidade das inteligências que se manifestam. Essas inteligências estão na humanidade ou fora da humanidade? Tal é o ponto a esclarecer, e cuja explicação completa se encontrará nesta obra, tal como é dada pelos próprios Espíritos."
+   ]
+  },
+  "p19": {
+   "source": "fe6bd88d510a4aa5",
+   "status": "machine",
+   "text": [
+    "Eis, portanto, efeitos patentes que se produzem fora do círculo habitual das nossas observações, que não se passam com mistério, mas à luz do dia, que todos podem ver e comprovar, que não são privilégio de um só indivíduo, mas que milhares de pessoas repetem todos os dias à vontade. Esses efeitos têm necessariamente uma causa, e, uma vez que revelam a ação de uma inteligência e de uma vontade, saem do domínio puramente físico.",
+    "Várias teorias foram emitidas a esse respeito; nós as examinaremos daqui a pouco, e veremos se podem dar razão de todos os fatos que se produzem. Admitamos, por enquanto, a existência de seres distintos da humanidade, já que é essa a explicação fornecida pelas inteligências que se revelam, e vejamos o que nos dizem."
+   ]
+  },
+  "p20": {
+   "source": "c28e24315bbd2697",
+   "status": "machine",
+   "text": [
+    "Os seres que assim se comunicam designam-se a si mesmos, como dissemos, pelo nome de Espíritos ou de gênios, e como tendo pertencido, ao menos alguns, aos homens que viveram na Terra. Eles constituem o mundo espiritual, como nós constituímos, durante a nossa vida, o mundo corporal.",
+    "Resumimos aqui, em poucas palavras, os pontos mais salientes da doutrina que eles nos transmitiram, a fim de responder mais facilmente a certas objeções.",
+    "“Deus é eterno, imutável, imaterial, único, todo-poderoso, soberanamente justo e bom.",
+    "Criou o universo, que compreende todos os seres animados e inanimados, materiais e imateriais.",
+    "Os seres materiais constituem o mundo visível ou corporal, e os seres imateriais o mundo invisível ou espírita, isto é, dos Espíritos.",
+    "O mundo espírita é o mundo normal, primitivo, eterno, preexistente e sobrevivente a tudo.",
+    "O mundo corporal é apenas secundário; poderia deixar de existir, ou nunca ter existido, sem alterar a essência do mundo espírita."
+   ]
+  },
+  "p21": {
+   "source": "97cac4c40374831a",
+   "status": "machine",
+   "text": [
+    "Os Espíritos revestem temporariamente um envoltório material perecível, cuja destruição, pela morte, os devolve à liberdade.",
+    "Entre as diferentes espécies de seres corporais, Deus escolheu a espécie humana para a encarnação dos Espíritos chegados a certo grau de desenvolvimento; é o que lhe dá a superioridade moral e intelectual sobre todas as outras.",
+    "A alma é um Espírito encarnado, do qual o corpo é apenas o envoltório.",
+    "Há no homem três coisas: 1° o corpo ou ser material, análogo aos animais, e animado pelo mesmo princípio vital; 2° a alma ou ser imaterial, Espírito encarnado no corpo; 3° o laço que une a alma e o corpo, princípio intermediário entre a matéria e o Espírito.",
+    "O homem tem, assim, duas naturezas: por seu corpo, participa da natureza dos animais, dos quais tem os instintos; por sua alma, participa da natureza dos Espíritos.",
+    "O laço ou perispírito que une o corpo e o Espírito é uma espécie de envoltório semimaterial. A morte é a destruição do envoltório mais grosseiro; o Espírito conserva o segundo, que constitui para ele um corpo etéreo, invisível para nós no estado normal, mas que ele pode tornar acidentalmente visível, e mesmo tangível, como acontece no fenômeno das aparições."
+   ]
+  },
+  "p22": {
+   "source": "09abb7e458a4d03f",
+   "status": "machine",
+   "text": [
+    "O Espírito não é, assim, um ser abstrato, indefinido, que só o pensamento pode conceber; é um ser real, circunscrito, que, em certos casos, é apreciável pelos sentidos da visão, da audição e do tato.",
+    "Os Espíritos pertencem a diferentes classes e não são iguais nem em poder, nem em inteligência, nem em saber, nem em moralidade. Os da primeira ordem são os Espíritos superiores, que se distinguem dos outros por sua perfeição, seus conhecimentos, sua proximidade de Deus, a pureza dos seus sentimentos e seu amor do bem: são os anjos ou puros Espíritos. As outras classes se afastam cada vez mais dessa perfeição; os das categorias inferiores são inclinados à maior parte das nossas paixões: o ódio, a inveja, o ciúme, o orgulho, etc.; comprazem-se no mal. Entre eles há alguns que não são nem muito bons, nem muito maus; mais trapalhões e importunos do que malvados, a malícia e as inconsequências parecem ser a sua partilha: são os Espíritos travessos ou levianos."
+   ]
+  },
+  "p23": {
+   "source": "b506e107982ebf3b",
+   "status": "machine",
+   "text": [
+    "Os Espíritos não pertencem perpetuamente à mesma ordem. Todos melhoram passando pelos diferentes graus da hierarquia espírita. Essa melhora se dá pela encarnação, que é imposta a uns como expiação, e a outros como missão. A vida material é uma prova que eles devem sofrer repetidas vezes até que tenham atingido a perfeição absoluta; é uma espécie de peneira ou de depurador, de onde saem mais ou menos purificados.",
+    "Deixando o corpo, a alma volta ao mundo dos Espíritos, de onde havia saído, para retomar uma nova existência material após um lapso de tempo mais ou menos longo, durante o qual está no estado de Espírito errante (1).",
+    "> (1) Há entre esta doutrina da reencarnação e a da metempsicose, tal como a admitem certas seitas, uma diferença característica que é explicada na sequência da obra.",
+    "Devendo o Espírito passar por várias encarnações, resulta daí que todos nós tivemos várias existências, e que teremos ainda outras, mais ou menos aperfeiçoadas, seja nesta Terra, seja em outros mundos."
+   ]
+  },
+  "p24": {
+   "source": "7ff363b534f0ed38",
+   "status": "machine",
+   "text": [
+    "A encarnação dos Espíritos se dá sempre na espécie humana; seria um erro crer que a alma ou Espírito pode encarnar-se no corpo de um animal.",
+    "As diferentes existências corporais do Espírito são sempre progressivas e nunca retrógradas; mas a rapidez do progresso depende dos esforços que fazemos para chegar à perfeição.",
+    "As qualidades da alma são as do Espírito que está encarnado em nós; assim, o homem de bem é a encarnação do bom Espírito, e o homem perverso a de um Espírito impuro.",
+    "A alma tinha sua individualidade antes da sua encarnação; ela a conserva depois da sua separação do corpo.",
+    "Ao voltar ao mundo dos Espíritos, a alma reencontra ali todos os que conheceu na Terra, e todas as suas existências anteriores se desenham em sua memória com a lembrança de todo o bem e de todo o mal que fez.",
+    "O Espírito encarnado está sob a influência da matéria; o homem que supera essa influência pela elevação e pela depuração da sua alma se aproxima dos bons Espíritos, com os quais estará um dia. Aquele que se deixa dominar pelas más paixões, e põe todas as suas alegrias na satisfação dos apetites grosseiros, se aproxima dos Espíritos impuros, dando a preponderância à natureza animal."
+   ]
+  },
+  "p25": {
+   "source": "d0dcde41407fc0ed",
+   "status": "machine",
+   "text": [
+    "Os Espíritos encarnados habitam os diferentes globos do universo.",
+    "Os Espíritos não encarnados, ou errantes, não ocupam uma região determinada e circunscrita; estão em toda parte, no espaço e ao nosso lado, vendo-nos e acotovelando-nos sem cessar; é toda uma população invisível que se agita ao redor de nós.",
+    "Os Espíritos exercem sobre o mundo moral, e mesmo sobre o mundo físico, uma ação incessante; agem sobre a matéria e sobre o pensamento, e constituem uma das potências da natureza, causa eficiente de uma multidão de fenômenos até então inexplicados ou mal explicados, e que só encontram solução racional no espiritismo.",
+    "As relações dos Espíritos com os homens são constantes. Os bons Espíritos nos incitam ao bem, nos sustentam nas provas da vida e nos ajudam a suportá-las com coragem e resignação; os maus nos incitam ao mal: é para eles um gozo ver-nos sucumbir e nos tornarmos semelhantes a eles."
+   ]
+  },
+  "p26": {
+   "source": "03daf11b10c93617",
+   "status": "machine",
+   "text": [
+    "As comunicações dos Espíritos com os homens são ocultas ou ostensivas. As comunicações ocultas se dão pela influência boa ou má que eles exercem sobre nós sem o sabermos; cabe ao nosso julgamento discernir as boas e as más inspirações. As comunicações ostensivas se dão por meio da escrita, da palavra ou de outras manifestações materiais, na maioria das vezes por intermédio dos médiuns, que lhes servem de instrumentos.",
+    "Os Espíritos se manifestam espontaneamente ou por evocação. Podem-se evocar todos os Espíritos: os que animaram homens obscuros, como os dos personagens mais ilustres, seja qual for a época em que viveram; os dos nossos parentes, dos nossos amigos ou dos nossos inimigos, e obter deles, por comunicações escritas ou verbais, conselhos, informações sobre sua situação de além-túmulo, sobre seus pensamentos a nosso respeito, bem como as revelações que lhes é permitido fazer-nos."
+   ]
+  },
+  "p27": {
+   "source": "0bd780a65c35e7f3",
+   "status": "machine",
+   "text": [
+    "Os Espíritos são atraídos na razão da sua simpatia pela natureza moral do meio que os evoca. Os Espíritos superiores se comprazem nas reuniões sérias onde dominam o amor do bem e o desejo sincero de se instruir e de melhorar. Sua presença afasta delas os Espíritos inferiores, que encontram, ao contrário, livre acesso, e podem agir com toda a liberdade, entre as pessoas frívolas ou guiadas só pela curiosidade, e por toda parte onde se encontram maus instintos. Longe de obter deles bons conselhos ou informações úteis, só se devem esperar futilidades, mentiras, brincadeiras de mau gosto ou mistificações, pois eles muitas vezes tomam emprestados nomes venerados para melhor induzir em erro.",
+    "A distinção entre os bons e os maus Espíritos é extremamente fácil; a linguagem dos Espíritos superiores é constantemente digna, nobre, marcada pela mais alta moralidade, livre de toda paixão baixa; seus conselhos respiram a mais pura sabedoria, e têm sempre por fim a nossa melhora e o bem da humanidade. A dos Espíritos inferiores, ao contrário, é inconsequente, muitas vezes vulgar e até grosseira; se dizem às vezes coisas boas e verdadeiras, dizem com mais frequência coisas falsas e absurdas, por malícia ou por ignorância; zombam da credulidade e se divertem à custa dos que os interrogam, lisonjeando-lhes a vaidade, embalando seus desejos com falsas esperanças. Em resumo, as comunicações sérias, em toda a acepção da palavra, só se dão nos centros sérios, naqueles cujos membros estão unidos por uma íntima comunhão de pensamentos em vista do bem."
+   ]
+  },
+  "p28": {
+   "source": "b6043e8951550022",
+   "status": "machine",
+   "text": [
+    "A moral dos Espíritos superiores se resume, como a do Cristo, nesta máxima evangélica: Agir para com os outros como quereríamos que os outros agissem para conosco; isto é, fazer o bem e não fazer o mal. O homem encontra nesse princípio a regra universal de conduta para as suas menores ações.",
+    "Eles nos ensinam que o egoísmo, o orgulho, a sensualidade são paixões que nos aproximam da natureza animal, prendendo-nos à matéria; que o homem que, já neste mundo, se desprende da matéria pelo desprezo das futilidades mundanas e pelo amor do próximo se aproxima da natureza espiritual; que cada um de nós deve tornar-se útil segundo as faculdades e os meios que Deus pôs em suas mãos para pô-lo à prova; que o Forte e o Poderoso devem apoio e proteção ao Fraco, pois aquele que abusa da sua força e do seu poder para oprimir o seu semelhante viola a lei de Deus. Ensinam, enfim, que, no mundo dos Espíritos, como nada pode ser escondido, o hipócrita será desmascarado e todas as suas torpezas reveladas; que a presença inevitável e de todos os instantes daqueles para com quem tivermos agido mal é um dos castigos que nos estão reservados; que ao estado de inferioridade e de superioridade dos Espíritos estão ligadas penas e gozos que nos são desconhecidos na Terra."
+   ]
+  },
+  "p29": {
+   "source": "206ec0af78733c2a",
+   "status": "machine",
+   "text": [
+    "“Mas eles nos ensinam também que não há faltas irremissíveis e que não possam ser apagadas pela expiação. O homem encontra o meio para isso nas diferentes existências que lhe permitem avançar, segundo o seu desejo e os seus esforços, no caminho do progresso e rumo à perfeição, que é o seu fim último.”",
+    "Tal é o resumo da doutrina espírita, como resulta do ensino dado pelos Espíritos superiores. Vejamos agora as objeções que lhe opõem."
+   ]
+  },
+  "p30": {
+   "source": "38f07bbf205e226f",
+   "status": "machine",
+   "text": [
+    "Para muita gente, a oposição das corporações científicas é, se não uma prova, ao menos uma forte presunção contrária. Não somos dos que clamam contra os sábios, pois não queremos que se diga de nós que damos o coice do asno; ao contrário, nós os temos em grande estima, e ficaríamos muito honrado de nos contar entre eles; mas a opinião deles não pode ser, em todas as circunstâncias, um julgamento irrevogável.",
+    "Assim que a ciência sai da observação material dos fatos, e se trata de avaliar e explicar esses fatos, o campo está aberto às conjecturas; cada um traz o seu pequeno sistema, que quer fazer prevalecer e sustenta com obstinação. Não vemos todos os dias as opiniões mais divergentes alternadamente preconizadas e rejeitadas? ora repelidas como erros absurdos, depois proclamadas como verdades incontestáveis? Os fatos, eis o verdadeiro critério dos nossos julgamentos, o argumento sem réplica; na ausência de fatos, a dúvida é a opinião do homem sensato."
+   ]
+  },
+  "p31": {
+   "source": "eea466d922db70ac",
+   "status": "machine",
+   "text": [
+    "Para as coisas de notoriedade, a opinião dos sábios merece fé a justo título, porque sabem mais e melhor do que o vulgo; mas em matéria de princípios novos, de coisas desconhecidas, sua maneira de ver é sempre apenas hipotética, porque não estão mais isentos de preconceitos do que os outros; direi até que o sábio talvez tenha mais preconceitos do que qualquer outro, porque uma propensão natural o leva a subordinar tudo ao ponto de vista que aprofundou: o matemático só vê prova numa demonstração algébrica, o químico relaciona tudo à ação dos elementos, etc. Todo homem que se fez uma especialidade agarra a ela todas as suas ideias; tirai-o dali, e muitas vezes ele desatina, porque quer submeter tudo ao mesmo cadinho: é uma consequência da fraqueza humana. Consultarei, pois, de bom grado e com toda a confiança um químico sobre uma questão de análise, um físico sobre a potência elétrica, um mecânico sobre uma força motriz; mas eles me permitirão, e sem que isso prejudique a estima que o seu saber especial exige, não dar o mesmo peso à sua opinião negativa em matéria de espiritismo, não mais do que ao julgamento de um arquiteto sobre uma questão de música."
+   ]
+  },
+  "p32": {
+   "source": "b3f1f47013b8856b",
+   "status": "machine",
+   "text": [
+    "As ciências comuns repousam sobre as propriedades da matéria, que se pode experimentar e manipular à vontade; os fenômenos espíritas repousam sobre a ação de inteligências que têm a sua vontade, e nos provam a cada instante que não estão sujeitas ao nosso capricho. As observações não podem, pois, fazer-se da mesma maneira; requerem condições especiais e outro ponto de partida; querer submetê-las aos nossos processos ordinários de investigação é estabelecer analogias que não existem. A ciência propriamente dita, como ciência, é, pois, incompetente para se pronunciar na questão do espiritismo: não lhe cabe ocupar-se dele, e seu julgamento, seja qual for, favorável ou não, não pode ter nenhum peso. O espiritismo é o resultado de uma convicção pessoal que os sábios podem ter como indivíduos, abstração feita da sua qualidade de sábios; mas querer submeter a questão à ciência equivaleria a fazer decidir a existência da alma por uma assembleia de físicos ou de astrônomos; com efeito, o espiritismo está todo na existência da alma e no seu estado depois da morte; ora, é soberanamente ilógico pensar que um homem deva ser um grande psicólogo porque é um grande matemático ou um grande anatomista. O anatomista, dissecando o corpo humano, procura a alma, e porque não a encontra sob o seu escalpelo, como ali encontra um nervo, ou porque não a vê voar como um gás, conclui daí que ela não existe, porque se coloca no ponto de vista exclusivamente material; segue-se que ele tenha razão contra a opinião universal? Não. Vedes, pois, que o espiritismo não é da alçada da ciência. Quando as crenças espíritas estiverem vulgarizadas, quando forem aceitas pelas massas, e, a julgar pela rapidez com que se propagam, esse tempo não pode estar muito longe, acontecerá com isso o mesmo que com todas as ideias novas que encontraram oposição: os sábios se renderão à evidência; chegarão a ela individualmente, pela força das coisas; até lá, é intempestivo desviá-los dos seus trabalhos especiais para obrigá-los a se ocupar de uma coisa que lhes é alheia, que não está nem em suas atribuições, nem em seu programa. Enquanto isso, os que, sem um estudo prévio e aprofundado da matéria, se pronunciam pela negativa, e escarnecem de todo aquele que não é da sua opinião, esquecem que aconteceu o mesmo com a maior parte das grandes descobertas que honram a humanidade; expõem-se a ver seus nomes aumentar a lista dos ilustres proscritores das ideias novas, e inscritos ao lado dos nomes dos membros da douta assembleia que, em 1752, acolheu com uma imensa gargalhada a memória de Franklin sobre os para-raios, julgando-a indigna de figurar entre as comunicações que lhe eram dirigidas; e dos daquela outra que fez a França perder o benefício da iniciativa da marinha a vapor, declarando o sistema de Fulton um sonho impraticável; e no entanto eram questões da sua alçada. Se, pois, essas assembleias, que contavam em seu seio a elite dos sábios do mundo, só tiveram zombaria e sarcasmo para ideias que não compreendiam, ideias que, alguns anos mais tarde, deviam revolucionar a ciência, os costumes e a indústria, como esperar que uma questão estranha aos seus trabalhos obtenha mais favor?"
+   ]
+  },
+  "p33": {
+   "source": "a264eb6713fa1843",
+   "status": "machine",
+   "text": [
+    "Esses erros de alguns, lamentáveis para a sua memória, não poderiam tirar-lhes os títulos que, a outros respeitos, adquiriram à nossa estima, mas é preciso um diploma oficial para ter bom senso, e só se contam, fora das cadeiras acadêmicas, tolos e imbecis? Queiram lançar os olhos sobre os adeptos da doutrina espírita, e verão se neles só se encontram ignorantes, e se o número imenso de homens de mérito que a abraçaram permite relegá-la ao nível das crendices de velhas. O caráter e o saber deles bem merecem que se diga: já que tais homens afirmam, é preciso ao menos que haja alguma coisa.",
+    "Repetimos ainda que, se os fatos que nos ocupam se tivessem restringido ao movimento mecânico dos corpos, a procura da causa física desse fenômeno entraria no domínio da ciência; mas, desde que se trata de uma manifestação fora das leis da humanidade, ela sai da competência da ciência material, pois não pode explicar-se nem pelos números, nem pela potência mecânica. Quando surge um fato novo que não pertence a nenhuma ciência conhecida, o sábio, para estudá-lo, deve fazer abstração da sua ciência, e dizer a si mesmo que é para ele um estudo novo, que não pode ser feito com ideias preconcebidas."
+   ]
+  },
+  "p34": {
+   "source": "1eb089d948dcf887",
+   "status": "machine",
+   "text": [
+    "O homem que crê sua razão infalível está bem perto do erro; mesmo os que têm as ideias mais falsas se apoiam em sua razão, e é em virtude disso que rejeitam tudo o que lhes parece impossível. Os que outrora repeliram as admiráveis descobertas de que a humanidade se honra apelavam todos para esse juiz a fim de rejeitá-las; o que se chama razão é muitas vezes apenas orgulho disfarçado, e todo aquele que se crê infalível se apresenta como igual a Deus. Dirigimo-nos, pois, aos que são bastante sensatos para duvidar do que não viram, e que, julgando o futuro pelo passado, não creem que o homem tenha chegado ao seu apogeu, nem que a natureza tenha virado para ele a última página do seu livro."
+   ]
+  },
+  "p35": {
+   "source": "dd7fbfc104186c03",
+   "status": "machine",
+   "text": [
+    "Acrescentemos que o estudo de uma doutrina como a doutrina espírita, que nos lança de repente numa ordem de coisas tão nova e tão grande, só pode ser feito com fruto por homens sérios, perseverantes, isentos de prevenções e animados de uma firme e sincera vontade de chegar a um resultado. Não poderíamos dar essa qualificação aos que julgam a priori, levianamente e sem ter visto tudo; que não trazem aos seus estudos nem a continuidade, nem a regularidade, nem o recolhimento necessários; menos ainda poderíamos dá-la a certas pessoas que, para não faltar à sua reputação de gente de espírito, se esforçam por achar um lado burlesco nas coisas mais verdadeiras, ou julgadas tais por pessoas cujo saber, caráter e convicções têm direito à consideração de quem se preza de ter boa educação. Que se abstenham, pois, os que não julgam os fatos dignos deles e da sua atenção; ninguém pensa em violentar sua crença, mas que eles queiram respeitar a dos outros."
+   ]
+  },
+  "p36": {
+   "source": "65aea0c667fff4d4",
+   "status": "machine",
+   "text": [
+    "O que caracteriza um estudo sério é a continuidade que se lhe dedica. Deve-se estranhar não obter, muitas vezes, nenhuma resposta sensata a perguntas graves por si mesmas, quando são feitas ao acaso e lançadas à queima-roupa no meio de uma multidão de perguntas disparatadas? Uma questão, aliás, é muitas vezes complexa e exige, para ser esclarecida, questões preliminares ou complementares. Quem quer adquirir uma ciência deve fazer dela um estudo metódico, começar pelo começo e seguir o encadeamento e o desenvolvimento das ideias. Aquele que dirige por acaso a um sábio uma pergunta sobre uma ciência de que não sabe a primeira palavra ficará mais adiantado? Poderá o próprio sábio, com a melhor boa vontade, dar-lhe uma resposta satisfatória? Essa resposta isolada será forçosamente incompleta, e muitas vezes, por isso mesmo, ininteligível, ou poderá parecer absurda e contraditória. O mesmo se dá exatamente nas relações que estabelecemos com os Espíritos. Se alguém quer instruir-se em sua escola, é um curso que precisa fazer com eles; mas, como entre nós, é preciso escolher os professores e trabalhar com assiduidade."
+   ]
+  },
+  "p37": {
+   "source": "5ccf3eab137a1c66",
+   "status": "machine",
+   "text": [
+    "Dissemos que os Espíritos superiores só vêm às reuniões sérias, e sobretudo àquelas onde reina uma perfeita comunhão de pensamentos e de sentimentos para o bem. A leviandade e as perguntas ociosas os afastam, como, entre os homens, afastam as pessoas razoáveis; o campo fica então livre para a turba dos Espíritos mentirosos e frívolos, sempre à espreita de ocasiões para zombar e se divertir à nossa custa. Que acontece, em tal reunião, com uma pergunta séria? Será respondida; mas por quem? É como se, no meio de um bando de folgazões, fôsseis lançar estas perguntas: Que é a alma? Que é a morte? e outras coisas igualmente recreativas. Se quereis respostas sérias, sede sérios vós mesmos em toda a acepção da palavra, e colocai-vos em todas as condições requeridas: só então obtereis grandes coisas; sede, além disso, laboriosos e perseverantes em vossos estudos; sem isso os Espíritos superiores vos abandonam, como faz um professor com seus alunos negligentes."
+   ]
+  },
+  "p38": {
+   "source": "48f1ecb7a7337cb7",
+   "status": "machine",
+   "text": [
+    "O movimento dos objetos é um fato estabelecido; a questão é saber se, nesse movimento, há ou não uma manifestação inteligente e, em caso afirmativo, qual é a fonte dessa manifestação.",
+    "Não falamos do movimento inteligente de certos objetos, nem das comunicações verbais, nem mesmo das que são escritas diretamente pelo médium; esse gênero de manifestação, evidente para os que viram e aprofundaram a coisa, não é, à primeira vista, bastante independente da vontade para firmar a convicção de um observador novato. Falaremos, pois, apenas da escrita obtida com o auxílio de um objeto qualquer munido de um lápis, como cesta, prancheta, etc.; a maneira como os dedos do médium estão pousados sobre o objeto desafia, como dissemos, a mais consumada destreza a participar, no que quer que seja, do traçado dos caracteres. Mas admitamos ainda que, por uma destreza maravilhosa, ele possa enganar o olhar mais perscrutador; como explicar a natureza das respostas, quando estão fora de todas as ideias e de todos os conhecimentos do médium? e queiram notar que não se trata de respostas monossilábicas, mas muitas vezes de várias páginas escritas com a mais espantosa rapidez, seja espontaneamente, seja sobre um assunto determinado; sob a mão do médium mais alheio à literatura nascem às vezes poesias de uma sublimidade e de uma pureza irrepreensíveis, e que os melhores poetas humanos não renegariam; o que aumenta ainda mais a estranheza desses fatos é que eles se produzem por toda parte, e que os médiuns se multiplicam ao infinito. Esses fatos são reais ou não? A isso só temos uma coisa a responder: vede e observai; as ocasiões não vos faltarão; mas, sobretudo, observai com frequência, por muito tempo e segundo as condições requeridas."
+   ]
+  },
+  "p39": {
+   "source": "2952df6c8e2d8611",
+   "status": "machine",
+   "text": [
+    "Que respondem os antagonistas à evidência? Sois, dizem eles, vítimas do charlatanismo ou joguete de uma ilusão. Diremos primeiro que é preciso afastar a palavra charlatanismo onde não há lucros; os charlatães não exercem seu ofício de graça. Seria, portanto, quando muito, uma mistificação. Mas por que estranha coincidência esses mistificadores se teriam entendido de uma ponta do mundo à outra para agir do mesmo modo, produzir os mesmos efeitos e dar, sobre os mesmos assuntos e em línguas diversas, respostas idênticas, se não quanto às palavras, ao menos quanto ao sentido? Como pessoas graves, sérias, honradas, instruídas se prestariam a semelhantes manobras, e com que fim? Como se encontrariam em crianças a paciência e a habilidade necessárias? pois, se os médiuns não são instrumentos passivos, precisam de uma habilidade e de conhecimentos incompatíveis com certa idade e certas posições sociais."
+   ]
+  },
+  "p40": {
+   "source": "4339d1f6ebfb93d7",
+   "status": "machine",
+   "text": [
+    "Então acrescentam que, se não há fraude, dos dois lados se pode ser vítima de uma ilusão. Em boa lógica, a qualidade das testemunhas tem certo peso; ora, é aqui o caso de perguntar se a doutrina espírita, que hoje conta seus aderentes por milhões, só os recruta entre os ignorantes. Os fenômenos em que ela se apoia são tão extraordinários que compreendemos a dúvida; mas o que não se pode admitir é a pretensão de certos incrédulos ao monopólio do bom senso, e que, sem respeito pelas conveniências ou pelo valor moral dos seus adversários, tacham sem cerimônia de ineptos todos os que não são da sua opinião. Aos olhos de toda pessoa judiciosa, a opinião de pessoas esclarecidas que por muito tempo viram, estudaram e meditaram uma coisa será sempre, se não uma prova, ao menos uma presunção em seu favor, visto que ela pôde prender a atenção de homens sérios, que não tinham nem interesse em propagar um erro, nem tempo a perder com futilidades."
+   ]
+  },
+  "p41": {
+   "source": "d3d39781137bbf16",
+   "status": "machine",
+   "text": [
+    "Entre as objeções há algumas mais especiosas, ao menos em aparência, porque são tiradas da observação e porque são feitas por pessoas graves.",
+    "Uma dessas objeções é tirada da linguagem de certos Espíritos, que não parece digna da elevação que se supõe em seres sobrenaturais. Se quiserem reportar-se ao resumo da doutrina que apresentamos acima, verão ali que os próprios Espíritos nos ensinam que não são iguais nem em conhecimentos, nem em qualidades morais, e que não se deve tomar ao pé da letra tudo o que dizem. Cabe às pessoas sensatas separar o bom do mau. Seguramente os que tiram desse fato a consequência de que só lidamos com seres malfazejos, cuja única ocupação é mistificar-nos, não têm conhecimento das comunicações que se dão nas reuniões onde só se manifestam Espíritos superiores; de outro modo não pensariam assim. É lamentável que o acaso os tenha servido tão mal que só lhes tenha mostrado o lado mau do mundo espírita, pois queremos não supor que uma tendência simpática atraia para eles os maus Espíritos de preferência aos bons, os Espíritos mentirosos, ou aqueles cuja linguagem é revoltante de grosseria. Poder-se-ia, quando muito, concluir daí que a solidez dos seus princípios não é bastante forte para afastar o mal e que, encontrando certo prazer em satisfazer sua curiosidade a esse respeito, os maus Espíritos se aproveitam disso para se insinuar entre eles, enquanto os bons se afastam."
+   ]
+  },
+  "p42": {
+   "source": "7ef7994f3ab1ad76",
+   "status": "machine",
+   "text": [
+    "Julgar a questão dos Espíritos por esses fatos seria tão pouco lógico quanto julgar o caráter de um povo pelo que se diz e se faz na assembleia de alguns estouvados ou de gente de má fama, que nem os sábios nem as pessoas sensatas frequentam. Essas pessoas se acham na situação de um estrangeiro que, chegando a uma grande capital pelo mais feio subúrbio, julgasse todos os habitantes pelos costumes e pela linguagem desse bairro ínfimo. No mundo dos Espíritos há também uma boa e uma má sociedade; queiram essas pessoas estudar o que se passa entre os Espíritos de elite, e ficarão convencidas de que a cidade celeste encerra outra coisa além da escória do povo. Mas, dizem elas, os Espíritos de elite vêm entre nós? A isso responderemos: Não fiqueis no subúrbio; vede, observai e julgareis; os fatos estão aí para todos; a menos que seja a elas que se apliquem estas palavras de Jesus: Eles têm olhos e não veem; ouvidos e não ouvem."
+   ]
+  },
+  "p43": {
+   "source": "d8312b76663d4c44",
+   "status": "machine",
+   "text": [
+    "Uma variante dessa opinião consiste em só ver, nas comunicações espíritas e em todos os fatos materiais a que dão lugar, a intervenção de uma potência diabólica, novo Proteu que revestiria todas as formas para melhor nos enganar. Não a julgamos suscetível de um exame sério, e por isso não nos deteremos nela: está refutada pelo que acabamos de dizer; acrescentaremos apenas que, se fosse assim, seria preciso convir que o diabo é às vezes bem sábio, bem razoável e sobretudo bem moral, ou então que também há bons diabos.",
+    "Como crer, com efeito, que Deus só permita ao Espírito do mal manifestar-se para nos perder, sem nos dar por contrapeso os conselhos dos bons Espíritos? Se não o pode, é impotência; se o pode e não o faz, é incompatível com sua bondade; uma e outra suposição seriam uma blasfêmia. Notai que admitir a comunicação dos maus Espíritos é reconhecer o princípio das manifestações; ora, uma vez que elas existem, só pode ser com a permissão de Deus; como crer, sem impiedade, que ele só permita o mal, com exclusão do bem? Tal doutrina é contrária às mais simples noções do bom senso e da religião."
+   ]
+  },
+  "p44": {
+   "source": "61811a1fa474639d",
+   "status": "machine",
+   "text": [
+    "Uma coisa estranha, acrescentam, é que só se fala dos Espíritos de personagens conhecidos, e pergunta-se por que só eles se manifestam. É um erro que provém, como muitos outros, de uma observação superficial. Entre os Espíritos que vêm espontaneamente, há ainda mais desconhecidos para nós do que ilustres, que se designam por um nome qualquer e muitas vezes por um nome alegórico ou característico. Quanto aos que se evocam, a menos que se trate de um parente ou de um amigo, é bastante natural dirigir-se antes aos que se conhecem do que aos que não se conhecem; o nome dos personagens ilustres impressiona mais, e é por isso que são mais notados.",
+    "Acham ainda singular que os Espíritos de homens eminentes venham familiarmente ao nosso apelo, e se ocupem às vezes de coisas minuciosas em comparação com as que realizaram durante a vida. Nada há de espantoso nisso para os que sabem que o poder ou a consideração de que esses homens gozaram neste mundo não lhes dá nenhuma supremacia no mundo espírita; os Espíritos confirmam nisto estas palavras do Evangelho: Os grandes serão rebaixados e os pequenos elevados, o que se deve entender da posição que cada um de nós ocupará entre eles; é assim que aquele que foi o primeiro na Terra pode ser ali um dos últimos; aquele diante de quem curvávamos a cabeça durante a sua vida pode, pois, vir entre nós como o mais humilde artesão, porque, ao deixar a vida, deixou toda a sua grandeza, e o mais poderoso monarca talvez esteja ali abaixo do último dos seus soldados."
+   ]
+  },
+  "p45": {
+   "source": "9672c4ebdf8466ae",
+   "status": "machine",
+   "text": [
+    "Um fato demonstrado pela observação, e confirmado pelos próprios Espíritos, é que os Espíritos inferiores tomam muitas vezes emprestados nomes conhecidos e reverenciados. Quem, pois, nos pode assegurar que os que dizem ter sido, por exemplo, Sócrates, Júlio César, Carlos Magno, Fénelon, Napoleão, Washington, etc., tenham realmente animado esses personagens? Essa dúvida existe entre certos adeptos muito fervorosos da doutrina espírita; admitem a intervenção e a manifestação dos Espíritos, mas se perguntam que controle se pode ter da sua identidade. Esse controle é, com efeito, bastante difícil de estabelecer; se não pode sê-lo de maneira tão autêntica como por uma certidão do registro civil, pode-se ao menos por presunção, segundo certos indícios.",
+    "Quando se manifesta o Espírito de alguém que nos é pessoalmente conhecido, de um parente ou de um amigo, por exemplo, sobretudo se morreu há pouco tempo, acontece em geral que sua linguagem está em perfeita relação com o caráter que lhe conhecíamos; é já um indício de identidade; mas a dúvida quase não é mais permitida quando esse Espírito fala de coisas particulares, lembra circunstâncias de família que só são conhecidas do interlocutor. Um filho certamente não se enganará com a linguagem de seu pai e de sua mãe, nem os pais com a de seu filho. Passam-se às vezes, nesses tipos de evocações íntimas, coisas impressionantes, capazes de convencer o mais incrédulo. O cético mais endurecido fica muitas vezes aterrado com as revelações inesperadas que lhe são feitas."
+   ]
+  },
+  "p46": {
+   "source": "22b6d9fc0dc9281f",
+   "status": "machine",
+   "text": [
+    "Outra circunstância muito característica vem em apoio da identidade. Dissemos que a letra do médium muda geralmente com o Espírito evocado, e que essa letra se reproduz exatamente a mesma cada vez que o mesmo Espírito se apresenta; verificou-se muitas vezes que, sobretudo para as pessoas mortas há pouco, essa letra tem uma semelhança impressionante com a da pessoa em vida; viram-se assinaturas de perfeita exatidão. Estamos, de resto, longe de dar esse fato como uma regra, e sobretudo como constante; nós o mencionamos como uma coisa digna de nota.",
+    "Só os Espíritos que chegaram a certo grau de depuração estão livres de toda influência corporal; mas, quando não estão completamente desmaterializados (é a expressão de que se servem), conservam a maior parte das ideias, dos pendores e até das manias que tinham na Terra, e este é mais um meio de reconhecimento; mas se encontram outros, sobretudo, numa multidão de fatos de detalhe que só uma observação atenta e constante pode revelar. Veem-se escritores discutir suas próprias obras ou suas doutrinas, aprovar ou condenar certas partes delas; outros Espíritos lembrar circunstâncias ignoradas ou pouco conhecidas da sua vida ou da sua morte, todas coisas, enfim, que são pelo menos provas morais de identidade, as únicas que se podem invocar em matéria de coisas abstratas."
+   ]
+  },
+  "p47": {
+   "source": "c599bc96603e337b",
+   "status": "machine",
+   "text": [
+    "Se, pois, a identidade do Espírito evocado pode ser, até certo ponto, estabelecida em alguns casos, não há razão para que não o seja em outros, e se não se têm, para as pessoas cuja morte é mais antiga, os mesmos meios de controle, tem-se sempre o da linguagem e do caráter; pois certamente o Espírito de um homem de bem não falará como o de um homem perverso ou de um devasso. Quanto aos Espíritos que se enfeitam com nomes respeitáveis, logo se traem por sua linguagem e suas máximas; aquele que se dissesse Fénelon, por exemplo, e que ferisse, ainda que acidentalmente, o bom senso e a moral, mostraria por isso mesmo a fraude. Se, ao contrário, os pensamentos que exprime são sempre puros, sem contradições e constantemente à altura do caráter de Fénelon, não há motivos para duvidar da sua identidade; de outro modo seria preciso supor que um Espírito que só prega o bem pode conscientemente empregar a mentira, e isso sem utilidade. A experiência nos ensina que os Espíritos do mesmo grau, do mesmo caráter e animados dos mesmos sentimentos se reúnem em grupos e em famílias; ora, o número dos Espíritos é incalculável, e estamos longe de conhecê-los todos; a maior parte nem sequer tem nome para nós. Um Espírito da categoria de Fénelon pode, pois, vir em seu lugar, muitas vezes até enviado por ele como mandatário; apresenta-se sob o seu nome porque lhe é idêntico e pode substituí-lo, e porque nos é preciso um nome para fixar nossas ideias; mas que importa, afinal, que um Espírito seja realmente ou não o de Fénelon; desde que só diga coisas boas e fale como o teria feito o próprio Fénelon, é um bom Espírito; o nome sob o qual se dá a conhecer não importa, e muitas vezes é apenas um meio de fixar nossas ideias. Não pode ser assim nas evocações íntimas; mas aí, como dissemos, a identidade pode ser estabelecida por provas de certo modo patentes."
+   ]
+  },
+  "p48": {
+   "source": "554ad9d4d2b7d5e4",
+   "status": "machine",
+   "text": [
+    "De resto, é certo que a substituição dos Espíritos pode dar lugar a uma multidão de enganos, e que dela podem resultar erros, e muitas vezes mistificações; é uma dificuldade do espiritismo prático; mas nunca dissemos que esta ciência fosse uma coisa fácil, nem que se pudesse aprendê-la brincando, não mais do que qualquer outra ciência. Nunca será demais repetir: ela exige um estudo assíduo, e muitas vezes bastante longo; como não se podem provocar os fatos, é preciso esperar que se apresentem por si mesmos, e muitas vezes são trazidos pelas circunstâncias em que menos se pensa. Para o observador atento e paciente, os fatos abundam, porque ele descobre milhares de matizes característicos que são, para ele, raios de luz. O mesmo se dá nas ciências comuns; enquanto o homem superficial só vê numa flor uma forma elegante, o sábio descobre nela tesouros para o pensamento."
+   ]
+  },
+  "p49": {
+   "source": "feea1e3f710f5084",
+   "status": "machine",
+   "text": [
+    "As observações acima nos levam a dizer algumas palavras sobre outra dificuldade, a da divergência que existe na linguagem dos Espíritos.",
+    "Sendo os Espíritos muito diferentes uns dos outros do ponto de vista dos conhecimentos e da moralidade, é evidente que a mesma questão pode ser resolvida em sentido oposto, segundo a categoria que ocupam, exatamente como se fosse proposta, entre os homens, alternadamente a um sábio, a um ignorante ou a um gracejador de mau gosto. O ponto essencial, já o dissemos, é saber a quem nos dirigimos.",
+    "Mas, acrescentam, como se explica que os Espíritos reconhecidos como superiores nem sempre estejam de acordo? Diremos primeiro que, independentemente da causa que acabamos de assinalar, há outras que podem exercer certa influência sobre a natureza das respostas, abstração feita da qualidade dos Espíritos; este é um ponto capital cujo estudo dará a explicação; é por isso que dizemos que esses estudos requerem uma atenção constante, uma observação profunda e sobretudo, como aliás todas as ciências humanas, continuidade e perseverança. São precisos anos para fazer um médico medíocre, e três quartos da vida para fazer um sábio, e se quereria em algumas horas adquirir a ciência do infinito! Que ninguém se engane, pois: o estudo do espiritismo é imenso; toca em todas as questões da metafísica e da ordem social; é todo um mundo que se abre diante de nós; deve-se estranhar que seja preciso tempo, e muito tempo, para adquiri-lo?"
+   ]
+  },
+  "p50": {
+   "source": "2a438b0e211c8dab",
+   "status": "machine",
+   "text": [
+    "A contradição, aliás, nem sempre é tão real quanto pode parecer. Não vemos todos os dias homens que professam a mesma ciência variar na definição que dão de uma coisa, seja porque empregam termos diferentes, seja porque a encaram sob outro ponto de vista, embora a ideia fundamental seja sempre a mesma? contem, se puderem, o número das definições que foram dadas da gramática! Acrescentemos ainda que a forma da resposta depende muitas vezes da forma da pergunta. Haveria, pois, puerilidade em achar uma contradição onde, na maioria das vezes, só há uma diferença de palavras. Os Espíritos superiores não fazem nenhuma questão da forma; para eles, o fundo do pensamento é tudo.",
+    "Tomemos por exemplo a definição da alma. Como essa palavra não tem acepção fixa, os Espíritos podem, pois, assim como nós, divergir na definição que dela dão: um poderá dizer que ela é o princípio da vida, outro chamá-la centelha anímica, um terceiro dizer que é interna, um quarto que é externa, etc., e todos terão razão do seu ponto de vista. Poder-se-ia até crer que alguns deles professam teorias materialistas, e no entanto não é nada disso. O mesmo se dá com Deus; será: o princípio de todas as coisas, o Criador do universo, a soberana inteligência, o infinito, o grande Espírito, etc., etc., e, no fim das contas, será sempre Deus. Citemos, enfim, a classificação dos Espíritos. Eles formam uma série ininterrupta desde o grau inferior até o grau superior; a classificação é, pois, arbitrária; um poderá fazer dela três classes, outro cinco, dez ou vinte, à vontade, sem estar por isso em erro; todas as ciências humanas nos oferecem exemplo disso; cada sábio tem o seu sistema; os sistemas mudam, mas a ciência não muda. Aprenda-se a botânica pelo sistema de Lineu, de Jussieu ou de Tournefort, nem por isso se saberá menos botânica. Deixemos, pois, de dar às coisas de pura convenção mais importância do que merecem, para nos atermos à única coisa que é verdadeiramente séria, e muitas vezes a reflexão fará descobrir, no que parece mais díspar, uma semelhança que havia escapado a um primeiro exame."
+   ]
+  },
+  "p51": {
+   "source": "93d0bdf203e96136",
+   "status": "machine",
+   "text": [
+    "Passaríamos rapidamente sobre a objeção de certos céticos a respeito dos erros de ortografia cometidos por alguns Espíritos, se ela não devesse dar lugar a uma observação essencial. Sua ortografia, é preciso dizê-lo, nem sempre é irrepreensível; mas é preciso estar bem falto de razões para fazer disso objeto de uma crítica séria, dizendo que, já que os Espíritos sabem tudo, devem saber ortografia. Poderíamos opor-lhes os numerosos pecados desse gênero cometidos por mais de um sábio da Terra, o que nada tira do seu mérito; mas há nesse fato uma questão mais grave. Para os Espíritos, e sobretudo para os Espíritos superiores, a ideia é tudo, a forma não é nada. Livres da matéria, sua linguagem entre si é rápida como o pensamento, visto que é o próprio pensamento que se comunica sem intermediário; devem, pois, sentir-se pouco à vontade quando são obrigados, para se comunicar conosco, a servir-se das formas longas e embaraçadas da linguagem humana, e sobretudo da insuficiência e da imperfeição dessa linguagem para exprimir todas as ideias; é o que eles mesmos dizem; por isso é curioso ver os meios que empregam muitas vezes para atenuar esse inconveniente. O mesmo se daria conosco se tivéssemos de nos exprimir numa língua mais longa em suas palavras e em suas construções, e mais pobre em suas expressões, do que aquela de que nos servimos. É o embaraço que sente o homem de gênio, impacientando-se com a lentidão da sua pena, que está sempre atrasada em relação ao seu pensamento. Compreende-se, depois disso, que os Espíritos deem pouca importância à puerilidade da ortografia, sobretudo quando se trata de um ensino grave e sério; aliás, já não é maravilhoso que se exprimam sem distinção em todas as línguas e que as compreendam todas? Não se deve, contudo, concluir daí que a correção convencional da linguagem lhes seja desconhecida; eles a observam quando necessário; é assim, por exemplo, que a poesia ditada por eles desafiaria muitas vezes a crítica do mais meticuloso purista, e isso apesar da ignorância do médium."
+   ]
+  },
+  "p52": {
+   "source": "4a745d64cf8a5eff",
+   "status": "machine",
+   "text": [
+    "Há depois pessoas que veem perigo em toda parte, e em tudo o que não conhecem; por isso não deixam de tirar uma consequência desfavorável do fato de certas pessoas, entregando-se a esses estudos, terem perdido a razão. Como podem homens sensatos ver nesse fato uma objeção séria? Não acontece o mesmo com todas as preocupações intelectuais sobre um cérebro fraco? Sabe-se o número de loucos e de maníacos produzidos pelos estudos matemáticos, médicos, musicais, filosóficos e outros? Deve-se por isso banir esses estudos? Que prova isso? Pelos trabalhos corporais estropiam-se os braços e as pernas, que são os instrumentos da ação material; pelos trabalhos da inteligência estropia-se o cérebro, que é o instrumento do pensamento. Mas, se o instrumento está quebrado, o espírito nem por isso o está: está intacto; e, quando se desprende da matéria, não deixa de gozar da plenitude das suas faculdades. É, em seu gênero, como homem, um mártir do trabalho."
+   ]
+  },
+  "p53": {
+   "source": "e434ad152f765cc7",
+   "status": "machine",
+   "text": [
+    "Todas as grandes preocupações do espírito podem ocasionar a loucura: as ciências, as artes, a própria religião fornecem o seu contingente. A loucura tem por causa primeira uma predisposição orgânica do cérebro, que o torna mais ou menos acessível a certas impressões. Dada uma predisposição à loucura, esta tomará o caráter da preocupação principal, que se torna então uma ideia fixa. Essa ideia fixa poderá ser a dos Espíritos naquele que deles se ocupou, como poderá ser a de Deus, dos anjos, do diabo, da fortuna, do poder, de uma arte, de uma ciência, da maternidade, de um sistema político social. É provável que o louco religioso se tivesse tornado um louco espírita, se o espiritismo tivesse sido a sua preocupação dominante, como o louco espírita o teria sido sob outra forma, segundo as circunstâncias.",
+    "Digo, pois, que o espiritismo não tem nenhum privilégio a esse respeito; mas vou mais longe: digo que, bem compreendido, ele é um preservativo contra a loucura."
+   ]
+  },
+  "p54": {
+   "source": "d5ff91c148798517",
+   "status": "machine",
+   "text": [
+    "Entre as causas mais numerosas de superexcitação cerebral, é preciso contar as decepções, os infortúnios, as afeições contrariadas, que são ao mesmo tempo as causas mais frequentes de suicídio. Ora, o verdadeiro espírita vê as coisas deste mundo de um ponto de vista tão elevado; elas lhe parecem tão pequenas, tão mesquinhas ao lado do futuro que o espera; a vida é para ele tão curta, tão fugaz, que as tribulações são, a seus olhos, apenas os incidentes desagradáveis de uma viagem. O que, em outro, produziria uma violenta emoção, o afeta mediocremente; ele sabe, aliás, que os desgostos da vida são provas que servem ao seu adiantamento, se as sofre sem murmurar, porque será recompensado segundo a coragem com que as tiver suportado. Suas convicções lhe dão, pois, uma resignação que o preserva do desespero e, por conseguinte, de uma causa incessante de loucura e de suicídio. Ele sabe, além disso, pelo espetáculo que lhe dão as comunicações com os Espíritos, a sorte dos que abreviam voluntariamente os seus dias, e esse quadro é bem próprio para fazê-lo refletir; por isso é considerável o número dos que foram detidos nesse declive funesto. Esse é um dos resultados do espiritismo. Que os incrédulos riam disso quanto quiserem; eu lhes desejo as consolações que ele proporciona a todos os que se deram ao trabalho de sondar-lhe as misteriosas profundezas."
+   ]
+  },
+  "p55": {
+   "source": "090fb93d13030b35",
+   "status": "machine",
+   "text": [
+    "No número das causas de loucura é preciso colocar ainda o medo, e o do diabo desarranjou mais de um cérebro. Sabe-se o número de vítimas que se fizeram impressionando imaginações fracas com esse quadro, que se esmeram em tornar mais assustador com detalhes hediondos? O diabo, dizem, só assusta as criancinhas; é um freio para torná-las comportadas; sim, como o bicho-papão e o lobisomem, e, quando não têm mais medo deles, ficam piores do que antes; e, para esse belo resultado, não se conta o número das epilepsias causadas pelo abalo de um cérebro delicado. A religião seria bem fraca se, por falta de temor, o seu poder pudesse ficar comprometido; felizmente não é assim; ela tem outros meios de agir sobre as almas; o espiritismo lhe fornece meios mais eficazes e mais sérios, se ela souber aproveitá-los; ele mostra a realidade das coisas, e com isso neutraliza os funestos efeitos de um temor exagerado."
+   ]
+  },
+  "p56": {
+   "source": "5deec5e0940819e3",
+   "status": "machine",
+   "text": [
+    "Resta-nos examinar duas objeções; as únicas que merecem verdadeiramente esse nome, porque se baseiam em teorias raciocinadas. Uma e outra admitem a realidade de todos os fenômenos materiais e morais, mas excluem a intervenção dos Espíritos.",
+    "Segundo a primeira dessas teorias, todas as manifestações atribuídas aos Espíritos não seriam outra coisa senão efeitos magnéticos. Os médiuns estariam num estado que se poderia chamar sonambulismo desperto, fenômeno de que toda pessoa que estudou o magnetismo pôde ser testemunha. Nesse estado, as faculdades intelectuais adquirem um desenvolvimento anormal; o círculo das percepções intuitivas se estende para fora dos limites da nossa concepção ordinária. Assim sendo, o médium tiraria de si mesmo, e pelo efeito da sua lucidez, tudo o que diz e todas as noções que transmite, mesmo sobre as coisas que lhe são mais estranhas em seu estado habitual."
+   ]
+  },
+  "p57": {
+   "source": "7b8861a56de8813d",
+   "status": "machine",
+   "text": [
+    "Não seremos nós que contestaremos o poder do sonambulismo, cujos prodígios vimos e cujas fases todas estudamos durante mais de trinta e cinco anos; convimos que, com efeito, muitas manifestações espíritas podem explicar-se por esse meio; mas uma observação constante e atenta mostra uma multidão de fatos em que a intervenção do médium, a não ser como instrumento passivo, é materialmente impossível. Aos que partilham essa opinião, diremos como aos outros: “Vede e observai, pois certamente não vistes tudo.” Opor-lhes-emos, em seguida, duas considerações tiradas da sua própria doutrina. De onde veio a teoria espírita? É um sistema imaginado por alguns homens para explicar os fatos? De modo algum. Quem, então, a revelou? Precisamente esses mesmos médiuns cuja lucidez exaltais. Se, pois, essa lucidez é tal como a supondes, por que teriam eles atribuído a Espíritos o que teriam tirado de si mesmos? Como teriam dado essas informações tão precisas, tão lógicas, tão sublimes sobre a natureza dessas inteligências extra-humanas? De duas uma: ou são lúcidos ou não o são; se o são, e se se tem confiança em sua veracidade, não se pode, sem contradição, admitir que não estejam com a verdade. Em segundo lugar, se todos os fenômenos tivessem sua fonte no médium, seriam idênticos no mesmo indivíduo, e não se veria a mesma pessoa usar uma linguagem díspar, nem exprimir alternadamente as coisas mais contraditórias. Essa falta de unidade nas manifestações obtidas pelo médium prova a diversidade das fontes; se, pois, não se podem encontrar todas no médium, é preciso procurá-las fora dele."
+   ]
+  },
+  "p58": {
+   "source": "411d17479daf7efe",
+   "status": "machine",
+   "text": [
+    "Segundo outra opinião, o médium é de fato a fonte das manifestações, mas, em vez de tirá-las de si mesmo, como pretendem os partidários da teoria sonambúlica, ele as tira do meio ambiente. O médium seria, assim, uma espécie de espelho que reflete todas as ideias, todos os pensamentos e todos os conhecimentos das pessoas que o cercam; não diria nada que não fosse conhecido ao menos de algumas delas. Não se pode negar, e este é mesmo um princípio da doutrina, a influência exercida pelos assistentes sobre a natureza das manifestações; mas essa influência é muito diferente da que se supõe existir, e daí a que o médium seja o eco dos pensamentos deles vai uma grande distância, pois milhares de fatos estabelecem peremptoriamente o contrário. É, pois, um erro grave, que prova mais uma vez o perigo das conclusões prematuras. Essas pessoas, não podendo negar a existência de um fenômeno que a ciência comum não pode explicar, e não querendo admitir a presença dos Espíritos, explicam-no à sua maneira. Sua teoria seria especiosa se pudesse abranger todos os fatos; mas não é assim. Quando se lhes demonstra, até a evidência, que certas comunicações do médium são completamente estranhas aos pensamentos, aos conhecimentos, às próprias opiniões de todos os assistentes, que essas comunicações são muitas vezes espontâneas e contradizem todas as ideias preconcebidas, elas não se detêm por tão pouca coisa. A irradiação, dizem, estende-se bem além do círculo imediato que nos cerca; o médium é o reflexo da humanidade inteira, de tal sorte que, se não colhe suas inspirações ao seu lado, vai procurá-las fora, na cidade, na região, em todo o globo, e até nas outras esferas."
+   ]
+  },
+  "p59": {
+   "source": "5eb2bfc10685245e",
+   "status": "machine",
+   "text": [
+    "Não penso que se encontre nessa teoria uma explicação mais simples e mais provável do que a do espiritismo, pois ela supõe uma causa muito mais maravilhosa. A ideia de que seres povoam os espaços e, estando em contato permanente conosco, nos comunicam seus pensamentos, nada tem que choque mais a razão do que a suposição dessa irradiação universal vindo de todos os pontos do universo concentrar-se no cérebro de um indivíduo.",
+    "Mais uma vez, e este é um ponto capital sobre o qual nunca será demais insistir, a teoria sonambúlica, e a que se poderia chamar refletiva, foram imaginadas por alguns homens; são opiniões individuais criadas para explicar um fato, ao passo que a doutrina dos Espíritos não é de concepção humana; foi ditada pelas próprias inteligências que se manifestam, quando ninguém pensava nisso, quando a própria opinião geral a repelia; ora, perguntamos onde os médiuns foram buscar uma doutrina que não existia no pensamento de ninguém na Terra; perguntamos, além disso, por que estranha coincidência milhares de médiuns disseminados por todos os pontos do globo, que nunca se viram, concordam em dizer a mesma coisa. Se o primeiro médium que apareceu na França sofreu a influência de opiniões já acreditadas na América, por que extravagância foi buscar suas ideias a 2.000 léguas além dos mares, num povo estranho de costumes e de língua, em vez de tomá-las ao redor de si?"
+   ]
+  },
+  "p60": {
+   "source": "136783afbce7baac",
+   "status": "machine",
+   "text": [
+    "Mas há outra circunstância na qual não se pensou o bastante. As primeiras manifestações, na França como na América, não se deram nem pela escrita, nem pela palavra, mas por pancadas que correspondiam às letras do alfabeto e formavam palavras e frases. Foi por esse meio que as inteligências que se revelaram declararam ser Espíritos. Se, pois, se podia supor a intervenção do pensamento dos médiuns nas comunicações verbais ou escritas, não pode ser assim com as pancadas, cujo significado não podia ser conhecido de antemão.",
+    "Poderíamos citar numerosos fatos que demonstram, na inteligência que se manifesta, uma individualidade evidente e uma independência absoluta de vontade. Remetemos, pois, os dissidentes a uma observação mais atenta, e, se quiserem estudar sem prevenção e não concluir antes de ter visto tudo, reconhecerão a impotência da sua teoria para dar razão de tudo. Limitar-nos-emos a fazer as seguintes perguntas: Por que a inteligência que se manifesta, seja ela qual for, se recusa a responder a certas perguntas sobre assuntos perfeitamente conhecidos, como, por exemplo, sobre o nome ou a idade do interrogador, sobre o que ele tem na mão, o que fez na véspera, seu projeto do dia seguinte, etc.? Se o médium é o espelho do pensamento dos assistentes, nada lhe seria mais fácil do que responder."
+   ]
+  },
+  "p61": {
+   "source": "d5c258b45536457f",
+   "status": "machine",
+   "text": [
+    "Os adversários devolvem o argumento perguntando, por sua vez, por que Espíritos que devem saber tudo não podem dizer coisas tão simples, segundo o axioma: Quem pode o mais pode o menos; de onde concluem que não são Espíritos. Se um ignorante ou um gracejador de mau gosto, apresentando-se diante de uma douta assembleia, perguntasse, por exemplo, por que é dia em pleno meio-dia, acredita-se que ela se daria ao trabalho de responder seriamente, e seria lógico concluir do seu silêncio, ou das zombarias com que gratificasse o perguntador, que seus membros são apenas asnos? Ora, é precisamente porque os Espíritos são superiores que não respondem a perguntas ociosas e ridículas, e não querem ser submetidos a interrogatório; é por isso que se calam ou dizem que nos ocupemos de coisas mais sérias.",
+    "Perguntaremos, enfim, por que os Espíritos vêm e se vão muitas vezes num momento dado, e por que, passado esse momento, não há preces nem súplicas que possam trazê-los de volta. Se o médium só agisse pelo impulso mental dos assistentes, é evidente que, nessa circunstância, o concurso de todas as vontades reunidas deveria estimular sua clarividência. Se, pois, ele não cede ao desejo da assembleia, corroborado por sua própria vontade, é porque obedece a uma influência estranha a ele mesmo e aos que o cercam, e essa influência mostra com isso sua independência e sua individualidade."
+   ]
+  },
+  "p62": {
+   "source": "5bf90744043231b5",
+   "status": "machine",
+   "text": [
+    "O ceticismo a respeito da doutrina espírita, quando não é o resultado de uma oposição sistemática interessada, tem quase sempre sua fonte num conhecimento incompleto dos fatos, o que não impede certas pessoas de decidir a questão como se a conhecessem perfeitamente. Pode-se ter muito espírito, até instrução, e carecer de julgamento; ora, o primeiro indício de uma falha no julgamento é crer infalível o próprio. Muitas pessoas também só veem nas manifestações espíritas um objeto de curiosidade; esperamos que, pela leitura deste livro, encontrem nesses fenômenos estranhos outra coisa que não um simples passatempo.",
+    "A ciência espírita compreende duas partes: uma experimental, sobre as manifestações em geral, outra filosófica, sobre as manifestações inteligentes. Quem só observou a primeira está na posição de quem só conhecesse a física por experiências recreativas, sem ter penetrado no fundo da ciência. A verdadeira doutrina espírita está no ensino dado pelos Espíritos, e os conhecimentos que esse ensino comporta são graves demais para poderem ser adquiridos de outro modo que não por um estudo sério e contínuo, feito no silêncio e no recolhimento; pois só nessa condição se pode observar um número infinito de fatos e de matizes que escapam ao observador superficial, e que permitem firmar uma opinião. Ainda que este livro só tivesse por resultado mostrar o lado sério da questão, e provocar estudos nesse sentido, isso já seria muito, e nos felicitaríamos por ter sido escolhido para realizar uma obra da qual, aliás, não pretendemos fazer para nós nenhum mérito pessoal, visto que os princípios que ela encerra não são criação nossa; o mérito é, pois, inteiramente dos Espíritos que a ditaram. Esperamos que tenha outro resultado: o de guiar os homens desejosos de se esclarecer, mostrando-lhes, nesses estudos, um fim grande e sublime: o do progresso individual e social, e o de lhes indicar o caminho a seguir para atingi-lo."
+   ]
+  },
+  "p63": {
+   "source": "58b518ce16258d7c",
+   "status": "machine",
+   "text": [
+    "Terminemos com uma última consideração. Astrônomos, sondando os espaços, encontraram, na distribuição dos corpos celestes, lacunas não justificadas e em desacordo com as leis do conjunto; suspeitaram que essas lacunas deviam estar preenchidas por globos que haviam escapado aos seus olhares; por outro lado, observaram certos efeitos cuja causa lhes era desconhecida, e disseram a si mesmos: Ali deve haver um mundo, pois essa lacuna não pode existir, e esses efeitos devem ter uma causa. Julgando então a causa pelo efeito, puderam calcular-lhe os elementos, e mais tarde os fatos vieram justificar suas previsões. Apliquemos esse raciocínio a outra ordem de ideias. Se observamos a série dos seres, vemos que formam uma cadeia sem solução de continuidade desde a matéria bruta até o homem mais inteligente. Mas entre o homem e Deus, que é o alfa e o ômega de todas as coisas, que imensa lacuna! É racional pensar que nele se detenham os elos dessa cadeia? que ele transponha sem transição a distância que o separa do infinito? A razão nos diz que entre o homem e Deus deve haver outros degraus, como disse aos astrônomos que entre os mundos conhecidos devia haver mundos desconhecidos. Qual é a filosofia que preencheu essa lacuna? O espiritismo no-la mostra preenchida pelos seres de todas as categorias do mundo invisível, e esses seres não são outros senão os Espíritos dos homens chegados aos diferentes graus que conduzem à perfeição: então tudo se liga, tudo se encadeia, desde o alfa até o ômega. Vós que negais a existência dos Espíritos, preenchei, pois, o vazio que eles ocupam; e vós que rides deles, ousai, pois, rir das obras de Deus e da sua onipotência!"
+   ]
+  },
+  "p64": {
+   "source": "18160cf76d33c759",
+   "status": "machine",
+   "text": [
+    "ALLAN KARDEC."
+   ]
+  }
+ }
+}
