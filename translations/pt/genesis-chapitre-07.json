@@ -1,0 +1,440 @@
+{
+ "language": "pt",
+ "chapter": "genesis-chapitre-07",
+ "title": "Esboço geológico da Terra",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "PÉRIODES GÉOLOGIQUES.": "PERÍODOS GEOLÓGICOS.",
+  "ÉTAT PRIMITIF DU GLOBE.": "ESTADO PRIMITIVO DO GLOBO.",
+  "PÉRIODE PRIMAIRE.": "PERÍODO PRIMÁRIO.",
+  "PÉRIODE DE TRANSITION.": "PERÍODO DE TRANSIÇÃO.",
+  "PÉRIODE SECONDAIRE.": "PERÍODO SECUNDÁRIO.",
+  "PÉRIODE TERTIAIRE.": "PERÍODO TERCIÁRIO.",
+  "PÉRIODE DILUVIENNE.": "PERÍODO DILUVIANO.",
+  "PÉRIODE POST-DILUVIENNE OU ACTUELLE. — NAISSANCE DE L'HOMME.": "PERÍODO PÓS-DILUVIANO OU ATUAL. — NASCIMENTO DO HOMEM."
+ },
+ "passages": {
+  "p1": {
+   "source": "414ab41c426741a4",
+   "status": "machine",
+   "text": [
+    "*Períodos geológicos. — Estado primitivo do globo. — Período primário. — Período de transição. — Período secundário. — Período terciário. — Período diluviano. — Período pós-diluviano ou atual. — Nascimento do homem.*"
+   ]
+  },
+  "n1": {
+   "source": "dce2f413e03ec9fa",
+   "status": "machine",
+   "text": [
+    "1. — A Terra traz em si os vestígios evidentes de sua formação; seguem-se suas fases com uma precisão matemática nos diferentes terrenos que compõem sua armação. O conjunto desses estudos constitui a ciência chamada geologia, ciência nascida neste século, e que lançou luz sobre a questão tão controvertida de sua origem e da dos seres vivos que a habitam. Aqui, não há hipótese; é o resultado rigoroso da observação dos fatos, e em presença dos fatos a dúvida não é permitida. A história da formação do globo está escrita nas camadas geológicas de uma maneira bem mais certa do que nos livros preconcebidos, porque é a própria natureza que fala, que se mostra a descoberto, e não a imaginação dos homens que cria sistemas. Onde se veem os vestígios do fogo, pode-se dizer com certeza que o fogo existiu; onde se veem os da água, diz-se com não menos certeza que a água permaneceu; onde se veem os dos animais, diz-se que os animais viveram.",
+    "A geologia é, pois, uma ciência toda de observação; só tira consequência do que vê; sobre os pontos duvidosos nada afirma: só emite opiniões discutíveis cuja solução definitiva espera observações mais completas. Sem as descobertas da geologia, como sem as da astronomia, a Gênese do mundo estaria ainda nas trevas da lenda. Graças a ela, hoje, o homem conhece a história de sua habitação, e a armação das fábulas que cercavam seu berço desmoronou para não mais se reerguer."
+   ]
+  },
+  "n2": {
+   "source": "576cdf60c37fbc95",
+   "status": "machine",
+   "text": [
+    "2. — Por toda parte onde existem nos terrenos cortes, escavações naturais ou praticadas pelos homens, nota-se o que se chama estratificações, isto é, camadas superpostas. Os terrenos que apresentam essa disposição são designados sob o nome de terrenos estratificados. Essas camadas, de uma espessura muito variável, desde alguns centímetros até 100 metros e mais, distinguem-se entre si pela cor e pela natureza das substâncias de que se compõem. As obras de engenharia, a perfuração dos poços, a exploração das pedreiras e sobretudo das minas permitiram observá-las até uma profundidade bastante grande."
+   ]
+  },
+  "n3": {
+   "source": "adc02e238cbf9af9",
+   "status": "machine",
+   "text": [
+    "3. — As camadas são geralmente homogêneas, isto é, cada uma é formada de uma mesma substância, ou de diversas substâncias que existiram juntas, e formaram um todo compacto. A linha de separação que as isola umas das outras é sempre nitidamente marcada, como nas fiadas de uma construção; em nenhuma parte as vemos misturar-se e perder-se uma na outra no lugar de seus limites respectivos, como acontece, por exemplo, nas cores do prisma e do arco-íris.",
+    "Por esses caracteres reconhece-se que foram formadas sucessivamente, depositadas uma sobre a outra em condições e por causas diferentes; as mais profundas foram naturalmente formadas primeiro, e as mais superficiais, posteriormente. A última de todas, a que se encontra na superfície, é a camada de terra vegetal, que deve suas propriedades aos detritos das matérias orgânicas provenientes das plantas e dos animais.",
+    "As camadas inferiores, colocadas abaixo da camada vegetal, receberam em geologia o nome de rochas, palavra que, nessa acepção, nem sempre implica a ideia de uma substância pedregosa, mas significa um leito ou banco de uma substância mineral qualquer. Umas são formadas de areia, de argila ou barro, de marga, de seixos rolados; outras, de pedras propriamente ditas, mais ou menos duras, tais como os arenitos, os mármores, a greda, os calcários ou pedras de cal, as pedras de moinho, os carvões de pedra, os asfaltos, etc. Diz-se que uma rocha é mais ou menos possante conforme sua espessura seja mais ou menos considerável."
+   ]
+  },
+  "n4": {
+   "source": "5ade378004ec1ea9",
+   "status": "machine",
+   "text": [
+    "4. — Pela inspeção da natureza dessas rochas ou camadas, reconhece-se por sinais certos que umas provêm de matérias fundidas e às vezes vitrificadas pela ação do fogo; outras, de substâncias terrosas depositadas pelas águas; algumas dessas substâncias permaneceram desagregadas, como as areias; as outras, primeiro em estado pastoso, sob a ação de certos agentes químicos ou outras causas, endureceram e adquiriram com o tempo a consistência da pedra. Os bancos de pedras superpostos anunciam depósitos sucessivos. O fogo e a água tiveram, pois, sua parte de ação na formação dos materiais que compõem a armação sólida do globo."
+   ]
+  },
+  "n5": {
+   "source": "254e5c1a0d3c1728",
+   "status": "machine",
+   "text": [
+    "5. — A posição normal das camadas terrosas ou pedregosas provenientes de depósitos aquosos é a direção horizontal. Quando se veem essas imensas planícies que se estendem às vezes a perder de vista, de uma horizontalidade perfeita, lisas como se tivessem sido niveladas com um rolo, ou esses fundos de vales tão planos quanto a superfície de um lago, pode-se estar certo de que, em uma época mais ou menos recuada, esses lugares estiveram por muito tempo cobertos por águas tranquilas que, ao se retirarem, deixaram a seco as terras que haviam depositado durante sua permanência. Depois da retirada das águas, essas terras se cobriram de vegetação. Se, em vez de terras gordas, limosas, argilosas ou margosas, próprias para assimilar os princípios nutritivos, as águas só depositaram areias silicosas, sem agregação, têm-se essas planícies arenosas e áridas que constituem as charnecas e os desertos. Os depósitos que as inundações parciais deixam, e os que formam as aluviões na foz dos rios, podem dar uma ideia disso em ponto pequeno."
+   ]
+  },
+  "n6": {
+   "source": "124a275767add004",
+   "status": "machine",
+   "text": [
+    "6. — Embora a horizontalidade seja a posição normal e a mais geral das formações aquosas, veem-se muitas vezes, em extensões bastante grandes, nas regiões de montanhas, rochas duras, que sua natureza indica terem sido formadas pelas águas, em uma posição inclinada e às vezes até vertical. Ora, como, de acordo com as leis do equilíbrio dos líquidos e da gravidade, os depósitos aquosos só podem formar-se em planos horizontais, visto que os que ocorrem em planos inclinados são arrastados para as baixadas pelas correntes e por seu próprio peso, fica evidente que esses depósitos devem ter sido levantados por uma força qualquer, depois de sua solidificação ou transformação em pedras.",
+    "Dessas considerações pode-se concluir com certeza que todas as camadas pedregosas provenientes de depósitos aquosos em uma posição perfeitamente horizontal foram formadas ao longo dos séculos por águas tranquilas, e que, todas as vezes que têm uma posição inclinada, é que o solo foi atormentado e deslocado posteriormente por convulsões gerais ou parciais mais ou menos consideráveis.",
+    "> (1) Fóssil, do latim fossilia, fossilis, derivado de fossa, fossa, e de fodere, cavar, escavar a terra. Essa palavra se diz, em geologia, dos corpos ou restos de corpos organizados, provenientes de seres que viviam anteriormente aos tempos históricos. Por extensão, diz-se igualmente das substâncias minerais que trazem os vestígios da presença de seres organizados, tais como as impressões de vegetais ou de animais. A palavra fóssil, de uma acepção mais geral, substituiu a de petrificação, que só se aplicava aos corpos transformados em pedra pela infiltração de matérias silicosas ou calcárias nos tecidos orgânicos. Todas as petrificações são necessariamente fósseis, mas nem todos os fósseis são petrificações. Os objetos que se revestem de uma camada pedregosa, quando são mergulhados em certas águas carregadas de substâncias calcárias, não são petrificações propriamente ditas, mas simples incrustações. Os monumentos, inscrições e objetos provenientes de fabricação humana pertencem à arqueologia."
+   ]
+  },
+  "n7": {
+   "source": "d6782569583247a4",
+   "status": "machine",
+   "text": [
+    "7. — Um fato característico da mais alta importância, pelo testemunho irrecusável que fornece, consiste nos restos fósseis de animais e de vegetais que se encontram em quantidades inumeráveis nas diferentes camadas; e, como esses restos se encontram até nas pedras mais duras, é preciso concluir disso que a existência desses seres é anterior à formação dessas mesmas pedras; ora, se se considera o número prodigioso de séculos que foi preciso para operar seu endurecimento, e levá-las ao estado em que se encontram desde tempos imemoriais, chega-se a esta consequência forçosa: que a aparição dos seres orgânicos na Terra se perde na noite dos tempos e que é bem anterior, por conseguinte, à data fixada pela Gênese (1)."
+   ]
+  },
+  "n8": {
+   "source": "79664da81c4cfb6a",
+   "status": "machine",
+   "text": [
+    "8. — Entre esses restos de vegetais e de animais, há os que foram penetrados em todas as partes de sua substância, sem que sua forma tenha sido alterada, por matérias silicosas ou calcárias que os transformaram em pedras, algumas das quais têm a dureza do mármore; são as petrificações propriamente ditas. Outros foram simplesmente envolvidos pela matéria em estado de moleza; encontram-se intactos, e alguns por inteiro, nas pedras mais duras. Outros, enfim, só deixaram impressões, mas de uma nitidez e de uma delicadeza perfeitas. No interior de certas pedras encontrou-se até a impressão dos passos, e pela forma do pé, dos dedos e das unhas reconheceu-se de que espécie de animal provinham.",
+    "> (1) No ponto a que Georges Cuvier levou a ciência paleontológica, um só osso basta muitas vezes para determinar o gênero, a espécie, a forma de um animal, seus hábitos, e para reconstruí-lo por inteiro."
+   ]
+  },
+  "n9": {
+   "source": "8d43c4b9fbcedd4d",
+   "status": "machine",
+   "text": [
+    "9. — Os fósseis de animais quase só compreendem, como se concebe, as partes sólidas e resistentes, isto é, as ossadas, as escamas e os chifres; às vezes são esqueletos completos; na maioria das vezes são apenas partes destacadas, mas cuja proveniência é fácil reconhecer. Pela inspeção de uma mandíbula, de um dente, vê-se logo se pertence a um animal herbívoro ou carnívoro. Como todas as partes do animal têm uma correlação necessária, a forma da cabeça, de uma omoplata, de um osso de perna, de um pé basta para determinar o tamanho, a forma geral, o gênero de vida do animal (1). Os animais terrestres têm uma organização que não permite confundi-los com os animais aquáticos. Os peixes e as conchas fósseis são excessivamente numerosos; só as conchas formam às vezes bancos inteiros de uma grande espessura. Por sua natureza reconhece-se sem dificuldade se são animais marinhos ou de água doce."
+   ]
+  },
+  "n10": {
+   "source": "7eacdbe394c193a6",
+   "status": "machine",
+   "text": [
+    "10. — Os seixos rolados que, em certos lugares, constituem rochas possantes são um indício não equívoco de sua origem. São arredondados como os calhaus da beira do mar, sinal certo do atrito que sofreram por efeito das águas. As regiões onde são encontrados enterrados em massas consideráveis foram incontestavelmente ocupadas pelo Oceano, ou por águas violentamente agitadas."
+   ]
+  },
+  "n11": {
+   "source": "fb5ac6a47fc65aeb",
+   "status": "machine",
+   "text": [
+    "11. — Os terrenos das diversas formações são, além disso, caracterizados pela própria natureza dos fósseis que encerram; os mais antigos contêm espécies animais e vegetais que desapareceram inteiramente da superfície do globo. Certas espécies mais recentes desapareceram igualmente, mas conservaram seus análogos, que só diferem de suas origens pelo tamanho e por algumas nuances de forma. Outras, enfim, das quais vemos os últimos representantes, tendem evidentemente a desaparecer em um futuro mais ou menos próximo, tais como os elefantes, os rinocerontes, os hipopótamos, etc. Assim, à medida que as camadas terrestres se aproximam de nossa época, as espécies animais e vegetais se aproximam também das que existem hoje.",
+    "As perturbações, os cataclismos que ocorreram na Terra desde sua origem mudaram, pois, suas condições de vitalidade, e fizeram desaparecer gerações inteiras de seres vivos."
+   ]
+  },
+  "n12": {
+   "source": "d1b77fe3f80d66fd",
+   "status": "machine",
+   "text": [
+    "12. — Interrogando a natureza das camadas geológicas, sabe-se da maneira mais positiva se, na época de sua formação, a região que as encerra estava ocupada pelo mar, por lagos, ou por florestas e planícies povoadas de animais terrestres. Se, pois, em uma mesma região se encontra uma série de camadas superpostas, contendo alternadamente fósseis marinhos, terrestres e de água doce, várias vezes repetidas, é uma prova irrecusável de que essa mesma região foi várias vezes invadida pelo mar, coberta de lagos e posta a seco.",
+    "E quantos séculos de séculos certamente, quantos milhares de séculos talvez, foram precisos a cada período para se cumprir! Que força poderosa não foi precisa para deslocar e recolocar o oceano, levantar as montanhas! Por quantas revoluções físicas, por quantas comoções violentas não deve ter passado a Terra antes de ser o que a vemos desde os tempos históricos! E quereriam que isso fosse a obra de menos tempo do que é preciso para fazer brotar uma planta!"
+   ]
+  },
+  "n13": {
+   "source": "751dc28e00fd1abc",
+   "status": "machine",
+   "text": [
+    "13. — O estudo das camadas geológicas atesta, como foi dito, formações sucessivas que mudaram o aspecto do globo, e dividem sua história em várias épocas. Essas épocas constituem o que se chama os períodos geológicos, cujo conhecimento é essencial para o estabelecimento da Gênese. Contam-se seis principais, que se designam sob os nomes de períodos primário, de transição, secundário, terciário, diluviano, pós-diluviano ou atual. Os terrenos formados durante cada período se chamam também: terrenos primitivos, de transição, secundários, etc. Diz-se assim que esta ou aquela camada ou rocha, este ou aquele fóssil, se encontram nos terrenos deste ou daquele período."
+   ]
+  },
+  "n14": {
+   "source": "c5bd8a8ed06f3800",
+   "status": "machine",
+   "text": [
+    "14. — É essencial notar que o número desses períodos não é absoluto e que depende dos sistemas de classificação. Só se compreendem nos seis principais designados acima os que são marcados por uma mudança notável e geral no estado do globo; mas a observação prova que várias formações sucessivas se operaram durante cada um deles; é por isso que se dividem em subperíodos caracterizados pela natureza dos terrenos, e que elevam a vinte e seis o número das formações gerais bem caracterizadas, sem contar as que provêm de modificações devidas a causas puramente locais."
+   ]
+  },
+  "n15": {
+   "source": "23ce9bcf1760564f",
+   "status": "machine",
+   "text": [
+    "15. — O achatamento dos polos e outros fatos concludentes são indícios certos de que a Terra deve ter estado, em sua origem, em um estado de fluidez ou moleza. Esse estado podia ter por causa a matéria liquefeita pelo fogo ou diluída pela água.",
+    "Diz-se proverbialmente: Não há fumaça sem fogo. Essa proposição rigorosamente verdadeira é uma aplicação do princípio: Não há efeito sem causa. Pela mesma razão pode-se dizer: Não há fogo sem foco. Ora, pelos fatos que se passam sob nossos olhos, não é somente fumaça que se produz, é fogo bem real que deve ter um foco; vindo esse fogo do interior da Terra e não do alto, o foco deve ser interior; sendo o fogo permanente, o foco deve sê-lo igualmente.",
+    "O calor que aumenta à medida que se penetra no interior da Terra, e que, a uma certa distância da superfície, atinge uma temperatura muito alta; as fontes termais, tanto mais quentes quanto maior a profundidade de que vêm; os fogos e as massas de matérias fundidas e abrasadas que se escapam dos vulcões, como por vastos respiradouros, ou pelas fendas produzidas em certos tremores de terra, não podem deixar dúvida sobre a existência de um fogo interior."
+   ]
+  },
+  "n16": {
+   "source": "ab75eaba62772b35",
+   "status": "machine",
+   "text": [
+    "16. — A experiência demonstra que a temperatura se eleva de um grau a cada trinta metros de profundidade; de onde se segue que, a uma profundidade de 300 metros, o aumento é de 10 graus; a 3.000 metros, de 100 graus, temperatura da água fervente; a 30.000 metros, ou 7 a 8 léguas, de 1.000 graus; a 25 léguas, de mais de 3.300 graus, temperatura em que nenhuma matéria conhecida resiste à fusão. Dali até o centro há ainda um espaço de mais de 1.400 léguas, ou seja, 2.800 léguas em diâmetro, que estaria ocupado por matérias fundidas.",
+    "Embora isso seja apenas uma conjectura, julgando-se a causa pelo efeito, ela tem todos os caracteres da probabilidade, e chega-se à conclusão de que a Terra é ainda uma massa incandescente recoberta de uma crosta sólida de 25 léguas, no máximo, de espessura, o que é apenas a 120ª parte de seu diâmetro. Proporcionalmente, isso seria muito menos do que a espessura da mais fina casca de laranja.",
+    "De resto, a espessura da crosta terrestre é muito variável, pois há regiões, sobretudo nos terrenos vulcânicos, em que o calor e a flexibilidade do solo indicam que ela é muito pouco considerável. A alta temperatura das águas termais é igualmente o indício da vizinhança do fogo central."
+   ]
+  },
+  "n17": {
+   "source": "9efe14d145e28c8d",
+   "status": "machine",
+   "text": [
+    "17. — De acordo com isso, fica evidente que o estado primitivo de fluidez ou moleza da Terra deve ter tido por causa a ação do calor e não a da água. A Terra era, pois, em sua origem, uma massa incandescente. Em consequência da irradiação do calórico, aconteceu o que acontece a toda matéria em fusão: ela pouco a pouco se resfriou, e o resfriamento começou naturalmente pela superfície, que endureceu, ao passo que o interior permaneceu fluido. Pode-se assim comparar a Terra a um bloco de carvão que sai todo vermelho da fornalha, e cuja superfície se apaga e se resfria ao contato do ar, ao passo que, se o quebramos, encontramos o interior ainda abrasado."
+   ]
+  },
+  "n18": {
+   "source": "1a86ef932a0a2756",
+   "status": "machine",
+   "text": [
+    "18. — Na época em que o globo terrestre era uma massa incandescente, não continha nem um átomo a mais nem a menos do que hoje; somente, sob a influência dessa alta temperatura, a maior parte das substâncias que o compõem, e que vemos sob a forma de líquidos ou de sólidos, de terras, de pedras, de metais e de cristais, se encontravam em um estado bem diferente; apenas sofreram uma transformação; em consequência do resfriamento e das misturas, os elementos formaram novas combinações. O ar, consideravelmente dilatado, devia estender-se a uma distância incomensurável; toda a água, forçosamente reduzida a vapor, estava misturada ao ar; todas as matérias suscetíveis de se volatilizar, tais como os metais, o enxofre, o carbono, nele se encontravam em estado de gás. O estado da atmosfera nada tinha, pois, de comparável ao que é hoje; a densidade de todos esses vapores lhe dava uma opacidade que nenhum raio do Sol podia atravessar. Se um ser vivo tivesse podido existir na superfície do globo naquela época, só teria sido iluminado pelo brilho sinistro da fornalha colocada sob seus pés e da atmosfera abrasada."
+   ]
+  },
+  "n19": {
+   "source": "42ef0b193d128749",
+   "status": "machine",
+   "text": [
+    "19. — O primeiro efeito do resfriamento foi solidificar a superfície exterior da massa em fusão, e formar nela uma crosta resistente, que, fina a princípio, se espessou pouco a pouco. Essa crosta constitui a pedra chamada granito, de uma extrema dureza, assim nomeada por seu aspecto granulado. Nela se distinguem três substâncias principais: o feldspato, o quartzo ou cristal de rocha e a mica; esta última tem o brilho metálico, embora não seja um metal.",
+    "A camada granítica é, pois, a primeira que se formou no globo, que ela envolve por inteiro e do qual constitui de certo modo a armação óssea; é o produto direto da matéria em fusão consolidada. É sobre ela, e nas cavidades que sua superfície atormentada apresentava, que se depositaram sucessivamente as camadas dos outros terrenos formados posteriormente. O que a distingue destes últimos é a ausência de toda estratificação; isto é, ela forma uma massa compacta e uniforme em toda a sua espessura, e não disposta por camadas. A efervescência da matéria incandescente devia produzir nela numerosas e profundas fendas, pelas quais essa matéria se derramava."
+   ]
+  },
+  "n20": {
+   "source": "0372120073dcf4b0",
+   "status": "machine",
+   "text": [
+    "20. — O segundo efeito do resfriamento foi liquefazer algumas das matérias contidas no ar em estado de vapores, e que se precipitaram na superfície do solo. Houve então chuvas e lagos de enxofre e de betume, verdadeiros riachos de ferro, de chumbo e de outros metais fundidos, que se infiltravam nas fissuras, e que constituem hoje as veias e filões metálicos.",
+    "Sob a influência desses diversos agentes, a superfície granítica experimentou decomposições alternadas; fizeram-se misturas que formaram os terrenos primitivos propriamente ditos, distintos da rocha granítica, mas em massas confusas, e sem estratificações regulares.",
+    "Vieram em seguida as águas que, caindo sobre um solo ardente, se vaporizavam de novo, recaíam em chuvas torrenciais, e assim por diante, até que a temperatura lhes permitisse permanecer no solo em estado líquido.",
+    "É na formação dos terrenos graníticos que começa a série dos períodos geológicos. Aos seis períodos principais conviria, pois, acrescentar o do estado primitivo de incandescência do globo."
+   ]
+  },
+  "n21": {
+   "source": "36a19022cb432f57",
+   "status": "machine",
+   "text": [
+    "21. — Tal foi o aspecto desse primeiro período, verdadeiro caos de todos os elementos confundidos, procurando seu assento, em que nenhum ser vivo podia existir; por isso, um de seus caracteres distintivos em geologia é a ausência de todo vestígio da vida vegetal e animal.",
+    "É impossível fixar uma duração determinada a esse primeiro período, assim como aos seguintes; mas, com base no tempo que é preciso a uma bala de canhão de um volume dado, aquecida ao rubro-branco, para que sua superfície esteja bastante resfriada para que uma gota de água nela permaneça em estado líquido, calculou-se que, se essa bala tivesse o tamanho da Terra, seria preciso mais de um milhão de anos."
+   ]
+  },
+  "p2": {
+   "source": "27e9508ba8069477",
+   "status": "machine",
+   "text": [
+    "20. No começo do período de transição, a crosta sólida granítica ainda tinha pouca espessura e só oferecia uma resistência bastante fraca à efervescência das matérias abrasadas que recobria e comprimia. Nela se produziam intumescências, rasgões numerosos por onde se derramava a lava interior. O solo só apresentava desigualdades pouco consideráveis.",
+    "As águas, pouco profundas, cobriam quase toda a superfície do globo, com exceção das partes levantadas, que formavam terrenos baixos frequentemente submersos.",
+    "O ar se havia pouco a pouco purgado das matérias mais pesadas momentaneamente em estado gasoso, e que, condensando-se por efeito do resfriamento, eram precipitadas na superfície do solo, depois arrastadas e dissolvidas pelas águas.",
+    "Quando se fala de resfriamento nessa época, é preciso entender essa palavra em um sentido relativo, isto é, em relação ao estado primitivo, pois a temperatura devia ser ainda ardente."
+   ]
+  },
+  "p3": {
+   "source": "bddc5969a9f24662",
+   "status": "machine",
+   "text": [
+    "Os espessos vapores aquosos que se elevavam de todas as partes da imensa superfície líquida recaíam em chuvas abundantes e quentes e obscureciam o ar. Contudo, os raios do Sol começavam a aparecer através dessa atmosfera brumosa.",
+    "Uma das últimas substâncias de que o ar deve ter sido purgado, porque está naturalmente em estado gasoso, é o ácido carbônico, que então formava uma de suas partes constituintes.",
+    "21. — Nessa época começaram a formar-se as camadas de terrenos de sedimento, depositados pelas águas carregadas de limo e de matérias diversas próprias para a vida orgânica.",
+    "Então aparecem os primeiros seres vivos do reino vegetal e do reino animal; a princípio em pequeno número, encontram-se seus vestígios cada vez mais frequentes à medida que se sobe nas camadas dessa formação. É notável que por toda parte a vida se manifeste assim que as condições são propícias à vitalidade, e que cada espécie nasça assim que se produzem as condições próprias para sua existência. Dir-se-ia que os germes delas estavam latentes e só esperavam as condições favoráveis para eclodir."
+   ]
+  },
+  "n22": {
+   "source": "bcbca88a2d51c74d",
+   "status": "machine",
+   "text": [
+    "22. — Os primeiros seres orgânicos que apareceram na Terra são os vegetais da organização menos complicada, designados em botânica sob os nomes de criptógamas, acotiledôneas, monocotiledôneas, isto é, os liquens, cogumelos, musgos, samambaias e plantas herbáceas. Ainda não se veem árvores de tronco lenhoso, mas apenas as do gênero palmeira, cujo tronco esponjoso é análogo ao das ervas.",
+    "Os animais desse período, que sucederam aos primeiros vegetais, são exclusivamente marinhos; são primeiro polipeiros, radiados, zoófitos, animais cuja organização simples e por assim dizer rudimentar mais se aproxima da dos vegetais; mais tarde vêm crustáceos e peixes cujas espécies já não existem hoje."
+   ]
+  },
+  "n23": {
+   "source": "15fd0295a1833082",
+   "status": "machine",
+   "text": [
+    "23. — Sob o império do calor e da umidade, e em consequência do excesso de ácido carbônico espalhado no ar, gás impróprio à respiração dos animais terrestres, mas necessário às plantas, os terrenos a descoberto se cobriram rapidamente de uma vegetação poderosa, ao mesmo tempo que as plantas aquáticas se multiplicavam no seio dos pântanos. Plantas do gênero das que, em nossos dias, são simples ervas de alguns centímetros atingiam uma altura e uma grossura prodigiosas; é assim que havia florestas de samambaias arborescentes de oito a dez metros de altura e de uma grossura proporcional, licopódios (pé de lobo; gênero de musgo) do mesmo tamanho; cavalinhas (1) de quatro a cinco metros, que hoje têm apenas um. No fim do período começam a aparecer algumas árvores do gênero conífero ou pinheiros."
+   ]
+  },
+  "n24": {
+   "source": "602f26330ca4575f",
+   "status": "machine",
+   "text": [
+    "24. — Em consequência do deslocamento das águas, os terrenos que produziam essas massas de vegetais foram por várias vezes submersos, recobertos de novos sedimentos terrosos, enquanto os que eram postos a seco se adornavam por sua vez de uma vegetação semelhante. Houve assim várias gerações de vegetais alternadamente aniquiladas e renovadas. Não aconteceu o mesmo com os animais, que, sendo todos aquáticos, não podiam sofrer com essas alternâncias.",
+    "Esses restos, acumulados durante uma longa série de séculos, formaram camadas de uma grande espessura. Sob a ação do calor, da umidade, da pressão exercida pelos depósitos terrosos posteriores, e sem dúvida também de diversos agentes químicos, dos gases, dos ácidos e dos sais produzidos pela combinação dos elementos primitivos, essas matérias vegetais sofreram uma fermentação que as converteu em hulha ou carvão de pedra. As minas de hulha são, pois, o produto direto da decomposição dos montes de vegetais acumulados durante o período de transição; é por isso que são encontradas em quase todas as regiões (2).",
+    "> (1) Planta dos pântanos, vulgarmente chamada rabo de cavalo.",
+    "> (2) A turfa se formou da mesma maneira, pela decomposição de montes de vegetais, em terrenos pantanosos; mas com a diferença de que, sendo muito mais recente, e sem dúvida em outras condições, não teve tempo de se carbonizar."
+   ]
+  },
+  "n25": {
+   "source": "5cbf1df10aaef641",
+   "status": "machine",
+   "text": [
+    "25. — Encontrando-se hoje os restos fósseis da vegetação poderosa dessa época sob os gelos das terras polares tanto quanto na zona tórrida, é preciso concluir disso que, visto que a vegetação era uniforme, a temperatura devia sê-lo igualmente. Os polos não estavam, pois, cobertos de gelos como agora. É que então a Terra tirava seu calor de si mesma, do fogo central que aquecia de uma maneira igual toda a camada sólida ainda pouco espessa. Esse calor era bem superior ao que podiam dar os raios solares, enfraquecidos, aliás, pela densidade da atmosfera. Somente mais tarde, quando o calor central passou a só poder exercer sobre a superfície exterior do globo uma ação fraca ou nula, o do Sol se tornou preponderante, e as regiões polares, só recebendo raios oblíquos que davam muito pouco calor, se cobriram de gelo. Compreende-se que, na época de que falamos, e ainda muito tempo depois, o gelo era desconhecido na Terra.",
+    "Esse período deve ter sido muito longo, a julgar pelo número e pela espessura das camadas de hulha (1)."
+   ]
+  },
+  "p4": {
+   "source": "c7606588c73d0183",
+   "status": "machine",
+   "text": [
+    "> (1) Na baía de Fundy (Nova Escócia), o Sr. Lyell encontrou, em uma espessura de hulha de 400 metros, 68 níveis diferentes, que apresentavam os vestígios evidentes de vários solos de florestas cujos troncos de árvores estavam ainda guarnecidos de suas raízes. (L. Figuier.) Supondo-se apenas mil anos para a formação de cada um desses níveis, já seriam 68.000 anos só para essa camada de hulha."
+   ]
+  },
+  "n26": {
+   "source": "bcd9c11ead652751",
+   "status": "machine",
+   "text": [
+    "26. — Com o período de transição desaparecem a vegetação colossal e os animais que caracterizavam essa época, seja porque as condições atmosféricas já não fossem as mesmas, seja porque uma série de cataclismos tenha aniquilado tudo o que tinha vida na Terra. É provável que as duas causas tenham contribuído para essa mudança, pois, de uma parte, o estudo dos terrenos que marcam o fim desse período atesta grandes convulsões causadas pelos levantamentos e pelas erupções que derramaram sobre o solo grandes quantidades de lavas, e, de outro lado, notáveis mudanças se operaram nos três reinos."
+   ]
+  },
+  "n27": {
+   "source": "9bebc255c8562cf7",
+   "status": "machine",
+   "text": [
+    "27. — O período secundário é caracterizado, sob o aspecto mineral, por camadas numerosas e possantes que atestam uma formação lenta no seio das águas, e marcam diferentes épocas bem caracterizadas.",
+    "A vegetação é menos rápida e menos colossal do que no período precedente, sem dúvida em consequência da diminuição do calor e da umidade, e das modificações sobrevindas nos elementos constitutivos da atmosfera. Às plantas herbáceas e polposas juntam-se as de tronco lenhoso e as primeiras árvores propriamente ditas."
+   ]
+  },
+  "n28": {
+   "source": "776fb5610699e0da",
+   "status": "machine",
+   "text": [
+    "28. — Os animais são ainda aquáticos, ou quando muito anfíbios; a vida animal na terra faz pouco progresso. Uma prodigiosa quantidade de animais com conchas se desenvolve no seio dos mares em consequência da formação das matérias calcárias; novos peixes, de uma organização mais aperfeiçoada do que no período precedente, nascem; veem-se aparecer os primeiros cetáceos. Os animais mais característicos dessa época são os répteis monstruosos, entre os quais se notam:",
+    "O ictiossauro, espécie de peixe-lagarto que atingia até dez metros de comprimento, e cujas mandíbulas prodigiosamente alongadas eram armadas de cento e oitenta dentes. Sua forma geral lembra um pouco a do crocodilo, mas sem couraça escamosa; seus olhos tinham o volume da cabeça de um homem; tinha barbatanas como a baleia, e lançava água por respiradouros como esta.",
+    "O plesiossauro, outro réptil marinho, tão grande quanto o ictiossauro, cujo pescoço excessivamente longo se dobrava como o do cisne, e lhe dava a aparência de uma enorme serpente presa a um corpo de tartaruga. Tinha a cabeça do lagarto e os dentes do crocodilo; sua pele devia ser lisa como a do precedente, pois não se encontrou nenhum vestígio de escamas nem de carapaça (1).",
+    "O teleossauro se aproxima mais dos crocodilos atuais, que parecem ser seus diminutivos; como estes últimos, tinha uma couraça escamosa, e vivia ao mesmo tempo na água e na terra; seu tamanho era de cerca de dez metros, dos quais três ou quatro só para a cabeça; sua enorme goela tinha dois metros de abertura.",
+    "O megalossauro, grande lagarto, espécie de crocodilo de 14 a 15 metros de comprimento, essencialmente carnívoro, que se nutria de répteis, pequenos crocodilos e tartarugas.",
+    "Sua formidável mandíbula era armada de dentes em forma de lâmina de podadeira de dois gumes, recurvados para trás, de tal sorte que, uma vez entrados na presa, era impossível a esta livrar-se.",
+    "> (1) O primeiro fóssil desse animal foi descoberto em 1823.",
+    "O iguanodonte, o maior dos lagartos que apareceram na Terra; tinha de 20 a 25 metros da cabeça à extremidade da cauda. Seu focinho era encimado por um chifre ósseo semelhante ao da iguana de nossos dias, da qual só parece diferir pelo tamanho, tendo esta última apenas um metro de comprimento. A forma dos dentes prova que era herbívoro, e a dos pés, que era um animal terrestre.",
+    "O pterodáctilo, animal bizarro do tamanho de um cisne, que participava ao mesmo tempo do réptil pelo corpo, da ave pela cabeça, e do morcego pela membrana carnosa que ligava seus dedos de um comprimento prodigioso, e lhe servia de paraquedas quando se precipitava sobre sua presa do alto de uma árvore ou de um rochedo. Não tinha bico córneo como as aves, mas os ossos das mandíbulas, tão longos quanto a metade do corpo e guarnecidos de dentes, terminavam em ponta como um bico."
+   ]
+  },
+  "n29": {
+   "source": "ae0e001b68c0f428",
+   "status": "machine",
+   "text": [
+    "29. — Durante esse período, que deve ter sido muito longo, como o atestam o número e a espessura das camadas geológicas, a vida animal tomou um imenso desenvolvimento no seio das águas, como havia acontecido com a vegetação no período precedente. O ar, mais depurado e mais próprio à respiração, começa a permitir a alguns animais viver na terra. O mar foi várias vezes deslocado, mas, ao que parece, sem abalos violentos. Com esse período desaparecem por sua vez essas raças de gigantescos animais aquáticos, substituídas mais tarde por espécies análogas, menos desproporcionadas de formas, e de tamanho infinitamente menor."
+   ]
+  },
+  "n30": {
+   "source": "d35e0426ef39a08c",
+   "status": "machine",
+   "text": [
+    "30. — O orgulho fez o homem dizer que todos os animais foram criados em sua intenção e para suas necessidades. Mas qual é o número dos que lhe servem diretamente, que ele pôde sujeitar, comparado ao número incalculável daqueles com os quais jamais teve e jamais terá nenhuma relação? Como sustentar semelhante tese em presença dessas inumeráveis espécies que sozinhas povoaram a Terra milhares de milhares de séculos antes que ele próprio aqui viesse, e que desapareceram? Pode-se dizer que foram criadas em proveito dele? Contudo, essas espécies tinham todas sua razão de ser, sua utilidade. Deus não pode tê-las criado por um capricho de sua vontade, e para se dar o prazer de aniquilá-las; pois todos esses animais tinham a vida, instintos, o sentimento da dor e do bem-estar. Com que objetivo o fez? Esse objetivo deve ser soberanamente sábio, embora ainda não o compreendamos. Talvez um dia seja dado ao homem conhecê-lo, para confundir seu orgulho; mas, enquanto espera, como as ideias crescem em presença desses horizontes novos em que lhe é permitido agora mergulhar os olhares, e que desenrolam diante dele o espetáculo imponente dessa criação, tão majestosa em sua lentidão, tão admirável em sua previdência, tão pontual, tão precisa e tão invariável em seus resultados."
+   ]
+  },
+  "n31": {
+   "source": "e31be5d013d01c56",
+   "status": "machine",
+   "text": [
+    "31. — Com o período terciário começa, para a Terra, uma nova ordem de coisas; o estado de sua superfície muda completamente de aspecto; as condições de vitalidade são profundamente modificadas e se aproximam do estado atual. Os primeiros tempos desse período são assinalados por uma parada na produção vegetal e animal; tudo traz os vestígios de uma destruição quase geral dos seres vivos, e então aparecem sucessivamente novas espécies cuja organização mais perfeita é adaptada à natureza do meio em que são chamadas a viver."
+   ]
+  },
+  "n32": {
+   "source": "16fbb75e0c422eec",
+   "status": "machine",
+   "text": [
+    "32. — Durante os períodos precedentes, a crosta sólida do globo, em razão de sua pouca espessura, apresentava, como foi dito, uma resistência bastante fraca à ação do fogo interior; esse envoltório, facilmente rasgado, permitia às matérias em fusão derramar-se livremente na superfície do solo. Já não foi assim quando ela adquiriu uma certa espessura; as matérias abrasadas, comprimidas de todas as partes, como a água em ebulição em um vaso fechado, acabaram por fazer uma espécie de explosão; a massa granítica, violentamente quebrada em uma multidão de pontos, foi sulcada de fendas como um vaso rachado. No percurso dessas fendas a crosta sólida, levantada e erguida a prumo, formou os picos, as cadeias de montanhas e suas ramificações. Certas partes do envoltório, não rasgadas, foram simplesmente elevadas, ao passo que, em outros pontos, se produziram afundamentos e escavações.",
+    "A superfície do solo se tornou então muito desigual; as águas que, até aquele momento, o cobriam de uma maneira mais ou menos uniforme na maior parte de sua extensão foram rechaçadas para as partes mais baixas, deixando a seco vastos continentes, ou cimos de montanhas isoladas que formaram ilhas.",
+    "Tal é o grande fenômeno que se cumpriu no período terciário e que transformou o aspecto do globo. Não se produziu nem instantaneamente, nem simultaneamente em todos os pontos, mas sucessivamente e em épocas mais ou menos afastadas."
+   ]
+  },
+  "n33": {
+   "source": "18ff8d185263534b",
+   "status": "machine",
+   "text": [
+    "33. — Uma das primeiras consequências desses levantamentos foi, como dissemos, a inclinação das camadas de sedimento primitivamente horizontais, e que permaneceram nessa posição por toda parte onde o solo não foi convulsionado. É, pois, nos flancos e na vizinhança das montanhas que essas inclinações são mais pronunciadas."
+   ]
+  },
+  "n34": {
+   "source": "1dadc40e4c867892",
+   "status": "machine",
+   "text": [
+    "34. — Nas regiões onde as camadas de sedimento conservaram sua horizontalidade, para atingir as de primeira formação é preciso atravessar todas as outras, muitas vezes até uma profundidade considerável, ao cabo da qual se encontra inevitavelmente a rocha granítica. Mas, quando essas camadas foram levantadas em montanhas, foram levadas acima de seu nível normal, e às vezes a uma altura muito grande, de tal sorte que, se se faz um corte vertical no flanco da montanha, elas se mostram à luz em toda a sua espessura, e superpostas como as fiadas de uma construção.",
+    "É assim que se encontram em grandes elevações bancos consideráveis de conchas primitivamente formados no fundo dos mares. Está perfeitamente reconhecido hoje que em nenhuma época o mar pôde atingir uma tal altura, pois todas as águas que existem na Terra não bastariam, ainda que houvesse cem vezes mais. Seria preciso, pois, supor que a quantidade de água diminuiu, e então se perguntaria o que aconteceu com a porção desaparecida. Os levantamentos, que são hoje um fato incontestável e demonstrado pela ciência, explicam de uma maneira tão lógica quanto rigorosa os depósitos marinhos que se encontram em certas montanhas. Esses terrenos estiveram evidentemente submersos durante uma longa série de séculos, mas em seu nível primitivo e não no lugar que ocupam agora.",
+    "É absolutamente como se uma porção do fundo de um lago se encontrasse levantada a vinte e cinco ou trinta metros acima da superfície da água; o cimo dessa elevação traria os restos das plantas e dos animais que jaziam outrora no fundo da água, o que de modo algum implicaria que as águas do lago se tivessem elevado a essa altura."
+   ]
+  },
+  "n35": {
+   "source": "e0b9e0effb60fd1a",
+   "status": "machine",
+   "text": [
+    "35. — Nos lugares onde o levantamento da rocha primitiva produziu um rasgão completo do solo, seja por sua rapidez, seja pela forma, pela altura e pelo volume da massa levantada, o granito se mostrou a nu como um dente que fura a gengiva. As camadas que o recobriam, levantadas, quebradas, erguidas a prumo, foram postas a descoberto; é assim que terrenos pertencentes às formações mais antigas, e que se encontravam em sua posição primitiva a uma grande profundidade, formam hoje o solo de certas regiões."
+   ]
+  },
+  "n36": {
+   "source": "1984cb45c1a1186e",
+   "status": "machine",
+   "text": [
+    "36. A massa granítica, deslocada por efeito dos levantamentos, deixou em alguns lugares fissuras por onde se escapa o fogo interior e escorrem as matérias em fusão: são os vulcões. Os vulcões são como as chaminés dessa imensa fornalha, ou, melhor ainda, são válvulas de segurança que, dando uma saída ao excesso das matérias ígneas, preservam de comoções bem mais terríveis; de onde se pode dizer que o número dos vulcões em atividade é uma causa de segurança para o conjunto da superfície do solo.",
+    "Pode-se fazer uma ideia da intensidade desse fogo pensando que vulcões se abrem no próprio seio do mar, e que a massa de água que os recobre e neles penetra não basta para extingui-los."
+   ]
+  },
+  "n37": {
+   "source": "68d1aa423f13caea",
+   "status": "machine",
+   "text": [
+    "37. — Os levantamentos operados na massa sólida necessariamente deslocaram as águas, que foram rechaçadas para as partes ocas, tornadas mais profundas pela elevação dos terrenos emersos, e pelos afundamentos. Mas essas mesmas baixadas, levantadas por sua vez, ora em um lugar, ora em outro, expulsaram as águas, que refluíram para outra parte, e assim por diante até que estas pudessem tomar um assento mais estável.",
+    "Os deslocamentos sucessivos dessa massa líquida forçosamente lavraram e atormentaram a superfície do solo. As águas, ao escorrerem, arrastaram uma parte dos terrenos de formações anteriores postos a descoberto pelos levantamentos, desnudaram certas montanhas que deles estavam recobertas, e puseram à luz sua base granítica ou calcária; profundos vales foram cavados e outros, enchidos.",
+    "Há, pois, montanhas formadas diretamente pela ação do fogo central: são principalmente as montanhas graníticas; outras se devem à ação das águas, que, arrastando as terras soltas e as matérias solúveis, cavaram vales ao redor de uma base resistente, calcária ou outra.",
+    "As matérias arrastadas pela corrente das águas formaram as camadas do período terciário, que se distinguem facilmente das precedentes, menos por sua composição, que é mais ou menos a mesma, do que por sua disposição.",
+    "As camadas dos períodos primário, de transição e secundário, formadas sobre uma superfície pouco acidentada, são mais ou menos uniformes por toda a Terra; as do período terciário, ao contrário, formadas sobre uma base muito desigual, e pelo arrastamento das águas, têm um caráter mais local. Por toda parte, cavando-se a uma certa profundidade, encontram-se todas as camadas anteriores, na ordem de sua formação, ao passo que não se encontra por toda parte o terreno terciário, nem todas as camadas deste."
+   ]
+  },
+  "n38": {
+   "source": "6175ec89e6d46aef",
+   "status": "machine",
+   "text": [
+    "38. — Durante as convulsões do solo que ocorreram no início desse período, concebe-se que a vida orgânica deve ter sofrido um tempo de parada, o que se reconhece pela inspeção dos terrenos privados de fósseis. Mas, assim que veio um estado mais calmo, os vegetais e os animais reapareceram. Mudadas as condições de vitalidade, mais depurada a atmosfera, viram-se formar novas espécies de uma organização mais perfeita. As plantas, sob o aspecto de sua estrutura, diferem pouco das de nossos dias."
+   ]
+  },
+  "n39": {
+   "source": "d8f725641a557909",
+   "status": "machine",
+   "text": [
+    "39. — Durante os dois períodos precedentes, os terrenos não cobertos pelas águas ofereciam pouca extensão, e ainda assim eram pantanosos e frequentemente submersos; é por isso que só havia animais aquáticos ou anfíbios. O período terciário, que viu formarem-se vastos continentes, é caracterizado pela aparição dos animais terrestres.",
+    "Assim como o período de transição viu nascer uma vegetação colossal, e o período secundário, répteis monstruosos, este vê produzirem-se mamíferos gigantescos, tais como o elefante, o rinoceronte, o hipopótamo, o paleotério, o megatério, o dinotério, o mastodonte, o mamute, etc. Viu nascer igualmente as aves, assim como a maior parte das espécies que vivem ainda em nossos dias. Algumas das espécies dessa época sobreviveram aos cataclismos posteriores; outras, que se designam pela qualificação genérica de animais antediluvianos, desapareceram completamente, ou então foram substituídas por espécies análogas, de formas menos pesadas e menos maciças, das quais os primeiros tipos foram como os esboços; tais são: o felis spelœa, animal carnívoro do tamanho do touro, com os caracteres anatômicos do tigre e do leão; o cervus megaceron, variedade do cervo, cujas galhadas, de 3 metros de comprimento, eram espaçadas de 3 a 4 metros em suas extremidades."
+   ]
+  },
+  "n40": {
+   "source": "13a0d8eb2087514d",
+   "status": "machine",
+   "text": [
+    "40. — Acreditou-se por muito tempo que o macaco e as diversas variedades de quadrúmanos, animais que mais se aproximam do homem pela conformação, ainda não existiam; mas descobertas recentes parecem não deixar dúvidas sobre a presença desses animais, ao menos perto do fim do período."
+   ]
+  },
+  "n41": {
+   "source": "f2c1b20dc4ceefda",
+   "status": "machine",
+   "text": [
+    "41. — Este período é marcado por um dos maiores cataclismos que convulsionaram o globo, mudaram mais uma vez o aspecto da superfície e destruíram sem retorno uma multidão de espécies vivas das quais só se encontram os restos. Por toda parte ele deixou vestígios que atestam sua generalidade. As águas, violentamente expulsas de seu leito, invadiram os continentes, arrastando consigo as terras e os rochedos, desnudando as montanhas, desenraizando as florestas seculares. Os novos depósitos que formaram são designados em geologia sob o nome de terrenos diluvianos."
+   ]
+  },
+  "n42": {
+   "source": "55a5e64d8e0a52d3",
+   "status": "machine",
+   "text": [
+    "42. — Um dos vestígios mais significativos desse grande desastre são as rochas chamadas blocos erráticos. Nomeiam-se assim rochedos de granito que se encontram isolados nas planícies, repousando sobre terrenos terciários e no meio dos terrenos diluvianos, às vezes a várias centenas de léguas das montanhas de onde foram arrancados. É evidente que só podem ter sido transportados a tão grandes distâncias pela violência das correntes (1)."
+   ]
+  },
+  "n43": {
+   "source": "d4f0f4ce4ffcc3c0",
+   "status": "machine",
+   "text": [
+    "43. — Um fato não menos característico, e cuja causa ainda não se explica, é que é nos terrenos diluvianos que se encontram os primeiros aerólitos (2); é, pois, somente nessa época que começaram a cair. A causa que os produz não existia, pois, anteriormente."
+   ]
+  },
+  "n44": {
+   "source": "679bb71ffcd7bec0",
+   "status": "machine",
+   "text": [
+    "44. — É também por volta dessa época que os polos começam a cobrir-se de gelos e que se formam as geleiras das montanhas, o que indica uma mudança notável na temperatura do globo. Essa mudança deve ter sido súbita, pois, se se tivesse operado gradualmente, os animais tais como os elefantes, que hoje só vivem nos climas quentes e que se encontram em tão grande número em estado fóssil nas terras polares, teriam tido tempo de se retirar pouco a pouco para as regiões mais temperadas. Tudo prova, ao contrário, que devem ter sido tomados bruscamente por um grande frio e envolvidos pelos gelos."
+   ]
+  },
+  "n45": {
+   "source": "05f3db5d4d31811e",
+   "status": "machine",
+   "text": [
+    "45. — Esse foi, pois, o verdadeiro dilúvio universal. As opiniões estão divididas sobre as causas que puderam produzi-lo, mas, quaisquer que sejam, o fato nem por isso deixa de existir.",
+    "> (1) É um desses blocos, proveniente evidentemente, por sua composição, das montanhas da Noruega, que serve de pedestal à estátua de Pedro, o Grande, em São Petersburgo.",
+    "> (2) Pedras caídas da atmosfera.",
+    "Supõe-se de maneira bastante geral que uma mudança brusca ocorreu na posição do eixo da Terra, em consequência da qual os polos foram deslocados; daí uma projeção geral das águas sobre a superfície. Se essa mudança se tivesse operado com lentidão, as águas se teriam deslocado gradualmente, sem abalo, ao passo que tudo indica uma comoção violenta e súbita. Na ignorância em que se está da verdadeira causa, só se podem emitir hipóteses.",
+    "O deslocamento súbito das águas pode também ter sido ocasionado pelo levantamento de certas partes da crosta sólida e pela formação de novas montanhas no seio dos mares, como aconteceu no começo do período terciário; mas, além de que o cataclismo não teria sido geral, isso não explicaria a mudança súbita da temperatura dos polos.",
+    "> (1) Conhece-se um grande número de cavernas semelhantes, algumas das quais têm uma extensão considerável. Existem no México cavernas que têm várias léguas; a de Aldelsberg, na Carníola (Áustria), não tem menos de três léguas. Uma das mais notáveis é a de Gailenreuth, no Wurtemberg. Há várias na França, na Inglaterra, na Alemanha, na Sicília e em outras regiões da Europa."
+   ]
+  },
+  "n46": {
+   "source": "c15a9d48e32d5b81",
+   "status": "machine",
+   "text": [
+    "46. — Na tormenta causada pela convulsão das águas, muitos animais pereceram; outros, para escapar à inundação, se retiraram para alturas, para cavernas e fendas, onde pereceram em massa, seja pela fome, seja entredevorando-se, seja talvez também pela irrupção das águas nos lugares onde se haviam refugiado, e de onde não haviam podido escapar. Assim se explica a grande quantidade de ossadas de animais diversos, carnívoros e outros, que se encontram de mistura em certas cavernas, chamadas por essa razão cavernas ou brechas ósseas. Encontram-se ali na maioria das vezes sob as estalagmites. Em algumas, as ossadas pareceriam ter sido arrastadas para ali pela corrente das águas (1)."
+   ]
+  },
+  "n47": {
+   "source": "b7af9b9bcf037824",
+   "status": "machine",
+   "text": [
+    "47. — Uma vez restabelecido o equilíbrio na superfície do globo, a vida animal e vegetal retomou prontamente seu curso. O solo consolidado havia tomado um assento mais estável; o ar mais depurado convinha a órgãos mais delicados. O Sol, que brilhava com todo o seu brilho através de uma atmosfera límpida, espalhava, com a luz, um calor menos sufocante e mais vivificante do que o da fornalha interior. A Terra se povoava de animais menos ferozes e mais sociáveis; os vegetais mais suculentos ofereciam uma alimentação menos grosseira; tudo, enfim, estava preparado na Terra para o novo hóspede que devia habitá-la. É então que apareceu o homem, o último ser da criação, aquele cuja inteligência devia doravante concorrer para o progresso geral, progredindo ele próprio."
+   ]
+  },
+  "n48": {
+   "source": "75c77913e6b45905",
+   "status": "machine",
+   "text": [
+    "48. — O homem só existe realmente na Terra desde o período diluviano, ou apareceu antes dessa época? Essa questão é muito controvertida hoje, mas sua solução, qualquer que seja, só tem uma importância secundária, pois nada mudaria no conjunto dos fatos estabelecidos.",
+    "O que havia feito pensar que a aparição dos homens é posterior ao dilúvio é que não se havia encontrado nenhum vestígio autêntico de sua existência durante o período anterior. As ossadas descobertas em diversos lugares, e que fizeram crer na existência de uma pretensa raça de gigantes antediluvianos, foram reconhecidas como ossadas de elefantes.",
+    "O que não é duvidoso é que o homem não existia nem no período primário, nem no de transição, nem no período secundário, não somente porque não se encontra dele nenhum vestígio, mas porque as condições de vitalidade não existiam para ele. Se apareceu no período terciário, só pode ser perto do fim, e ainda assim devia ser pouco multiplicado; de outro modo, visto que se encontram os vestígios mais delicados de um tão grande número de animais que viveram naquela época, não se compreenderia que os homens não tivessem deixado nenhum indício de sua presença, seja pelos restos do corpo, seja por trabalhos quaisquer.",
+    "De resto, o período diluviano, tendo sido curto, não trouxe notáveis mudanças nas condições climáticas e atmosféricas; os animais e os vegetais eram também os mesmos antes e depois; não há, pois, uma impossibilidade material em que a aparição do homem tenha precedido esse grande cataclismo; a presença do macaco nessa época acrescenta algo à probabilidade do fato, que recentes descobertas parecem confirmar (1).",
+    "> (1) Ver os trabalhos do Sr. Boucher de Perthes.",
+    "Seja como for, tenha o homem aparecido ou não antes do grande dilúvio universal, é certo que seu papel humanitário só começou realmente a desenhar-se no período pós-diluviano; pode-se, pois, considerar esse período como caracterizado por sua presença."
+   ]
+  }
+ }
+}

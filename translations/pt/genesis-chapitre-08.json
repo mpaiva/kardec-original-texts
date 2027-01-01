@@ -1,0 +1,85 @@
+{
+ "language": "pt",
+ "chapter": "genesis-chapitre-08",
+ "title": "Teorias da Terra",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "THÉORIE DE LA PROJECTION.": "TEORIA DA PROJEÇÃO.",
+  "THÉORIE DE LA CONDENSATION.": "TEORIA DA CONDENSAÇÃO.",
+  "THÉORIE DE L'INCRUSTATION.": "TEORIA DA INCRUSTAÇÃO."
+ },
+ "passages": {
+  "p1": {
+   "source": "ac992a4e20a282c4",
+   "status": "machine",
+   "text": [
+    "*Teoria da projeção. — Teoria da condensação. Teoria da incrustação.*"
+   ]
+  },
+  "n1": {
+   "source": "d354bc4e8aaf7768",
+   "status": "machine",
+   "text": [
+    "1. — De todas as teorias relativas à origem da Terra, a que teve mais crédito nestes últimos tempos é a de Buffon, seja por causa da posição de seu autor no mundo científico, seja porque não se sabia mais do que isso naquela época.",
+    "Vendo todos os planetas moverem-se na mesma direção, do ocidente para o oriente, e no mesmo plano, percorrendo órbitas cuja inclinação não excede 7 graus e meio, Buffon concluiu dessa uniformidade que eles deviam ter sido postos em movimento pela mesma causa.",
+    "Segundo ele, sendo o Sol uma massa incandescente em fusão, supôs que um cometa, tendo-se chocado obliquamente com ele, ao roçar sua superfície, havia destacado dele uma porção que, projetada no espaço pela violência do choque, se dividiu em vários fragmentos. Esses fragmentos formaram os planetas, que continuaram a mover-se circularmente pela combinação da força centrípeta e da força centrífuga, no sentido imprimido pela direção do choque primitivo, isto é, no plano da eclíptica.",
+    "Os planetas seriam assim partes da substância incandescente do Sol, e por conseguinte teriam sido eles próprios incandescentes em sua origem. Levaram para se resfriar e se consolidar um tempo proporcional a seu volume, e, quando a temperatura o permitiu, a vida nasceu em sua superfície.",
+    "Em consequência do abaixamento gradual do calor central, a Terra chegaria, em um tempo dado, a um estado completo de resfriamento; a massa líquida estaria inteiramente congelada, e o ar, cada vez mais condensado, acabaria por desaparecer. O abaixamento da temperatura, tornando a vida impossível, traria a diminuição, depois o desaparecimento de todos os seres organizados. O resfriamento, que começou pelos polos, ganharia sucessivamente todas as regiões até o equador.",
+    "Tal é, segundo Buffon, o estado atual da Lua, que, menor do que a Terra, seria hoje um mundo extinto, de onde a vida está doravante excluída. O próprio Sol teria um dia a mesma sorte. Segundo seu cálculo, a Terra teria levado cerca de 74.000 anos para chegar à sua temperatura atual, e em 93.000 anos veria o fim da existência da natureza organizada."
+   ]
+  },
+  "n2": {
+   "source": "e336eca947f6b7a6",
+   "status": "machine",
+   "text": [
+    "2. — A teoria de Buffon, contradita pelas novas descobertas da ciência, está hoje quase completamente abandonada pelos seguintes motivos:",
+    "1° Por muito tempo se acreditou que os cometas eram corpos sólidos cujo encontro com um planeta podia trazer a destruição deste. Nessa hipótese, a suposição de Buffon nada tinha de improvável. Mas sabe-se agora que são formados de uma matéria gasosa condensada, contudo bastante rarefeita para que se possam perceber estrelas de grandeza média através de seu núcleo. Nesse estado, oferecendo o cometa menos resistência do que o Sol, um choque violento capaz de projetar ao longe uma porção da massa deste é coisa impossível.",
+    "2° A natureza incandescente do Sol é igualmente uma hipótese que nada, até o presente, vem confirmar, e que as observações parecem, ao contrário, desmentir. Embora ainda não se esteja completamente seguro sobre sua natureza, a potência dos meios de observação de que se dispõe hoje permitiu estudá-lo melhor. É agora geralmente admitido pela ciência que o Sol é um globo composto de matéria sólida, cercado de uma atmosfera luminosa que não está em contato com sua superfície (1).",
+    "3° No tempo de Buffon, ainda só se conheciam os seis planetas conhecidos dos antigos: Mercúrio, Vênus, a Terra, Marte, Júpiter e Saturno. Desde então, descobriu-se um grande número deles, dos quais três principalmente, Juno, Ceres, Palas, têm sua órbita inclinada de 13, 10 e 34 graus, o que não concorda com a hipótese de um movimento de projeção único.",
+    "> (1) Encontrar-se-á uma dissertação completa e ao nível da ciência moderna sobre a natureza do Sol e dos cometas nos Etudes et lectures sur l’astronomie, por Camille Flammarion. 1 vol. in-12. Preço: 2 fr. 50 c., na casa Gauthier-Villard, 55, quai des Augustins.",
+    "4° Os cálculos de Buffon sobre o resfriamento são reconhecidos como completamente inexatos desde a descoberta da lei do decréscimo do calor, pelo Sr. Fourier. Não foram 74.000 anos que foram precisos à Terra para chegar à sua temperatura atual, mas milhões de anos.",
+    "5° Buffon só considerou o calor central do globo, sem levar em conta o dos raios solares; ora, está reconhecido hoje, por dados científicos de uma rigorosa precisão fundados na experiência, que, em razão da espessura da crosta terrestre, o calor interno do globo só tem, há muito tempo, uma parte insignificante na temperatura da superfície exterior; as variações que essa atmosfera sofre são periódicas e devidas à ação preponderante do calor solar (cap. VII, n° 25). Sendo permanente o efeito dessa causa, ao passo que o do calor central é nulo ou quase, a diminuição deste não pode trazer à superfície da Terra modificações sensíveis. Para que a Terra se tornasse inabitável pelo resfriamento geral, seria precisa a extinção do Sol (1)."
+   ]
+  },
+  "n3": {
+   "source": "2c8d72e3c7ccceda",
+   "status": "machine",
+   "text": [
+    "3. — A teoria da formação da Terra pela condensação da matéria cósmica é a que prevalece hoje na ciência, como sendo a que é mais bem justificada pela observação, que resolve o maior número de dificuldades e que se apoia, mais do que todas as outras, no grande princípio da unidade universal. É a que está descrita acima, cap. VI, Uranografia geral.",
+    "> (1) Ver, para mais detalhes a esse respeito, e para a lei do decréscimo do calor: Lettres sur les révolutions du globe, por Bertrand, páginas 19 e 307.",
+    "Essas duas teorias, como se vê, chegam ao mesmo resultado: o estado primitivo de incandescência do globo, a formação de uma crosta sólida pelo resfriamento, a existência do fogo central, e a aparição da vida orgânica assim que a temperatura a torna possível. Diferem pelo modo de formação da Terra, e é provável que, se Buffon tivesse vivido em nossos dias, teria tido outras ideias. São, pois, dois caminhos diferentes que conduzem ao mesmo fim.",
+    "A geologia toma a Terra no ponto em que a observação direta é possível. Seu estado anterior, escapando à experimentação, só pode ser conjectural; ora, entre duas hipóteses, o bom senso diz que é preciso escolher a que é sancionada pela lógica e que melhor concorda com os fatos observados."
+   ]
+  },
+  "n4": {
+   "source": "8c81d2a76a9e3778",
+   "status": "machine",
+   "text": [
+    "4. — Só mencionamos esta teoria para constar, visto que nada tem de científico, mas unicamente porque teve alguma repercussão nestes últimos tempos, e porque seduziu algumas pessoas. Está resumida na carta seguinte:",
+    "> (1) O Sr. Michel, de Figagnères (Var), autor da Clef de la vie.",
+    "“Deus, segundo a Bíblia, criou o mundo em seis dias, quatro mil anos antes da era cristã. Eis o que os geólogos contestam pelo estudo dos fósseis e pelos milhares de caracteres incontestáveis de vetustez que fazem remontar a origem da Terra a milhões de anos, e, contudo, a Escritura disse a verdade e os geólogos também, e é um simples camponês (1) que os põe de acordo, ensinando-nos que nossa Terra é apenas um planeta incrustativo muito moderno, composto de materiais muito antigos.",
+    "“Depois da retirada do planeta desconhecido, chegado à maturidade ou em harmonia com aquele que existia no lugar que ocupamos hoje, a alma da Terra recebeu a ordem de reunir seus satélites para formar nosso globo atual segundo as regras do progresso em tudo e por tudo. Somente quatro desses astros consentiram na associação que lhes era proposta; só a Lua persistiu em sua autonomia, pois os globos têm também seu livre-arbítrio. Para proceder a essa fusão, a alma da Terra dirigiu para os satélites um raio magnético atrativo que cataleptizou todo o seu mobiliário vegetal, animal e hominal, que eles trouxeram à comunidade. A operação só teve por testemunhas a alma da Terra e os grandes mensageiros celestes que a ajudaram nessa grande obra, abrindo esses globos para pôr suas entranhas em comum. Operada a soldadura, as águas escorreram para os vazios deixados pela ausência da Lua. As atmosferas se confundiram, e o despertar ou a ressurreição dos germes cataleptizados começou; o homem foi tirado em último lugar de seu estado de hipnotismo, e se viu cercado da vegetação luxuriante do paraíso terrestre e dos animais que pastavam em paz ao redor dele. Tudo isso podia fazer-se em seis dias com operários tão poderosos quanto os que Deus havia encarregado dessa tarefa. O planeta Ásia nos trouxe a raça amarela, a mais antigamente civilizada; a África, a raça negra; a Europa, a raça branca, e a América, a raça vermelha. A Lua talvez nos tivesse trazido a raça verde ou azul.",
+    "“Assim, certos animais, dos quais só se encontram os restos, jamais teriam vivido em nossa Terra atual, mas teriam sido trazidos de outros mundos desagregados pela velhice. Os fósseis que se encontram em climas em que não teriam podido existir neste mundo viviam sem dúvida em zonas bem diferentes, nos globos em que nasceram. Certos restos que se encontram nos polos entre nós viviam no equador entre eles.”"
+   ]
+  },
+  "n5": {
+   "source": "999a6eb4e0e1c615",
+   "status": "machine",
+   "text": [
+    "5. — Essa teoria tem contra si os dados mais positivos da ciência experimental, além de deixar inteira a questão de origem que pretende resolver. Ela diz bem como a Terra se teria formado, mas não diz como se formaram os quatro mundos reunidos para constituí-la.",
+    "Se as coisas se tivessem passado assim, como se explicaria que não se encontrem em nenhuma parte os vestígios dessas imensas soldaduras, indo até as entranhas do globo? Trazendo cada um desses mundos seus materiais próprios, a Ásia, a África, a Europa, a América teriam cada uma uma geologia particular diferente, o que não acontece. Vê-se, ao contrário, primeiro o núcleo granítico uniforme, de uma composição homogênea em todas as partes do globo, sem solução de continuidade. Depois, as camadas geológicas de mesma formação, idênticas em sua constituição, por toda parte superpostas na mesma ordem, continuando-se sem interrupção de um lado a outro dos mares, da Europa à Ásia, à África, à América, e reciprocamente. Essas camadas, testemunhas das transformações do globo, atestam que essas transformações se cumpriram em toda a sua superfície, e não em uma parte; mostram-nos os períodos de aparição, de existência e de desaparecimento das mesmas espécies animais e vegetais igualmente nas diferentes partes do mundo; a fauna e a flora desses períodos recuados marchando por toda parte simultaneamente sob a influência de uma temperatura uniforme, mudando por toda parte de caráter à medida que a temperatura se modifica. Um tal estado de coisas é inconciliável com a formação da Terra pela junção de vários mundos diferentes.",
+    "Se esse sistema tivesse sido concebido há somente um século, teria podido conquistar um lugar provisório nas cosmogonias especulativas puramente imaginárias, e fundadas sem o método experimental; mas hoje não tem nenhuma vitalidade, e nem sequer suporta o exame, porque é contradito pelos fatos materiais.",
+    "Sem discutir aqui o livre-arbítrio atribuído aos planetas, nem a questão de sua alma, pergunta-se o que teria acontecido com o mar, que ocupa o vazio deixado pela Lua, se esta não tivesse tido má vontade em reunir-se com suas irmãs; o que aconteceria com a Terra atual, se um dia desse na Lua a fantasia de vir retomar seu lugar e expulsar dele o mar.",
+    "> (1) Quando semelhante sistema se liga a toda uma cosmogonia, pergunta-se sobre que base racional pode repousar o resto. A concordância que se pretende estabelecer, por esse sistema, entre a Gênese bíblica e a ciência é inteiramente ilusória, visto que é contradito pela própria ciência. De outro lado, todas as crenças saídas do texto bíblico têm por pedra angular a criação de um casal único de onde saíram todos os homens. Tirai essa pedra, e tudo o que está construído sobre ela desmorona. Ora, esse sistema, dando à humanidade uma origem múltipla, é a negação da doutrina que lhe dá um pai comum. O autor da carta acima, homem de grande saber, um instante seduzido por essa teoria, logo viu seus lados vulneráveis, e não tardou a combatê-la com as armas da ciência."
+   ]
+  },
+  "n6": {
+   "source": "72f8adb4c2cc657b",
+   "status": "machine",
+   "text": [
+    "6. — Esse sistema seduziu algumas pessoas, porque parecia explicar a presença das diferentes raças de homens na Terra, e sua localização; mas, visto que essas raças puderam germinar em mundos separados, por que não teriam podido fazê-lo em pontos diversos de um mesmo globo? É querer resolver uma dificuldade por uma dificuldade bem maior. Com efeito, por maiores que tenham sido a rapidez e a destreza com que se fez a operação, essa junção não pode ter sido feita sem abalos violentos; quanto mais rápida foi, mais desastrosos devem ter sido os cataclismos; parece, pois, impossível que seres simplesmente adormecidos no sono cataléptico tenham podido resistir a eles, para despertar em seguida tranquilamente. Se eram apenas germes, em que consistiam? Como seres já formados teriam sido reduzidos ao estado de germes? Restaria sempre a questão de saber como esses germes se desenvolveram de novo. Seria ainda a Terra formada por via miraculosa, mas por um outro processo menos poético e menos grandioso do que o primeiro; ao passo que as leis naturais dão de sua formação uma explicação bem mais completa, e sobretudo mais racional, deduzida da experiência e da observação (1)."
+   ]
+  }
+ }
+}
