@@ -1,7 +1,7 @@
 // Highlights, notes and questions about a sentence. Everything stays in this browser (key "marks").
 // A mark: { k: key, id: passage, l: language of the text, parts: [{ i: paragraph, s: start, e: end, t: words }], note, at: time }
 const Marks = {
-  views: new Map(), draft: null, box: null,
+  views: new Map(), draft: null, current: null, box: null,
   all() { try { const v = JSON.parse(store.get('marks')); return Array.isArray(v) ? v.filter(m => m && typeof m.id === 'string' && Array.isArray(m.parts) && m.parts.length) : []; } catch { return []; } },
   of: m => m.parts.map(p => p.t).join(' '),
   write(list) { const v = JSON.stringify(list); store.set('marks', v); return store.get('marks') === v; },
@@ -17,7 +17,8 @@ const Marks = {
   // Finds the words again if a corrected translation has moved them. Returns null if they are gone.
   place(p, text) { if (text.slice(p.s, p.e) === p.t) return p; const s = text.indexOf(p.t); return s < 0 ? null : { ...p, s, e: s + p.t.length }; },
   paint(node, id, i, l) {
-    for (const m of this.all()) if (m.id === id && m.l === l) for (const p of m.parts) {
+    const now = this.current; // the words in the open dialog show as highlighted before they are saved
+    for (const m of now ? [now, ...this.all().filter(m => m.k !== now.k && !now.over.includes(m.k))] : this.all()) if (m.id === id && m.l === l) for (const p of m.parts) {
       const at = p.i === i && this.place(p, node.textContent); if (!at) continue;
       const walk = document.createTreeWalker(node, NodeFilter.SHOW_TEXT), hits = []; let n, pos = 0;
       while ((n = walk.nextNode())) { const s = Math.max(at.s - pos, 0), e = Math.min(at.e - pos, n.length); if (s < e) hits.push([n, s, e]); pos += n.length; }
@@ -25,7 +26,8 @@ const Marks = {
     }
     return node;
   },
-  quote: (t, max = 1e4) => el('p', { className: 'marked' }, '“' + (t.length > max ? t.slice(0, t.lastIndexOf(' ', max)) + ' …' : t).replace(/^[“"«\s]+|[”"»\s]+$/g, '') + '”'),
+  focusOn(m) { const was = this.current; this.current = m; for (const id of new Set([was?.id, m?.id])) this.views.get(id)?.units.forEach(u => u.show()); },
+  quote: (t, max = 1e4) => el('p', { className: 'marked' }, el('span', { className: 'k-mark' }, '“' + (t.length > max ? t.slice(0, t.lastIndexOf(' ', max)) + ' …' : t).replace(/^[“"«\s]+|[”"»\s]+$/g, '') + '”')),
   notes(id) { const v = this.views.get(id); v.list.replaceChildren(...this.all().filter(m => m.id === id && m.note).reverse().map(m => el('div', { className: 'k-note mynote' }, this.quote(this.of(m), 90), el('p', { className: 'words' }, m.note), el('button', { className: 'k-action', on: { click: () => this.edit({ ...m, over: [] }) } }, ui().edit)))); },
 
   /* Choosing the words */
@@ -76,7 +78,7 @@ const Marks = {
     if (!box?.open) {
       const from = document.activeElement, back = from && from !== document.body && !from.closest('#markbar') ? from : null;
       box = this.box = el('dialog', { className: 'k-dialog marks' }); document.body.append(box); $('markbar').hidden = true;
-      box.addEventListener('close', () => { box.remove(); (back?.isConnected ? back : this.views.get(id)?.button || $('view')).focus({ preventScroll: true }); });
+      box.addEventListener('close', () => { box.remove(); this.focusOn(null); (back?.isConnected ? back : this.views.get(id)?.button || $('view')).focus({ preventScroll: true }); });
     }
     const h = el('h2', { className: 'k-title-3', id: 'marktitle', tabIndex: -1 }, title); box.setAttribute('aria-labelledby', 'marktitle');
     box.replaceChildren(el('div', { className: 'k-sheet-head' }, h, el('button', { className: 'k-button k-button-round', ariaLabel: ui().close, on: { click: () => box.close() } }, el('span', { className: 'k-icon k-icon-lg k-icon-close' }))), ...kids.flat().filter(Boolean));
@@ -85,7 +87,7 @@ const Marks = {
   field: (label, value, props = {}) => { const a = el('textarea', { className: 'k-input', id: 'marktext', rows: 4, value, ...props }); return [a, el('div', { className: 'k-field' }, el('label', { className: 'k-field-label', htmlFor: 'marktext' }, label), a)]; },
   edit(m) {
     const u = ui(), [area, field] = this.field(u.yournote, m.note), bad = el('p', { className: 'k-field-error', role: 'alert' }), saved = this.all().some(x => x.k === m.k);
-    this.show(u.marks1, [this.quote(this.of(m), 400), field, bad, el('div', { className: 'k-row' },
+    this.focusOn(m); this.show(u.marks1, [this.quote(this.of(m), 400), field, bad, el('div', { className: 'k-row' },
       el('button', { className: 'k-button k-button-main', on: { click: () => { if (this.save(m, area.value.trim())) this.box.close(); else bad.textContent = u.nosave; } } }, u.save),
       el('button', { className: 'k-button', on: { click: () => { if (area.value.trim() !== m.note && !this.save(m, area.value.trim())) return void (bad.textContent = u.nosave); this.ask(m); } } }, el('span', { className: 'k-icon k-icon-ask' }), u.askai),
       saved && el('button', { className: 'k-button', on: { click: () => { this.remove(m); this.box.close(); } } }, u.unmark))], m.id);
@@ -95,7 +97,7 @@ const Marks = {
     const u = ui(), r = Search.byId.get(m.id), [area, field] = this.field(u.yourq, '', { rows: 3, placeholder: u.qdefault }), care = el('div', {}), links = [['Claude', 'https://claude.ai/new?q='], ['ChatGPT', 'https://chatgpt.com/?q=']].map(([n, url], i) => [el('a', { className: 'k-button' + (i ? '' : ' k-button-main'), target: '_blank', rel: 'noopener noreferrer', on: { click: () => navigator.clipboard?.writeText(text()).catch(() => {}) } }, u.openin + ' ' + n), url]);
     const text = () => this.prompt(area.value.trim() || u.qdefault, m, r), fill = () => { links.forEach(([a, url]) => a.href = url + encodeURIComponent(text())); care.replaceChildren(...[crisis(area.value)].filter(Boolean)); };
     area.addEventListener('input', fill); fill();
-    this.show(u.askai, [this.quote(this.of(m), 400), field, care, el('p', { className: 'k-small' }, u.askhow), el('div', { className: 'k-row' }, links.map(x => x[0]), el('button', { className: 'k-button', on: { click: e => copy(text(), e.target) } }, u.copyq))], m.id);
+    this.focusOn(m); this.show(u.askai, [this.quote(this.of(m), 400), field, care, el('p', { className: 'k-small' }, u.askhow), el('div', { className: 'k-row' }, links.map(x => x[0]), el('button', { className: 'k-button', on: { click: e => copy(text(), e.target) } }, u.copyq))], m.id);
   },
   prompt(q, m, r) {
     // The whole passage when it is short, or else only the paragraphs with the chosen words.

@@ -42,6 +42,7 @@ main { flex: 1; outline: 0; }
 
 /* Highlights and notes */
 .mine { cursor: pointer; }
+.k-mark { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .noted { text-decoration: underline 2px; text-underline-offset: .22em; text-decoration-color: var(--accent); }
 .k-passage .k-actions { gap: 0 var(--space-sm); }
 .mynotes:not(:empty) { display: grid; gap: var(--space-xs); margin-block: var(--space-2xs) var(--space-sm); }
