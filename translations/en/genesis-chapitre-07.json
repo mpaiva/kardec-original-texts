@@ -1,0 +1,440 @@
+{
+ "language": "en",
+ "chapter": "genesis-chapitre-07",
+ "title": "Geological sketch of the earth",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "PÉRIODES GÉOLOGIQUES.": "GEOLOGICAL PERIODS.",
+  "ÉTAT PRIMITIF DU GLOBE.": "PRIMITIVE STATE OF THE GLOBE.",
+  "PÉRIODE PRIMAIRE.": "PRIMARY PERIOD.",
+  "PÉRIODE DE TRANSITION.": "TRANSITION PERIOD.",
+  "PÉRIODE SECONDAIRE.": "SECONDARY PERIOD.",
+  "PÉRIODE TERTIAIRE.": "TERTIARY PERIOD.",
+  "PÉRIODE DILUVIENNE.": "DILUVIAN PERIOD.",
+  "PÉRIODE POST-DILUVIENNE OU ACTUELLE. — NAISSANCE DE L'HOMME.": "POSTDILUVIAN OR PRESENT PERIOD. — BIRTH OF MAN."
+ },
+ "passages": {
+  "p1": {
+   "source": "414ab41c426741a4",
+   "status": "machine",
+   "text": [
+    "*Geological periods. — Primitive state of the globe. — Primary period. — Transition period. — Secondary period. — Tertiary period. — Diluvian period. — Postdiluvian or present period. — Birth of man.*"
+   ]
+  },
+  "n1": {
+   "source": "dce2f413e03ec9fa",
+   "status": "machine",
+   "text": [
+    "1. — The earth bears in itself the evident traces of its formation; its phases are followed with a mathematical precision in the different formations that compose its framework. The whole of these studies constitutes the science called geology, a science born of this century, and one that has shed light on the much-debated question of the earth’s origin and of that of the living beings that inhabit it. Here, there is no hypothesis; it is the rigorous result of the observation of the facts, and in the presence of the facts doubt is not permitted. The history of the formation of the globe is written in the geological layers in a manner far more certain than in preconceived books, because it is nature itself that speaks, that shows itself openly, and not the imagination of men that creates theories. Where one sees the traces of fire, one can say with certainty that fire existed; where one sees those of water, one says with no less certainty that water stayed there; where one sees those of animals, one says that animals lived.",
+    "Geology is therefore a science wholly of observation; it draws consequences only from what it sees; on doubtful points it affirms nothing: it puts forward only debatable opinions whose final solution awaits more complete observations. Without the discoveries of geology, as without those of astronomy, the Genesis of the world would still be in the darkness of legend. Thanks to it, today, man knows the history of his dwelling place, and the scaffolding of fables that surrounded his cradle has collapsed, never to rise again."
+   ]
+  },
+  "n2": {
+   "source": "576cdf60c37fbc95",
+   "status": "machine",
+   "text": [
+    "2. — Wherever there exist in the ground cuttings, excavations natural or made by men, one notices what are called stratifications, that is to say, superposed layers. The formations that present this arrangement are designated under the name of stratified formations. These layers, of a very variable thickness, from a few centimeters up to 100 meters and more, are distinguished from one another by the color and the nature of the substances of which they are composed. Engineering works, the boring of wells, the working of quarries and above all of mines have made it possible to observe them down to a fairly great depth."
+   ]
+  },
+  "n3": {
+   "source": "adc02e238cbf9af9",
+   "status": "machine",
+   "text": [
+    "3. — The layers are generally homogeneous, that is to say, each is formed of one same substance, or of various substances that existed together, and formed a compact whole. The line of separation that isolates them from one another is always clearly marked, as in the courses of a building; nowhere are they seen to mingle and be lost in one another at the place of their respective limits, as happens, for example, in the colors of the prism and of the rainbow.",
+    "By these characters one recognizes that they were formed successively, deposited one upon another in different conditions and by different causes; the deepest were naturally formed first, and the most superficial afterwards. The last of all, the one that is at the surface, is the layer of topsoil, which owes its properties to the detritus of organic matter coming from plants and animals.",
+    "The lower layers, placed beneath the layer of topsoil, have received in geology the name of rocks, a word that, in this acceptation, does not always imply the idea of a stony substance, but means a bed or bank of any mineral substance. Some are formed of sand, of clay or potter’s clay, of marl, of rolled pebbles, others of stones properly so called, more or less hard, such as sandstones, marbles, chalk, calcareous rocks or limestones, millstones, coals, asphalts, etc. A rock is said to be more or less powerful, according to whether its thickness is more or less considerable."
+   ]
+  },
+  "n4": {
+   "source": "5ade378004ec1ea9",
+   "status": "machine",
+   "text": [
+    "4. — By inspecting the nature of these rocks or layers, one recognizes by certain signs that some come from matter melted and sometimes vitrified by the action of fire; others from earthy substances deposited by the waters; some of these substances have remained disaggregated like sands; the others, at first in a pasty state, under the action of certain chemical agents or other causes, have hardened and have in time acquired the consistency of stone. Superposed banks of stone betoken successive deposits. Fire and water have therefore had their share of action in the formation of the materials that compose the solid framework of the globe."
+   ]
+  },
+  "n5": {
+   "source": "254e5c1a0d3c1728",
+   "status": "machine",
+   "text": [
+    "5. — The normal position of earthy or stony layers coming from aqueous deposits is the horizontal direction. When one sees those immense plains that sometimes extend out of sight, of a perfect horizontality, even as if they had been leveled with a roller, or those valley bottoms as flat as the surface of a lake, one can be certain that at a more or less remote time these places were long covered by still waters which, in withdrawing, left dry the soil that they had deposited during their stay. After the retreat of the waters, this soil was covered with vegetation. If instead of rich, silty, clayey or marly soil, fit to assimilate nutritive principles, the waters deposited only siliceous sands, without cohesion, one has those sandy and arid plains that constitute heaths and deserts. The deposits left by partial floods, and those that form the alluvial lands at the mouths of rivers, can give an idea of it on a small scale."
+   ]
+  },
+  "n6": {
+   "source": "124a275767add004",
+   "status": "machine",
+   "text": [
+    "6. — Although horizontality is the normal and most general position of aqueous formations, one often sees over fairly great expanses, in mountain countries, hard rocks that their nature indicates to have been formed by the waters, in an inclined and sometimes even vertical position. Now, as, according to the laws of the equilibrium of liquids and of gravity, aqueous deposits can form only in horizontal planes, seeing that those that take place on inclined planes are carried down to the low ground by currents and by their own weight, it remains evident that these deposits must have been raised by some force or other, after their solidification or transformation into stone.",
+    "From these considerations one can conclude with certainty that all the stony layers coming from aqueous deposits in a perfectly horizontal position were formed in the course of centuries by still waters, and that every time that they have an inclined position, it is because the ground was later tormented and dislocated by general or partial upheavals more or less considerable.",
+    "> (1) Fossil, from the Latin fossilia, fossilis, derived from fossa, pit, and from fodere, to dig, to hollow out the earth. This word is said, in geology, of organized bodies or remains of organized bodies, coming from beings that lived before historical times. By extension, it is said equally of mineral substances bearing the traces of the presence of organized beings, such as the imprints of plants or of animals. The word fossil, of a more general acceptation, has been substituted for that of petrification, which applied only to bodies transformed into stone by the infiltration of siliceous or calcareous matter into the organic tissues. All petrifications are necessarily fossils, but not all fossils are petrifications. Objects that become coated with a stony layer, when they are plunged in certain waters laden with calcareous substances, are not petrifications properly so called, but simple incrustations. Monuments, inscriptions and objects coming from human manufacture belong to archaeology."
+   ]
+  },
+  "n7": {
+   "source": "d6782569583247a4",
+   "status": "machine",
+   "text": [
+    "7. — A characteristic fact of the highest importance, by the irrefutable testimony that it supplies, consists in the fossil remains of animals and plants that are met with in innumerable quantities in the different layers; and as these remains are found even in the hardest stones, it must be concluded from this that the existence of these beings is earlier than the formation of these same stones; now, if one considers the prodigious number of centuries that it took to bring about their hardening, and to bring them to the state in which they have been from time immemorial, one arrives at this inescapable consequence, that the appearance of organic beings on the earth is lost in the night of time and that it is much earlier, consequently, than the date assigned by Genesis (1)."
+   ]
+  },
+  "n8": {
+   "source": "79664da81c4cfb6a",
+   "status": "machine",
+   "text": [
+    "8. — Among these remains of plants and animals, there are some that have been penetrated in all the parts of their substance, without their form having been altered by it, by siliceous or calcareous matter that has transformed them into stones, some of which have the hardness of marble; these are petrifications properly so called. Others were simply enveloped by the matter in the state of softness; they are found intact, and some of them whole, in the hardest stones. Others, finally, have left only imprints, but of a perfect clearness and delicacy. In the interior of certain stones even the imprint of footsteps has been found, and by the form of the foot, of the toes and of the claws it has been recognized from what species of animal they came.",
+    "> (1) At the point to which Georges Cuvier has brought paleontological science, a single bone often suffices to determine the genus, the species, the form of an animal, its habits, and to reconstruct it entirely."
+   ]
+  },
+  "n9": {
+   "source": "8d43c4b9fbcedd4d",
+   "status": "machine",
+   "text": [
+    "9. — The fossils of animals comprise, as one can imagine, hardly any but the solid and resistant parts, that is to say, bones, scales and horns; sometimes they are complete skeletons; most often they are only detached parts of them, but whose origin it is easy to recognize. On inspecting a jaw or a tooth, one sees at once whether it belongs to a herbivorous or a carnivorous animal. As all the parts of the animal have a necessary correlation, the form of the head, of a shoulder blade, of a leg bone, of a foot, suffices to determine the size, the general form, the kind of life of the animal (1). Land animals have an organization that does not allow them to be confused with aquatic animals. Fossil fishes and shells are excessively numerous; shells alone sometimes form whole banks of great thickness. By their nature one recognizes without difficulty whether they are marine or freshwater animals."
+   ]
+  },
+  "n10": {
+   "source": "7eacdbe394c193a6",
+   "status": "machine",
+   "text": [
+    "10. — The rolled pebbles that, in certain places, constitute thick rocks, are an unequivocal indication of their origin. They are rounded like the pebbles of the seashore, a certain sign of the rubbing that they have undergone by the effect of the waters. The regions where they are found buried in considerable masses were unquestionably occupied by the Ocean, or by violently agitated waters."
+   ]
+  },
+  "n11": {
+   "source": "fb5ac6a47fc65aeb",
+   "status": "machine",
+   "text": [
+    "11. — The ground of the various formations is, in addition, characterized by the very nature of the fossils that it contains; the most ancient contains animal and plant species that have entirely disappeared from the surface of the globe. Certain more recent species have equally disappeared, but have kept their analogues, which differ from their stocks only in size and in some shades of form. Others, finally, whose last representatives we see, evidently tend to disappear in a more or less near future, such as elephants, rhinoceroses, hippopotamuses, etc. Thus, as the layers of the earth come nearer to our time, the animal and plant species also come nearer to those that exist today.",
+    "The disturbances, the cataclysms that have taken place on the earth since its origin have therefore changed its conditions of vitality, and have made whole generations of living beings disappear."
+   ]
+  },
+  "n12": {
+   "source": "d1b77fe3f80d66fd",
+   "status": "machine",
+   "text": [
+    "12. — By questioning the nature of the geological layers, one knows in the most positive manner whether, at the time of their formation, the region that contains them was occupied by the sea, by lakes, or by forests and plains peopled with land animals. If, then, in one same region, one finds a series of superposed layers, containing alternately marine, terrestrial and freshwater fossils, several times repeated, it is an irrefutable proof that this same region was several times invaded by the sea, covered with lakes and left dry.",
+    "And how many centuries of centuries certainly, thousands of centuries perhaps, did each period need to be accomplished! What a powerful force did it not take to displace and replace the ocean, to raise the mountains! Through how many physical revolutions, violent commotions, must the earth not have passed before being what we see it to be since historical times! And people would have it that this was the work of less time than is needed to make a plant grow!"
+   ]
+  },
+  "n13": {
+   "source": "751dc28e00fd1abc",
+   "status": "machine",
+   "text": [
+    "13. — The study of the geological layers attests, as has been said, successive formations that have changed the aspect of the globe, and divide its history into several epochs. These epochs constitute what are called the geological periods, the knowledge of which is essential for the establishment of Genesis. Six principal ones are counted, which are designated under the names of primary, transition, secondary, tertiary, diluvian, postdiluvian or present periods. The formations laid down during each period are also called: primitive, transition, secondary formations, etc. It is thus said that such and such a layer or rock, such and such a fossil, is found in the formations of such and such a period."
+   ]
+  },
+  "n14": {
+   "source": "c5bd8a8ed06f3800",
+   "status": "machine",
+   "text": [
+    "14. — It is essential to note that the number of these periods is not absolute and that it depends on the systems of classification. In the six principal ones designated above are included only those that are marked by a notable and general change in the state of the globe; but observation proves that several successive formations took place during each one; that is why they are divided into subperiods characterized by the nature of the ground, which bring to twenty-six the number of well-characterized general formations, without counting those that come from modifications due to purely local causes."
+   ]
+  },
+  "n15": {
+   "source": "23ce9bcf1760564f",
+   "status": "machine",
+   "text": [
+    "15. — The flattening of the poles and other conclusive facts are certain indications that the earth must have been, at its origin, in a state of fluidity or softness. This state could have had for its cause matter liquefied by fire or soaked by water.",
+    "It is said proverbially: There is no smoke without fire. This proposition, rigorously true, is an application of the principle: There is no effect without a cause. For the same reason one can say: There is no fire without a hearth. Now, by the facts that take place before our eyes, it is not only smoke that is produced, it is quite real fire, which must have a hearth; since this fire comes from the interior of the earth and not from above, the hearth must be interior; since the fire is permanent, the hearth must be so equally.",
+    "The heat that increases as one penetrates into the interior of the earth, and that, at a certain distance from the surface, reaches a very high temperature; the thermal springs, all the hotter as they come from a greater depth; the fires and the masses of melted and blazing matter that escape from volcanoes, as through vast vents, or through the crevices produced in certain earthquakes, can leave no doubt about the existence of an interior fire."
+   ]
+  },
+  "n16": {
+   "source": "ab75eaba62772b35",
+   "status": "machine",
+   "text": [
+    "16. — Experience demonstrates that the temperature rises by one degree per thirty meters of depth; from which it follows that at a depth of 300 meters, the increase is 10 degrees; at 3,000 meters, 100 degrees, the temperature of boiling water; at 30,000 meters, or 7 to 8 leagues, 1,000 degrees; at 25 leagues, more than 3,300 degrees, a temperature at which no known matter resists fusion. From there to the center there is still a space of more than 1,400 leagues, that is, 2,800 leagues in diameter, which would be occupied by melted matter.",
+    "Although this is only a conjecture, judging of the cause by the effect, it has all the characters of probability, and one arrives at this conclusion, that the earth is still an incandescent mass covered over with a solid crust of 25 leagues at most in thickness, which is hardly the 120th part of its diameter. Proportionally this would be much less than the thickness of the thinnest orange peel.",
+    "Besides, the thickness of the earth’s crust is very variable, for there are regions, above all in volcanic ground, where the heat and the flexibility of the soil indicate that it is very slight. The high temperature of thermal waters is equally the indication of the nearness of the central fire."
+   ]
+  },
+  "n17": {
+   "source": "9efe14d145e28c8d",
+   "status": "machine",
+   "text": [
+    "17. — According to this it remains evident that the primitive state of fluidity or softness of the earth must have had for its cause the action of heat and not that of water. The earth was therefore, at its origin, an incandescent mass. As a result of the radiation of heat, there happened what happens to all matter in fusion: it cooled little by little, and the cooling naturally began at the surface, which hardened, while the interior remained fluid. One can thus compare the earth to a block of coal coming all red out of the furnace, whose surface goes out and cools on contact with the air, while, if it is broken, the interior is found still ablaze."
+   ]
+  },
+  "n18": {
+   "source": "1a86ef932a0a2756",
+   "status": "machine",
+   "text": [
+    "18. — At the time when the terrestrial globe was an incandescent mass, it contained not one atom more nor less than today; only, under the influence of this high temperature, most of the substances that compose it, and that we see under the form of liquids or solids, of earths, of stones, of metals and of crystals, were in a very different state; they have only undergone a transformation; as a result of cooling and of mixtures, the elements have formed new combinations. The air, considerably expanded, must have extended to an immeasurable distance; all the water, necessarily reduced to vapor, was mixed with the air; all matter capable of being volatilized, such as metals, sulfur, carbon, was there in the state of gas. The state of the atmosphere therefore had nothing comparable to what it is today; the density of all these vapors gave it an opacity that no ray of the sun could cross. If a living being could have existed on the surface of the globe at that time, it would have been lit only by the sinister glare of the furnace placed beneath its feet and of the blazing atmosphere."
+   ]
+  },
+  "n19": {
+   "source": "42ef0b193d128749",
+   "status": "machine",
+   "text": [
+    "19. — The first effect of the cooling was to solidify the outer surface of the mass in fusion, and to form there a resistant crust, which, thin at first, thickened little by little. This crust constitutes the stone called granite, of an extreme hardness, so named from its granulated aspect. Three principal substances are distinguished in it: feldspar, quartz or rock crystal, and mica; this last has a metallic brilliance, although it is not a metal.",
+    "The granite layer is therefore the first that was formed on the globe, which it envelops entirely and of which it constitutes in a way the bony framework; it is the direct product of the consolidated matter in fusion. It is upon it, and in the cavities that its tormented surface presented, that the layers of the other formations, laid down later, were successively deposited. What distinguishes it from these last is the absence of all stratification; that is to say, it forms a compact and uniform mass throughout its thickness, and not one arranged in layers. The effervescence of the incandescent matter must have produced in it numerous and deep crevices, through which this matter poured out."
+   ]
+  },
+  "n20": {
+   "source": "0372120073dcf4b0",
+   "status": "machine",
+   "text": [
+    "20. — The second effect of the cooling was to liquefy some of the matter contained in the air in the state of vapors, which was precipitated to the surface of the ground. There were then rains and lakes of sulfur and bitumen, true streams of iron, lead and other melted metals, seeping into the fissures, which constitute today the metallic veins and lodes.",
+    "Under the influence of these various agents, the granite surface underwent alternating decompositions; there were mixtures that formed the primitive formations properly so called, distinct from the granite rock, but in confused masses, and without regular stratifications.",
+    "Then came the waters, which, falling on a burning ground, vaporized anew, fell back in torrential rains, and so on, until the temperature allowed them to remain on the ground in the liquid state.",
+    "It is with the formation of the granite ground that the series of geological periods begins. To the six principal periods, it would therefore be fitting to add that of the primitive state of incandescence of the globe."
+   ]
+  },
+  "n21": {
+   "source": "36a19022cb432f57",
+   "status": "machine",
+   "text": [
+    "21. — Such was the aspect of this first period, a true chaos of all the elements mingled, seeking their settled place, in which no living being could exist; and so one of its distinctive characters in geology is the absence of all trace of vegetable and animal life.",
+    "It is impossible to assign a determinate duration to this first period, any more than to the following ones; but, according to the time that it takes for a cannonball of a given volume, heated to white heat, for its surface to be cooled enough for a drop of water to remain on it in the liquid state, it has been calculated that if this ball had the size of the earth, it would take more than a million years."
+   ]
+  },
+  "p2": {
+   "source": "27e9508ba8069477",
+   "status": "machine",
+   "text": [
+    "20. At the beginning of the transition period, the solid granite crust had as yet only little thickness and offered only a fairly feeble resistance to the effervescence of the blazing matter that it covered and compressed. Swellings were produced in it, and numerous rents through which the interior lava poured out. The ground presented only slight inequalities.",
+    "The waters, not very deep, covered nearly the whole surface of the globe, with the exception of the raised parts forming low ground frequently submerged.",
+    "The air had little by little been purged of the heaviest matter, for a time in the gaseous state, which, condensing by the effect of the cooling, was precipitated to the surface of the ground, then carried away and dissolved by the waters.",
+    "When one speaks of cooling at that time, this word must be understood in a relative sense, that is to say, in relation to the primitive state, for the temperature must still have been burning."
+   ]
+  },
+  "p3": {
+   "source": "bddc5969a9f24662",
+   "status": "machine",
+   "text": [
+    "The thick aqueous vapors that rose on all sides from the immense liquid surface fell back in abundant and warm rains and darkened the air. Yet the rays of the sun were beginning to appear through this misty atmosphere.",
+    "One of the last substances of which the air must have been purged, because it is naturally in the gaseous state, is carbonic acid, which then formed one of its constituent parts.",
+    "21. — At this time began to form the layers of sedimentary ground, deposited by the waters laden with silt and with various matter fit for organic life.",
+    "Then appear the first living beings of the vegetable kingdom and of the animal kingdom; at first in small number, their traces are found more and more frequently as one rises through the layers of this formation. It is remarkable that everywhere life manifests itself as soon as the conditions are favorable to vitality, and that each species is born once the conditions proper to its existence are produced. One would say that the germs of them were latent and awaited only favorable conditions to open."
+   ]
+  },
+  "n22": {
+   "source": "bcbca88a2d51c74d",
+   "status": "machine",
+   "text": [
+    "22. — The first organic beings that appeared on the earth are the plants of the least complicated organization, designated in botany under the names of cryptogams, acotyledons, monocotyledons, that is to say, lichens, mushrooms, mosses, ferns, and herbaceous plants. Trees with woody stems are not yet seen there, but only those of the palm kind, whose spongy stem is analogous to that of grasses.",
+    "The animals of this period, which followed the first plants, are exclusively marine; they are at first polyparies, radiates, zoophytes, animals whose simple and so to speak rudimentary organization comes nearest to plants; later come crustaceans and fishes whose species no longer exist today."
+   ]
+  },
+  "n23": {
+   "source": "15fd0295a1833082",
+   "status": "machine",
+   "text": [
+    "23. — Under the sway of heat and humidity, and as a result of the excess of carbonic acid spread in the air, a gas unfit for the respiration of land animals, but necessary to plants, the uncovered ground was rapidly covered with a powerful vegetation at the same time as aquatic plants multiplied in the midst of the marshes. Plants of the kind of those that, in our days, are simple grasses of a few centimeters reached a prodigious height and thickness; thus it is that there were forests of tree ferns eight to ten meters high and of a proportionate thickness, lycopods (wolf’s foot; a kind of moss) of the same size; horsetails (1) of four to five meters that are hardly one meter today. Toward the end of the period a few trees of the conifer or pine kind begin to appear."
+   ]
+  },
+  "n24": {
+   "source": "602f26330ca4575f",
+   "status": "machine",
+   "text": [
+    "24. — As a result of the displacement of the waters, the ground that produced these masses of plants was on several occasions submerged, covered over with new earthy sediments, while that which was left dry was adorned in its turn with a similar vegetation. There were thus several generations of plants alternately annihilated and renewed. It was not the same with the animals, which, being all aquatic, could not suffer from these alternations.",
+    "These remains, accumulated during a long series of centuries, formed layers of great thickness. Under the action of heat, of humidity, of the pressure exerted by the later earthy deposits, and no doubt also of various chemical agents, of gases, acids and salts produced by the combination of the primitive elements, this vegetable matter underwent a fermentation that converted it into coal. Coal mines are therefore the direct product of the decomposition of the heaps of plants accumulated during the transition period; it is for this reason that they are found in nearly all regions (2).",
+    "> (1) A marsh plant, commonly called horsetail.",
+    "> (2) Peat was formed in the same manner, by the decomposition of heaps of plants, in marshy ground; but with this difference that, being much more recent, and no doubt in other conditions, it has not had the time to become carbonized."
+   ]
+  },
+  "n25": {
+   "source": "5cbf1df10aaef641",
+   "status": "machine",
+   "text": [
+    "25. — Since the fossil remains of the powerful vegetation of this time are found today under the ices of the polar lands as well as in the torrid zone, it must be concluded from this that, since the vegetation was uniform, the temperature must have been so equally. The poles were therefore not covered with ices as now. It is because the earth then drew its heat from itself, from the central fire that heated in an equal manner the whole solid layer, still not very thick. This heat was much superior to that which could be given by the solar rays, weakened moreover by the density of the atmosphere. Only later, when the central heat could exert on the outer surface of the globe only a feeble or no action, did that of the sun become preponderant, and the polar regions, receiving only oblique rays giving very little heat, were covered with ice. One understands that at the time of which we speak, and still long afterwards, ice was unknown on the earth.",
+    "This period must have been very long, to judge by the number and the thickness of the coal layers (1)."
+   ]
+  },
+  "p4": {
+   "source": "c7606588c73d0183",
+   "status": "machine",
+   "text": [
+    "> (1) In the Bay of Fundy (Nova Scotia), Mr. Lyell found, over a thickness of coal of 400 meters, 68 different levels, presenting the evident traces of several forest soils whose tree trunks were still furnished with their roots. (L. Figuier.) Supposing only a thousand years for the formation of each of these levels, this would already be 68,000 years for this coal layer alone."
+   ]
+  },
+  "n26": {
+   "source": "bcd9c11ead652751",
+   "status": "machine",
+   "text": [
+    "26. — With the transition period disappear the colossal vegetation and the animals that characterized this time, either because the atmospheric conditions were no longer the same, or because a series of cataclysms annihilated all that had life on the earth. It is probable that the two causes contributed to this change, for on the one hand the study of the ground that marks the end of this period attests great upheavals caused by the upliftings and the eruptions that poured out on the soil great quantities of lava, and on the other hand notable changes took place in the three kingdoms."
+   ]
+  },
+  "n27": {
+   "source": "9bebc255c8562cf7",
+   "status": "machine",
+   "text": [
+    "27. — The secondary period is characterized, in respect of minerals, by numerous and thick layers that attest a slow formation in the midst of the waters, and mark different well-characterized epochs.",
+    "Vegetation is less rapid and less colossal than in the preceding period, no doubt as a result of the diminution of heat and humidity, and of the modifications that had occurred in the constituent elements of the atmosphere. To the herbaceous and pulpy plants are joined those with woody stems and the first trees properly so called."
+   ]
+  },
+  "n28": {
+   "source": "776fb5610699e0da",
+   "status": "machine",
+   "text": [
+    "28. — The animals are still aquatic, or at the very most amphibious; animal life on the land makes little progress. A prodigious quantity of animals with shells develop in the midst of the seas as a result of the formation of calcareous matter; new fishes, of a more perfected organization than in the preceding period, are born; the first cetaceans are seen to appear. The most characteristic animals of this time are the monstrous reptiles, among which are noticed:",
+    "The ichthyosaurus, a kind of fish-lizard that attained as much as ten meters in length, and whose prodigiously elongated jaws were armed with a hundred and eighty teeth. Its general form recalls a little that of the crocodile, but without scaly armor; its eyes had the volume of a man’s head; it had fins like the whale, and threw out water through blowholes as the latter does.",
+    "The plesiosaurus, another marine reptile, as large as the ichthyosaurus, whose excessively long neck folded back like that of the swan, and gave it the appearance of an enormous serpent attached to a tortoise’s body. It had the head of the lizard and the teeth of the crocodile; its skin must have been smooth like that of the preceding one, for no trace has been found of scales or of a carapace (1).",
+    "The teleosaurus comes nearer to the present crocodiles, which appear to be diminutives of it; like these last, it had a scaly armor, and lived at once in the water and on land; its size was about ten meters, of which three or four for the head alone; its enormous mouth had an opening of two meters.",
+    "The megalosaurus, a great lizard, a sort of crocodile 14 to 15 meters in length, essentially carnivorous, feeding on reptiles, small crocodiles and tortoises.",
+    "Its formidable jaw was armed with teeth in the form of a double-edged pruning-knife blade, curved backward, so that once they had entered the prey, it was impossible for the latter to free itself.",
+    "> (1) The first fossil of this animal was discovered in 1823.",
+    "The iguanodon, the largest of the lizards that have appeared on the earth; it measured from 20 to 25 meters from the head to the end of the tail. Its muzzle was surmounted by a bony horn similar to that of the iguana of our days, from which it appears to differ only in size, this last being hardly a meter long. The form of the teeth proves that it was herbivorous, and that of the feet that it was a land animal.",
+    "The pterodactyl, a bizarre animal of the size of a swan, having something at once of the reptile in its body, of the bird in its head, and of the bat in the fleshy membrane that linked its prodigiously long fingers, and served it as a parachute when it rushed down upon its prey from the height of a tree or of a rock. It did not have a horny beak like the birds, but the bones of the jaws, as long as half the body and furnished with teeth, ended in a point like a beak."
+   ]
+  },
+  "n29": {
+   "source": "ae0e001b68c0f428",
+   "status": "machine",
+   "text": [
+    "29. — During this period, which must have been very long, as is attested by the number and the thickness of the geological layers, animal life took on an immense development in the midst of the waters, as had been the case with vegetation in the preceding period. The air, purer and more fit for respiration, begins to permit some animals to live on land. The sea was several times displaced, but it would appear without violent shocks. With this period disappear in their turn those races of gigantic aquatic animals, replaced later by analogous species, less disproportionate in form, and infinitely smaller in size."
+   ]
+  },
+  "n30": {
+   "source": "d35e0426ef39a08c",
+   "status": "machine",
+   "text": [
+    "30. — Pride has made man say that all the animals were created for his sake and for his needs. But what is the number of those that serve him directly, that he has been able to subject, compared with the incalculable number of those with which he has never had and will never have any relation? How can one uphold such a thesis in the presence of those innumerable species that alone peopled the earth for thousands of thousands of centuries before he came there himself, and that have disappeared? Can it be said that they were created for his profit? Yet these species all had their reason for being, their usefulness. God cannot have created them by a caprice of his will, and to give himself the pleasure of annihilating them; for all had life, instincts, the feeling of pain and of well-being. For what purpose did he do it? This purpose must be sovereignly wise, although we do not yet understand it. Perhaps one day it will be given to man to know it, to confound his pride; but in the meantime, how much ideas grow in the presence of these new horizons into which he is now permitted to plunge his gaze, and that unroll before him the imposing spectacle of this creation, so majestic in its slowness, so admirable in its foresight, so punctual, so precise and so invariable in its results."
+   ]
+  },
+  "n31": {
+   "source": "e31be5d013d01c56",
+   "status": "machine",
+   "text": [
+    "31. — With the tertiary period begins, for the earth, a new order of things; the state of its surface completely changes its aspect; the conditions of vitality are profoundly modified and come nearer to the present state. The first times of this period are marked by a halt in vegetable and animal production; everything bears the traces of a nearly general destruction of living beings, and then there appear successively new species whose more perfect organization is adapted to the nature of the surroundings in which they are called to live."
+   ]
+  },
+  "n32": {
+   "source": "16fbb75e0c422eec",
+   "status": "machine",
+   "text": [
+    "32. — During the preceding periods, the solid crust of the globe, because of its little thickness, presented, as has been said, a fairly feeble resistance to the action of the interior fire; this envelope, easily torn, permitted the matter in fusion to pour out freely on the surface of the ground. It was no longer the same when it had acquired a certain thickness; the blazing matter, compressed on all sides, like boiling water in a closed vessel, ended by making a sort of explosion; the granite mass, violently broken at a multitude of points, was furrowed with crevices like a cracked vase. Along the course of these crevices the solid crust, raised and tilted up, formed the peaks, the mountain chains and their ramifications. Certain parts of the envelope, not torn, were simply raised, while, at other points, subsidences and excavations were produced.",
+    "The surface of the ground then became very uneven; the waters, which, until that moment, covered it in a nearly uniform manner over the greatest part of its extent, were driven back into the lowest parts, leaving dry vast continents, or summits of isolated mountains that formed islands.",
+    "Such is the great phenomenon that was accomplished in the tertiary period and that transformed the aspect of the globe. It was not produced either instantaneously or simultaneously at all points, but successively and at more or less distant times."
+   ]
+  },
+  "n33": {
+   "source": "18ff8d185263534b",
+   "status": "machine",
+   "text": [
+    "33. — One of the first consequences of these upliftings was, as has been said, the inclination of the layers of sediment, which were originally horizontal, and which have remained in this position wherever the ground has not been overturned. It is therefore on the flanks and in the neighborhood of mountains that these inclinations are most pronounced."
+   ]
+  },
+  "n34": {
+   "source": "1dadc40e4c867892",
+   "status": "machine",
+   "text": [
+    "34. — In the regions where the layers of sediment have kept their horizontality, in order to reach those of the first formation, one must go through all the others, often down to a considerable depth, at the end of which one inevitably finds the granite rock. But when these layers have been raised into mountains, they have been carried above their normal level, and sometimes to a very great height, so that if one makes a vertical cutting on the flank of the mountain, they lie open to view in all their thickness, and superposed like the courses of a building.",
+    "It is thus that one finds at great elevations considerable banks of shells originally formed at the bottom of the seas. It is perfectly recognized today that at no time can the sea have reached such a height, for all the waters that exist on the earth would not suffice for it, even if there were a hundred times more of them. One would therefore have to suppose that the quantity of water has diminished, and then one would ask oneself what has become of the portion that disappeared. The upliftings, which are today an unquestionable fact and one demonstrated by science, explain in a manner as logical as it is rigorous the marine deposits that are met with on certain mountains. This ground was evidently submerged during a long succession of centuries, but at its original level and not in the place that it occupies now.",
+    "It is absolutely as if a portion of the bottom of a lake were raised twenty-five or thirty meters above the surface of the water; the summit of this elevation would bear the remains of the plants and animals that formerly lay at the bottom of the water, which would in no way imply that the waters of the lake had risen to this height."
+   ]
+  },
+  "n35": {
+   "source": "e0b9e0effb60fd1a",
+   "status": "machine",
+   "text": [
+    "35. — In the places where the uplifting of the primitive rock produced a complete rent in the ground, either by its rapidity, or by the form, the height and the volume of the mass raised, the granite showed itself bare, like a tooth that pierces the gum. The layers that covered it, raised, broken, tilted up, were laid open; it is thus that ground belonging to the most ancient formations, and that lay in its original position at a great depth, forms today the soil of certain regions."
+   ]
+  },
+  "n36": {
+   "source": "1984cb45c1a1186e",
+   "status": "machine",
+   "text": [
+    "36. The granite mass, dislocated by the effect of the upliftings, left in some places fissures through which the interior fire escapes and the matter in fusion flows out: these are volcanoes. Volcanoes are like the chimneys of this immense furnace, or better still, they are safety valves that, by giving an outlet to the overflow of igneous matter, preserve us from far more terrible commotions; from which one can say that the number of active volcanoes is a cause of security for the surface of the ground as a whole.",
+    "One can form an idea of the intensity of this fire by considering that volcanoes open in the very midst of the sea, and that the mass of water that covers them and penetrates into them does not suffice to extinguish them."
+   ]
+  },
+  "n37": {
+   "source": "68d1aa423f13caea",
+   "status": "machine",
+   "text": [
+    "37. — The upliftings that took place in the solid mass necessarily displaced the waters, which were driven back into the hollow parts, made deeper by the raising of the ground that had emerged, and by the subsidences. But these same low places, raised in their turn, now in one spot, now in another, drove out the waters, which flowed back elsewhere, and so on until the latter were able to take a more stable settled place.",
+    "The successive displacements of this liquid mass necessarily furrowed and tormented the surface of the ground. The waters, in flowing away, carried off a part of the earlier formations laid open by the upliftings, stripped certain mountains that were covered with them, and brought to light their granite or calcareous base; deep valleys were hollowed out and others filled in.",
+    "There are therefore mountains formed directly by the action of the central fire: these are principally the granite mountains; others are due to the action of the waters, which, by carrying away loose earth and soluble matter, hollowed out valleys around a resistant base, calcareous or other.",
+    "The matter carried along by the current of the waters formed the layers of the tertiary period, which are easily distinguished from the preceding ones, less by their composition, which is nearly the same, than by their arrangement.",
+    "The layers of the primary, transition, and secondary periods, formed on a surface with little unevenness, are nearly uniform over the whole earth; those of the tertiary period, on the contrary, formed on a very uneven base, and through being carried along by the waters, have a more local character. Everywhere, on digging to a certain depth, one finds all the earlier layers, in the order of their formation, whereas one does not find everywhere the tertiary formation, nor all the layers of it."
+   ]
+  },
+  "n38": {
+   "source": "6175ec89e6d46aef",
+   "status": "machine",
+   "text": [
+    "38. — During the upheavals of the ground that took place at the beginning of this period, one can conceive that organic life must have undergone a halt, which is recognized on inspecting the ground devoid of fossils. But, once a calmer state came, plants and animals reappeared. Since the conditions of vitality had changed and the atmosphere was purer, new species of a more perfect organization were seen to form. Plants, in respect of their structure, differ little from those of our days."
+   ]
+  },
+  "n39": {
+   "source": "d8f725641a557909",
+   "status": "machine",
+   "text": [
+    "39. — During the two preceding periods, the ground not covered by the waters was of little extent, and even so it was marshy and frequently submerged; that is why there were only aquatic or amphibious animals. The tertiary period, which saw vast continents form, is characterized by the appearance of land animals.",
+    "Just as the transition period saw the birth of a colossal vegetation, and the secondary period that of monstrous reptiles, this one sees gigantic mammals arise, such as the elephant, the rhinoceros, the hippopotamus, the palaeotherium, the megatherium, the dinotherium, the mastodon, the mammoth, etc. It saw equally the birth of the birds, as well as of most of the species that still live in our days. Some of the species of this time survived the later cataclysms; others, which are designated by the generic description of antediluvian animals, have completely disappeared, or else have been replaced by analogous species, of less heavy and less massive forms, of which the first types were like the rough sketches; such are: the felis spelœa, a carnivorous animal of the size of the bull, having the anatomical characters of the tiger and the lion; the cervus megaceron, a variety of the deer, whose antlers, 3 meters in length, were 3 to 4 meters apart at their extremities."
+   ]
+  },
+  "n40": {
+   "source": "13a0d8eb2087514d",
+   "status": "machine",
+   "text": [
+    "40. — It was long believed that the monkey and the various varieties of quadrumanes, the animals that come nearest to man in conformation, did not yet exist; but recent discoveries appear to leave no doubt about the presence of these animals, at least toward the end of the period."
+   ]
+  },
+  "n41": {
+   "source": "f2c1b20dc4ceefda",
+   "status": "machine",
+   "text": [
+    "41. — This period is marked by one of the greatest cataclysms that have overturned the globe, changed once again the aspect of its surface and destroyed beyond return a host of living species of which only the remains are found. Everywhere it has left traces that attest its generality. The waters, violently driven from their bed, invaded the continents, carrying along with them soil and rocks, stripping the mountains bare, uprooting the age-old forests. The new deposits that they formed are designated in geology under the name of diluvian formations."
+   ]
+  },
+  "n42": {
+   "source": "55a5e64d8e0a52d3",
+   "status": "machine",
+   "text": [
+    "42. — One of the most significant traces of this great disaster is the rocks called erratic blocks. This name is given to granite rocks that are found isolated in the plains, resting on tertiary ground and in the midst of the diluvian ground, sometimes several hundreds of leagues from the mountains from which they were torn. It is evident that they can have been transported to such great distances only by the violence of the currents (1)."
+   ]
+  },
+  "n43": {
+   "source": "d4f0f4ce4ffcc3c0",
+   "status": "machine",
+   "text": [
+    "43. — A no less characteristic fact, and one whose cause is not yet explained, is that it is in the diluvian ground that the first aerolites (2) are found; it is therefore only at this time that they began to fall. The cause that produces them therefore did not exist earlier."
+   ]
+  },
+  "n44": {
+   "source": "679bb71ffcd7bec0",
+   "status": "machine",
+   "text": [
+    "44. — It is also toward this time that the poles begin to be covered with ices and that the glaciers of the mountains form, which indicates a notable change in the temperature of the globe. This change must have been sudden, for if it had taken place gradually, animals such as the elephants, which live today only in warm climates and which are found in such great number in the fossil state in the polar lands, would have had the time to withdraw little by little toward the more temperate regions. Everything proves, on the contrary, that they must have been seized abruptly by a great cold and enveloped by the ices."
+   ]
+  },
+  "n45": {
+   "source": "05f3db5d4d31811e",
+   "status": "machine",
+   "text": [
+    "45. — This was therefore the true universal deluge. Opinions are divided on the causes that may have produced it, but, whatever they may be, the fact none the less exists.",
+    "> (1) It is one of these blocks, coming evidently, by its composition, from the mountains of Norway, that serves as a pedestal for the statue of Peter the Great, in Saint Petersburg.",
+    "> (2) Stones fallen from the atmosphere.",
+    "It is fairly generally supposed that an abrupt change took place in the position of the axis of the earth, as a result of which the poles were displaced; hence a general projection of the waters over the surface. If this change had taken place slowly, the waters would have been displaced gradually, without a shock, whereas everything indicates a violent and sudden commotion. In the ignorance in which we are of the true cause, one can put forward only hypotheses.",
+    "The sudden displacement of the waters may also have been occasioned by the uplifting of certain parts of the solid crust and the formation of new mountains in the midst of the seas, as happened at the beginning of the tertiary period; but besides the fact that the cataclysm would not have been general, this would not explain the sudden change in the temperature of the poles.",
+    "> (1) A great number of similar caves are known, some of which have a considerable extent. There exist some in Mexico that are several leagues long; that of Aldelsberg, in Carniola (Austria), is no less than three leagues. One of the most remarkable is that of Gailenreuth, in Württemberg. There are several of them in France, in England, in Germany, in Sicily, and other countries of Europe."
+   ]
+  },
+  "n46": {
+   "source": "c15a9d48e32d5b81",
+   "status": "machine",
+   "text": [
+    "46. — In the turmoil caused by the upheaval of the waters, many animals perished; others, to escape the flood, withdrew to high places, into caves and crevices, where they perished in masses, either by hunger, or by devouring one another, or perhaps also by the irruption of the waters into the places where they had taken refuge, and from which they had not been able to escape. Thus is explained the great quantity of bones of various animals, carnivorous and others, that are found pell-mell in certain caves, called for this reason bone caves or bone breccias. They are found there most often under the stalagmites. In some, the bones would seem to have been carried there by the current of the waters (1)."
+   ]
+  },
+  "n47": {
+   "source": "b7af9b9bcf037824",
+   "status": "machine",
+   "text": [
+    "47. — Once equilibrium had been reestablished on the surface of the globe, animal and vegetable life promptly resumed its course. The ground, made firm again, had taken a more stable settled place; the purer air suited more delicate organs. The sun, which was shining with all its brightness through a limpid atmosphere, spread, along with light, a heat less suffocating and more vivifying than that of the interior furnace. The earth was being peopled with animals less fierce and more sociable; the more succulent plants offered a less coarse food; everything, finally, was prepared on the earth for the new guest who was to inhabit it. It was then that man appeared, the last being of creation, the one whose intelligence was henceforth to contribute to general progress, while progressing himself."
+   ]
+  },
+  "n48": {
+   "source": "75c77913e6b45905",
+   "status": "machine",
+   "text": [
+    "48. — Has man really existed on the earth only since the diluvian period, or did he appear before that time? This question is much debated today, but its solution, whatever it may be, has only a secondary importance, for it would change nothing in the whole of the established facts.",
+    "What had made people think that the appearance of men is later than the deluge is that no authentic trace had been found of his existence during the earlier period. The bones discovered in various places, and which made people believe in the existence of a supposed race of antediluvian giants, have been recognized to be bones of elephants.",
+    "What is not doubtful is that man did not exist either in the primary period, or in that of transition, or in the secondary period, not only because no trace of him is found there, but because the conditions of vitality did not exist for him. If he appeared in the tertiary period, it can be only toward the end, and even then he must have been little multiplied; otherwise, since the most delicate vestiges are found of so great a number of animals that lived at that time, one would not understand that men had left no indication of their presence, either by the remains of the body, or by some works or other.",
+    "Besides, the diluvian period, having been short, did not bring notable changes in the climatic and atmospheric conditions; the animals and the plants were also the same before as after; there is therefore no material impossibility in the appearance of man having preceded this great cataclysm; the presence of the monkey at that time adds to the probability of the fact, which recent discoveries appear to confirm (1).",
+    "> (1) See the works of Mr. Boucher de Perthes.",
+    "However that may be, whether man appeared or not before the great universal deluge, it is certain that his role as humanity really began to take shape only in the postdiluvian period; it can therefore be considered as characterized by his presence."
+   ]
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "language": "en",
+ "chapter": "genesis-chapitre-10",
+ "title": "Origin of living beings",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-01",
+ "sections": {
+  "PREMIÈRE FORMATION DES ÊTRES VIVANTS.": "FIRST FORMATION OF LIVING BEINGS.",
+  "PRINCIPE VITAL.": "VITAL PRINCIPLE.",
+  "GÉNÉRATION SPONTANÉE.": "SPONTANEOUS GENERATION.",
+  "ÉCHELLE DES ÊTRES CORPORELS.": "SCALE OF BODILY BEINGS.",
+  "L'HOMME": "MAN"
+ },
+ "passages": {
+  "p1": {
+   "source": "7162ad5c8fd2144e",
+   "status": "machine",
+   "text": [
+    "*First formation of living beings. — Vital principle. — Spontaneous generation. — Scale of bodily beings. — Man.*"
+   ]
+  },
+  "n1": {
+   "source": "748388f653d31bb9",
+   "status": "machine",
+   "text": [
+    "1. — There was a time when animals did not exist, therefore they had a beginning. Each species was seen to appear as the globe acquired the conditions necessary for its existence: that is what is certain. How were the first individuals of each species formed? One understands that, a first couple being given, individuals multiplied; but this first couple, where did it come from? That is one of those mysteries that belong to the principle of things and about which one can make only hypotheses. If science cannot yet completely resolve the problem, it can at least put us on the path."
+   ]
+  },
+  "n2": {
+   "source": "f2ccb9b6bdef38b8",
+   "status": "machine",
+   "text": [
+    "2. — A first question that presents itself is this: Did each animal species come from a first couple or from several couples created or, if one will, germinated simultaneously in different places?",
+    "This last supposition is the more probable; one can even say that it follows from observation. Indeed, there exists in one same species an infinite variety of kinds that are distinguished by characters more or less marked. There was needed, of all necessity, at least one type for each variety, suited to the surroundings in which it was called to live, since each reproduces itself identically the same.",
+    "On the other hand, the life of an individual, above all of an individual being born, is subject to so many chances that a whole creation might have been compromised without the plurality of the original types, which would not have been in accordance with divine foresight. Besides, if a type was able to form at one point, there is no reason why it should not have formed at several points by the same cause.",
+    "Finally, the observation of the geological layers attests the presence, in ground of the same formation, and this in enormous proportions, of the same species at the most distant points of the globe. This multiplication, so general and in a way contemporary, would have been impossible with a single original type.",
+    "Everything therefore combines to prove that there was simultaneous and multiple creation of the first couples of each animal and plant species."
+   ]
+  },
+  "n3": {
+   "source": "f897a6f4dcf5ea6b",
+   "status": "machine",
+   "text": [
+    "3. — The formation of the first living beings can be deduced, by analogy, from the same law according to which inorganic bodies were formed, and are formed every day. As one goes deeply into the laws of nature, one sees their workings, which, at first glance, appear so complicated, become simpler and merge into the great law of unity that presides over the whole work of creation. This will be better understood when one has understood the formation of inorganic bodies, which is its first degree."
+   ]
+  },
+  "n4": {
+   "source": "a553bfc52ae77f07",
+   "status": "machine",
+   "text": [
+    "4. — Chemistry considers as elementary a certain number of substances, such as: oxygen, hydrogen, nitrogen, carbon, chlorine, iodine, fluorine, sulfur, phosphorus and all the metals. By their combination, they form compound bodies: oxides, acids, alkalis, salts and the innumerable varieties that result from the combination of these.",
+    "The combination of two bodies to form a third requires a particular concurrence of circumstances: either a determinate degree of heat, of dryness or of moisture, or movement or rest, or an electric current, etc. If these conditions do not exist, the combination does not take place."
+   ]
+  },
+  "n5": {
+   "source": "66632b9972535b35",
+   "status": "machine",
+   "text": [
+    "5. — When there is combination, the component bodies lose their characteristic properties, whereas the compound that results from it possesses new ones, different from those of the first. It is thus, for example, that oxygen and hydrogen, which are invisible gases, being combined chemically, form water, which is liquid, solid or vaporous, according to the temperature. In water there is no longer, properly speaking, oxygen and hydrogen, but a new body; when this water is decomposed, the two gases, become free again, recover their properties, and there is no more water. The same quantity of water can thus be alternately decomposed and recomposed to infinity.",
+    "In simple mixture there is no production of a new body, and the mixed principles keep their intrinsic properties, which are simply weakened, as is the case with wine mixed with water. Thus it is that a mixture of 21 parts of oxygen and 79 parts of nitrogen forms breathable air, whereas a chemical combination of 5 parts of oxygen to 2 of nitrogen produces nitric acid."
+   ]
+  },
+  "n6": {
+   "source": "b03ccdfe4adbd40e",
+   "status": "machine",
+   "text": [
+    "6. — The composition and the decomposition of bodies take place as a result of the degree of affinity that the elementary principles have for one another. The formation of water, for example, results from the reciprocal affinity of oxygen and hydrogen; but if one puts in contact with water a body having more affinity for oxygen than the latter has for hydrogen, the water is decomposed; the oxygen is absorbed, the hydrogen becomes free, and there is no more water."
+   ]
+  },
+  "n7": {
+   "source": "c45ad599a23e5de3",
+   "status": "machine",
+   "text": [
+    "7. — Compound bodies always form in definite proportions, that is to say, by the combination of a determinate quantity of the constituent principles. Thus, to form water one part of oxygen and two of hydrogen are needed. Even if one put, in the same conditions, a greater proportion of the one or the other of the two gases, there would always be only the required quantity absorbed, and the surplus would remain free. If, in other conditions, there are two parts of oxygen combined with two of hydrogen, instead of water one obtains deutoxide of hydrogen, a corrosive liquid, formed nevertheless of the same elements as water, but in another proportion."
+   ]
+  },
+  "n8": {
+   "source": "02a6532a75ca7913",
+   "status": "machine",
+   "text": [
+    "8. — Such is, in few words, the law that presides over the formation of all the bodies of nature. The innumerable variety of these bodies results from a very small number of elementary principles combined in different proportions.",
+    "Thus oxygen combined in certain proportions with carbon, sulfur, phosphorus, forms carbonic, sulfuric, phosphoric acids; oxygen and iron form oxide of iron or rust; oxygen and lead, both inoffensive, give rise to the oxides of lead, such as litharge, white lead, red lead, which are poisonous. Oxygen, with the metals called calcium, sodium, potassium, forms lime, soda, potash. Lime united with carbonic acid forms the carbonates of lime or calcareous stones, such as marble, chalk, building stone, the stalactites of grottoes; united with sulfuric acid, it forms sulfate of lime or plaster, and alabaster; with phosphoric acid: phosphate of lime, the solid base of bones; hydrogen and chlorine form hydrochloric acid; hydrochloric acid and soda form hydrochlorate of soda or sea salt."
+   ]
+  },
+  "n9": {
+   "source": "022d830a041e87f4",
+   "status": "machine",
+   "text": [
+    "9. — All these combinations, and thousands of others, are obtained artificially on a small scale in chemistry laboratories; they take place spontaneously on a large scale in the great laboratory of nature.",
+    "The earth, in its beginning, did not contain these combined substances, but only their volatilized constituent principles. When calcareous and other earths, become stony in time, were deposited on its surface, they did not exist fully formed; but in the air were found, in the gaseous state, all the primitive substances; these substances, precipitated by the effect of the cooling, under the sway of favorable circumstances, combined according to the degree of their molecular affinity; it was then that the different varieties of carbonates, of sulfates, etc., were formed, at first in solution in the waters, then deposited on the surface of the ground.",
+    "Let us suppose that, by some cause or other, the earth came back to its state of primitive incandescence, all this would be decomposed; the elements would separate; all the fusible substances would melt; all those that are volatilizable would be volatilized. Then a second cooling would bring about a new precipitation, and the old combinations would form anew."
+   ]
+  },
+  "n10": {
+   "source": "ba9ba66bc15ba4d8",
+   "status": "machine",
+   "text": [
+    "10. — These considerations prove how necessary chemistry was for the understanding of Genesis. Before the knowledge of the laws of molecular affinity, it was impossible to understand the formation of the earth. This science has lit up the question with an entirely new light, as astronomy and geology have done from other points of view."
+   ]
+  },
+  "n11": {
+   "source": "0fd3c36ed0c53dff",
+   "status": "machine",
+   "text": [
+    "11. — In the formation of solid bodies, one of the most remarkable phenomena is that of crystallization, which consists in the regular form that certain substances take on when they pass from the liquid or gaseous state to the solid state. This form, which varies according to the nature of the substance, is generally that of geometrical solids, such as the prism, the rhomboid, the cube, the pyramid. Everyone knows the crystals of rock candy; rock crystals, or crystallized silica, are six-sided prisms ended by an equally hexagonal pyramid. The diamond is pure carbon or crystallized coal. The designs that are produced on windowpanes in winter are due to the crystallization of water vapor in the form of prismatic needles.",
+    "The regular arrangement of crystals is due to the particular form of the molecules of each body; these particles, infinitely small for us, but which none the less occupy a certain space, drawn toward one another by molecular attraction, arrange themselves and are placed side by side, according to the requirement of their form, so as to take each its place around the nucleus or first center of attraction and to form a symmetrical whole.",
+    "Crystallization takes place only under the sway of certain favorable circumstances, outside which it cannot take place; the degree of temperature and rest are essential conditions. One understands that too strong a heat, keeping the molecules apart, would not allow them to condense, and that, since agitation prevents their symmetrical arrangement, they would form only a confused and irregular mass, and hence no crystallization properly so called."
+   ]
+  },
+  "n12": {
+   "source": "a9ecc8cebc38b40f",
+   "status": "machine",
+   "text": [
+    "12. — The law that presides over the formation of minerals leads naturally to the formation of organic bodies.",
+    "Chemical analysis shows us all vegetable and animal substances as composed of the same elements as inorganic bodies. Those of these elements that play the principal role are oxygen, hydrogen, nitrogen and carbon; the others are found there only accessorily. As in the mineral kingdom, the difference of proportion in the combination of these elements produces all the varieties of organic substances and their diverse properties, such as: muscles, bones, blood, bile, nerves, cerebral matter, fat, in animals; sap, wood, leaves, fruits, essences, oils, resins, etc., in plants. Thus, into the formation of animals and plants there enters no special body that is not equally found in the mineral kingdom (1).",
+    "> (1) The table below, of the analysis of some substances, shows the difference of properties that results from the mere difference in the proportion of the constituent elements. Out of 100 parts:\n>\n> | | Carbon. | Hydrog. | Oxygen. | Nitrogen. |\n|---|---|---|---|---|\n| Cane sugar | 42.470 | 6.900 | 50.630 | » |\n| Grape sugar | 36.710 | 6.780 | 56.510 | » |\n| Alcohol | 51.980 | 13.700 | 34.320 | » |\n| Olive oil | 77.210 | 13.360 | 9.430 | » |\n| Walnut oil | 79.774 | 10.570 | 9.122 | 0.534 |\n| Fat | 78.996 | 11.700 | 9.304 | » |\n| Fibrin | 53.360 | 7.021 | 19.685 | 19.934 |"
+   ]
+  },
+  "n13": {
+   "source": "4c17cb87a37a287b",
+   "status": "machine",
+   "text": [
+    "13. — A few everyday examples will make understood the transformations that take place in the organic kingdom by the mere modification of the constituent elements.",
+    "In the juice of the grape, there is as yet neither wine nor alcohol, but simply water and sugar. When this juice has arrived at maturity and is placed in favorable circumstances, there is produced in it an inner working to which the name of fermentation is given. In this working a part of the sugar is decomposed; the oxygen, the hydrogen and the carbon separate and combine in the proportions required to make alcohol; so that in drinking grape juice, one does not really drink alcohol, since it does not yet exist.",
+    "In the bread and the vegetables that we eat, there is certainly neither flesh, nor blood, nor bone, nor bile, nor cerebral matter, and yet these same foods, by being decomposed and recomposed by the work of digestion, are going to produce these different substances by the mere transmutation of their constituent elements.",
+    "In the seed of a tree, there is likewise neither wood, nor leaves, nor flowers, nor fruits, and it is a childish error to believe that the entire tree, in microscopic form, is in the seed; there is not even, by a long way, in this seed the quantity of oxygen, of hydrogen and of carbon necessary to form one leaf of the tree. The seed contains a germ that opens when it is in favorable conditions; this germ grows through the juices that it draws from the earth and the gases that it breathes in from the air; these juices, which are neither wood, nor leaves, nor flowers, nor fruits, by seeping into the plant, form its sap, as foods, in animals, form blood. This sap, carried by circulation into all the parts of the plant, according to the organs at which it ends and where it undergoes a special elaboration, is transformed into wood, leaves, fruits, as blood is transformed into flesh, bone, bile, etc., etc., and yet they are always the same elements: oxygen, hydrogen, nitrogen and carbon, diversely combined."
+   ]
+  },
+  "n14": {
+   "source": "b821e212a5f86730",
+   "status": "machine",
+   "text": [
+    "14. — The different combinations of the elements for the formation of mineral, vegetable and animal substances can therefore take place only in favorable surroundings and in favorable circumstances; outside these circumstances, the elementary principles are in a sort of inertia. But, once the circumstances are favorable, a work of elaboration begins; the molecules enter into movement, they stir, attract one another, draw near, separate by virtue of the law of affinities, and, by their multiple combinations, compose the infinite variety of substances. Let these conditions cease, and the work is suddenly stopped, to begin again when they present themselves anew. It is thus that vegetation quickens, slows, ceases and resumes, under the action of heat, of light, of moisture, of cold or of dryness; that such and such a plant prospers in one climate or in one soil, and wilts or perishes in another."
+   ]
+  },
+  "n15": {
+   "source": "d8b29fd0b57cad11",
+   "status": "machine",
+   "text": [
+    "15. — What happens daily before our eyes can put us on the track of what happened at the origin of time, for the laws of nature are always the same.",
+    "Since the constituent elements of organic beings and of inorganic beings are the same; since we see them unceasingly, under the sway of certain circumstances, form stones, plants and fruits, one can conclude from this that the bodies of the first living beings were formed like the first stones, by the gathering of the elementary molecules by virtue of the law of affinity, as the conditions of vitality of the globe became favorable to this or that species.",
+    "The similarity of form and of colors, in the reproduction of the individuals of each species, can be compared to the similarity of form of each species of crystal. The molecules, placing themselves side by side under the sway of the same law, produce an analogous whole."
+   ]
+  },
+  "n16": {
+   "source": "bcd8b5efa68a3b83",
+   "status": "machine",
+   "text": [
+    "16. — In saying that plants and animals are formed of the same constituent principles as minerals, one must understand it in the exclusively material sense: and so it is here a question only of the body.",
+    "Without speaking of the intelligent principle, which is a question apart, there is in organic matter a special principle, which cannot be grasped, and which it has not yet been possible to define: it is the vital principle. This principle, which is active in the living being, is extinct in the dead being, but it none the less gives to the substance characteristic properties that distinguish it from inorganic substances. Chemistry, which decomposes and recomposes most inorganic bodies, has been able to decompose organic bodies, but has never managed to reconstitute even a dead leaf, evident proof that there is in organic bodies something that does not exist in the others."
+   ]
+  },
+  "n17": {
+   "source": "cfc5a22fd0826bca",
+   "status": "machine",
+   "text": [
+    "17. — Is the vital principle something distinct, having an existence of its own? Or else, to fit into the system of the unity of the generating element, is it only a particular state, one of the modifications of the universal cosmic fluid, which becomes principle of life, as it becomes light, fire, heat, electricity? It is in this last sense that the question is resolved by the communications reported above. (Chap. VI, General uranography).",
+    "But, whatever opinion one may form about the nature of the vital principle, it exists, since its effects are seen. One can therefore logically admit that, in forming, organic beings assimilated to themselves the vital principle that was necessary to their destination; or, if one will, that this principle developed in each individual by the very effect of the combination of the elements, as one sees, under the sway of certain circumstances, heat, light and electricity develop."
+   ]
+  },
+  "n18": {
+   "source": "14f1b98ff8102316",
+   "status": "machine",
+   "text": [
+    "18. — Oxygen, hydrogen, nitrogen and carbon, by combining without the vital principle, would have formed only a mineral or inorganic body; the vital principle, modifying the molecular constitution of this body, gives it special properties. Instead of a mineral molecule, one has a molecule of organic matter.",
+    "The activity of the vital principle is maintained during life by the action of the play of the organs, as heat is by the movement of rotation of a wheel; let this action cease through death, and the vital principle is extinguished, like heat, when the wheel ceases to turn. But the effect produced on the molecular state of the body by the vital principle subsists after the extinction of this principle, as the carbonization of wood persists after the extinction of the heat and the cessation of the movement of the wheel. In the analysis of organic bodies, chemistry does find the constituent elements: oxygen, hydrogen, nitrogen and carbon, but it cannot reconstitute those bodies, because, the cause no longer existing, it cannot reproduce the effect, whereas it can reconstitute a stone."
+   ]
+  },
+  "n19": {
+   "source": "b303ad307bb01a5f",
+   "status": "machine",
+   "text": [
+    "19. — We have taken for comparison the heat developed by the movement of a wheel, because it is a common effect, known to everyone, and easier to understand; but it would have been more exact to say that, in the combination of the elements to form organic bodies, electricity is developed. Organic bodies would thus be true electric batteries that function so long as the elements of these batteries are in the conditions required to produce electricity: this is life; that stop when these conditions cease: this is death. According to this, the vital principle would be none other than the particular kind of electricity designated under the name of animal electricity, released during life by the action of the organs, and whose production is stopped at death by the cessation of this action."
+   ]
+  },
+  "n20": {
+   "source": "38a257c179e08a6b",
+   "status": "machine",
+   "text": [
+    "20. — People naturally wonder why living beings are no longer formed in the same conditions as the first that appeared on the earth.",
+    "The question of spontaneous generation, which occupies science today, although still diversely resolved, cannot fail to shed light on this subject. The problem proposed is this: Are organic beings formed spontaneously in our days by the mere union of the constituent elements, without prior germs produced by ordinary generation, in other words without fathers or mothers?",
+    "The partisans of spontaneous generation answer affirmatively, and rest upon direct observations that seem conclusive. Others think that all living beings reproduce themselves one from another, and rest upon this fact, established by experience, that the germs of certain plant and animal species, being scattered, can keep a latent vitality for a considerable time, until circumstances are favorable to their opening. This opinion still leaves the question of the formation of the first types of each species standing."
+   ]
+  },
+  "n21": {
+   "source": "68088415ed5859f8",
+   "status": "machine",
+   "text": [
+    "21. — Without discussing the two theories, it is fitting to note that the principle of spontaneous generation can evidently apply only to the beings of the lowest orders of the vegetable kingdom and of the animal kingdom, to those in which life begins to dawn, and whose extremely simple organism is in a way rudimentary, These are in fact the first that appeared on the earth, and whose generation must have been spontaneous. We would thus be witnessing a permanent creation analogous to the one that took place in the first ages of the world."
+   ]
+  },
+  "n22": {
+   "source": "72cfddd8dbed8dcb",
+   "status": "machine",
+   "text": [
+    "22. — But then, why are beings of a complex organization not seen to form in the same manner? These beings have not always existed, that is a positive fact, therefore they had a beginning. If moss, lichen, the zoophyte, the infusorian, intestinal worms and others can be produced spontaneously, why is it not the same with trees, fishes, dogs, horses?",
+    "Here the investigations stop for the moment; the guiding thread is lost, and, until it is found, the field is open to hypotheses; it would therefore be imprudent and premature to give theories as absolute truths."
+   ]
+  },
+  "n23": {
+   "source": "5066ff2f562cd12e",
+   "status": "machine",
+   "text": [
+    "23. — If the fact of spontaneous generation is demonstrated, however limited it may be, it is none the less a capital fact, a marker set down that can put us on the track of new observations. If complex organic beings are not produced in this manner, who knows how they began? Who knows the secret of all transformations? When one sees the oak and the acorn, who can say whether a mysterious bond does not exist from the polyp to the elephant?",
+    "Let us leave to time the care of bringing light to the bottom of this abyss, if one day it can be sounded. This knowledge is interesting, no doubt, from the point of view of pure science, but it is not of the kind that influences the destinies of man."
+   ]
+  },
+  "n24": {
+   "source": "8ce454b54031bf30",
+   "status": "machine",
+   "text": [
+    "24. — Between the vegetable kingdom and the animal kingdom, there is no clearly marked boundary. On the confines of the two kingdoms are the zoophytes or animal-plants, whose name indicates that they have something of both: they are the connecting link.",
+    "Like animals, plants are born, live, grow, feed, breathe, reproduce and die. Like them, in order to live, they need light, heat and water; if they are deprived of these, they wilt and die; the absorption of foul air and of deleterious substances poisons them. Their most marked distinctive character is to be attached to the soil and to draw their food from it without moving from place to place.",
+    "The zoophyte has the outward appearance of the plant; as a plant, it holds to the soil; as an animal, life in it is more pronounced; it draws its food from the surrounding medium.",
+    "One degree higher, the animal is free and goes to seek its food; these are first the innumerable varieties of polyps with gelatinous bodies, without very distinct organs, and which differ from plants only by locomotion; then come, in the order of the development of the organs, of vital activity and of instinct: the helminths or intestinal worms; the mollusks, fleshy animals, without bones, some of which are naked like slugs, octopuses or devilfish, and others are provided with shells like snails, oysters; the crustaceans, whose skin is clothed with a hard crust like crayfish, lobsters; the insects, in which life takes on a prodigious activity and the industrious instinct is manifested, like the ant, the bee, the spider. Some undergo a metamorphosis, like the caterpillar, which is transformed into an elegant butterfly. Then comes the order of the vertebrates, animals with a bony framework, which comprises the fishes, the reptiles, the birds, and finally the mammals, whose organization is the most complete."
+   ]
+  },
+  "n25": {
+   "source": "0fd8742fc4776194",
+   "status": "machine",
+   "text": [
+    "25. — From the bodily and purely anatomical point of view, man belongs to the class of mammals, from which he differs only by shades in the outward form; for the rest, the same chemical composition as all animals, the same organs, the same functions and the same modes of nutrition, respiration, secretion, reproduction; he is born, he lives, he dies in the same conditions, and at his death his body is decomposed like that of all that lives. There is not in his blood, in his flesh, in his bones, one atom more or less than in the body of animals; like these, in dying, he gives back to the earth the oxygen, the hydrogen, the nitrogen and the carbon that had combined to form him, and that are going, by new combinations, to form new mineral, vegetable and animal bodies. The analogy is so great that his organic functions are studied on certain animals, when the experiments cannot be made on himself."
+   ]
+  },
+  "n26": {
+   "source": "e1438b6e5c592fc2",
+   "status": "machine",
+   "text": [
+    "26. — In the class of mammals, man belongs to the order of the bimanes. Immediately below him come the quadrumanes (animals with four hands) or monkeys, some of which, like the orangutan, the chimpanzee, the jocko, have certain of the ways of man, to such a point that they were long designated under the name of men of the woods; like him, they walk upright, use a stick, and carry food to their mouth with the hand, characteristic signs."
+   ]
+  },
+  "n27": {
+   "source": "d070cd44dbb790eb",
+   "status": "machine",
+   "text": [
+    "27. — However little one observes the scale of living beings from the point of view of the organism, one recognizes that, from the lichen to the tree, and from the zoophyte to man, there is a chain rising by degrees without a break in continuity, and all of whose links have a point of contact with the preceding link; in following step by step the series of beings, one would say that each species is an improvement, a transformation of the species immediately below. Since the body of man is in conditions identical with those of other bodies, chemically and constitutionally, since it is born, lives and dies in the same manner, it must have been formed in the same conditions."
+   ]
+  },
+  "n28": {
+   "source": "c3adae71c2a59a2b",
+   "status": "machine",
+   "text": [
+    "28. — Whatever it may cost his pride, man must resign himself to seeing in his material body only the last link of animality on the earth. The inexorable argument of the facts is there, against which he would protest in vain.",
+    "But the more the body diminishes in value in his eyes, the more the spiritual principle grows in importance; if the first puts him on the level of the brute, the second raises him to an immeasurable height. We see the circle where the animal stops: we do not see the limit that the Spirit of man can attain."
+   ]
+  },
+  "n29": {
+   "source": "22905c38edc2689b",
+   "status": "machine",
+   "text": [
+    "29. — Materialism can see by this that Spiritism, far from dreading the discoveries of science and its positivism, goes to meet them and invites them, because it is certain that the spiritual principle, which has an existence of its own, can suffer no harm from them."
+   ]
+  }
+ }
+}
