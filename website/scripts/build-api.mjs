@@ -54,7 +54,7 @@ const books = BOOKS.map(b => {
     const info = { id: c.id, title: { fr: c.t, ...TITLES[c.id] }, first_number: c.lo, last_number: c.hi, url: `chapters/${c.id}.json` };
     const list = rowsOf.get(c.id).map(r => ({ id: r.id, number: r.n || null, section: r.h || null, text: r.t.join('\n\n'), fingerprint: fingerprint(r.t.join('\n\n')) })); passages += list.length;
     write(info.url, { ...info, url: undefined, book: b.id, edition: c.e, pages: c.pp, language: 'fr', licence, translations: languages.filter(l => done[l.code].has(c.id)).map(l => ({ language: l.code, url: `${l.code}/chapters/${c.id}.json` })), passages: list }); return info; });
-  const info = { id: b.id, title: { fr: b.fr, en: b.en, pt: b.pt, es: b.es }, author: 'Allan Kardec', year: b.y, edition, language: 'fr', licence };
+  const info = { id: b.id, title: { fr: b.fr, en: b.en, pt: b.pt, es: b.es, fil: b.fil }, author: 'Allan Kardec', year: b.y, edition, language: 'fr', licence };
   write(`books/${b.id}.json`, { ...info, chapters });
   for (const { code } of languages) {
     const lists = [], rows = chapters.map(c => {
@@ -68,7 +68,7 @@ const books = BOOKS.map(b => {
   }
   return { ...info, url: `books/${b.id}.json` };
 });
-write('books.json', { version: 1, note: 'Book text is the original French. Chapter titles in en, pt and es are translations made for this project.', languages_url: 'languages.json', books });
+write('books.json', { version: 1, note: 'Book text is the original French. Chapter titles in en, pt, es and fil are translations made for this project.', languages_url: 'languages.json', books });
 write('languages.json', { version: 1, note: 'machine: translated by AI. checked: also compared with the French, and a person found few errors in a sample. reviewed: a person fluent in both languages read this exact passage.',
   languages: [{ code: 'fr', name: 'Français', original: true, url: 'books.json' }, ...languages.map(l => ({ ...l, original: false, available: progress[l.code].some(b => b.translated), books: progress[l.code] }))] });
 console.log(books.length, 'books,', toc.length, 'chapters,', passages, 'passages');

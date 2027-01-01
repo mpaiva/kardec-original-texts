@@ -1,9 +1,10 @@
-// Search that runs in the reader's browser. It turns everyday words in four languages into French words.
+// Search that runs in the reader's browser. It turns everyday words in five languages into French words.
 const fold = s => s.toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").replace(/[\s\u00a0\u202f]+/g, ' ');
 const STOP = new Set(fold(`the a an of to in on is are was do does did what why how who when where can could we i you he she it they my our your and or but not about with for from by be have has had tell me kardec allan say says said think happens happen there this that spiritism spiritisme espiritismo
 o os as um uma de do da dos das em no na nos nas que por porque como quem quando onde podemos posso pode eu nos voce ele ela e ou mas nao sobre com para ser e sao foi tem acontece diz disse meu minha isso este
 el los las un una del al y es son lo se si su sus mi con puede puedo pasa cual cuales dice dijo hay
-mon ma mes ton ta tes son sa ses leur notre votre me te se minha seu sua nosso nossa esta estan le la les un une des du au aux et est sont ce cet cette que qui quoi quel quelle pourquoi comment ou peut on nous vous je il elle ils dans sur pour par avec sans ne pas plus devient dit selon apres before after depois despues`).split(/\s+/));
+mon ma mes ton ta tes son sa ses leur notre votre me te se minha seu sua nosso nossa esta estan le la les un une des du au aux et est sont ce cet cette que qui quoi quel quelle pourquoi comment ou peut on nous vous je il elle ils dans sur pour par avec sans ne pas plus devient dit selon apres before after depois despues
+ang mga sa ay at ng na kay si ni ano bakit paano sino saan nasaan kailan ba tayo ako ikaw kami kayo sila siya natin namin ninyo nila akin atin aking ating iyong may mayroon kung para tungkol ito iyon dito hindi maaari maaaring dapat lahat isang isa nang mula`).split(/\s+/));
 const Search = {
   all: [], byId: new Map(), df: new Map(),
   add(rows) { for (const r of rows) { r.x = fold(r.h + ' ' + r.t.join(' ')); this.all.push(r); this.byId.set(r.id, r); } },
