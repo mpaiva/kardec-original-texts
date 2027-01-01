@@ -208,8 +208,19 @@ Marks.init();
 $('lang').addEventListener('change', e => { lang = e.target.value; store.set('lang', lang); render(); saveOffline(); });
 // Keeps the books and the translations of this language on the device. On claude.ai the page is not a website of its own, so this is skipped.
 const saveOffline = () => { if (navigator.serviceWorker && !window.claude && !navigator.connection?.saveData) navigator.serviceWorker.ready.then(r => r.active.postMessage({ save: lang })); };
-addEventListener('load', () => { if (!navigator.serviceWorker || window.claude) return; navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(saveOffline).catch(() => {}); });
-addEventListener('hashchange', render); Tr.on = store.get('fr') !== '1';
+// A new version of the website loads in the background. The page then starts again with it: at once if the reader has not
+// touched anything yet, or else when they open another page, so that nobody loses their place or what they typed.
+let touched = false, newer = false; const busy = () => draft || chat.length || Marks.box?.open || Share.box?.open;
+for (const k of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(k, () => touched = true, { once: true, passive: true });
+addEventListener('load', async () => {
+  const sw = navigator.serviceWorker; if (!sw || window.claude) return; let first = !sw.controller; // at the first visit there is no older version
+  sw.addEventListener('controllerchange', () => { if (first) return first = false; newer = true; if (!touched && !busy()) location.reload(); });
+  try {
+    const reg = await sw.register('sw.js', { updateViaCache: 'none' }); saveOffline(); let last = Date.now();
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > 6e5) { last = Date.now(); reg.update().catch(() => {}); } }); // a tab that stays open for days
+  } catch {}
+});
+addEventListener('hashchange', () => newer && !busy() ? location.reload() : render()); Tr.on = store.get('fr') !== '1';
 window.claude?.hot?.snapshot?.(() => ({ draft }));
 (async () => {
   draft = window.claude?.hot?.data?.draft || ''; Ask.init().then(s => { if (s) $('ailine')?.removeAttribute('hidden'); });

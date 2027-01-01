@@ -38,17 +38,23 @@ const Marks = {
     return { k: over[0]?.k || Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id, l, parts: [...by.values()].sort((a, z) => a.i - z.i).map(p => ({ ...p, t: host(p.i).textContent.slice(p.s, p.e) })), note: over.map(m => m.note).filter(Boolean).join('\n'), over: over.map(m => m.k), saved: over.length > 0 };
   },
   fromSelection() {
-    const s = getSelection(); if (!s.rangeCount || s.isCollapsed) return null; const r = s.getRangeAt(0), up = n => (n.nodeType === 1 ? n : n.parentElement).closest('.k-passage');
-    const box = up(r.startContainer), v = box && this.views.get(box.id); if (!v) return null; const parts = [];
+    const s = getSelection(); if (!s.rangeCount || s.isCollapsed) return null; const r = s.getRangeAt(0);
+    // The selection may start outside the text, on a heading or a button, so this takes the first passage with selected words.
+    const near = [...this.views].filter(([, v]) => v.units.some(u => r.intersectsNode(u.host))); if (near.length > 4) return null; // the whole page was selected
+    for (const [id, v] of near) { const parts = this.partsOf(r, v); if (parts.length) return { id, parts, rect: r.getBoundingClientRect() }; }
+    return null;
+  },
+  partsOf(r, v) {
+    const parts = [];
     v.units.forEach((u, i) => {
-      if (!r.intersectsNode(u.host)) return; const all = document.createRange(); all.selectNodeContents(u.host); const text = u.host.textContent;
+      if (!r.intersectsNode(u.host)) return; const text = u.host.textContent;
       const to = (n, o) => { const q = document.createRange(); q.setStart(u.host, 0); q.setEnd(n, o); return q.toString().length; };
       let a = u.host.contains(r.startContainer) ? to(r.startContainer, r.startOffset) : 0, b = u.host.contains(r.endContainer) ? to(r.endContainer, r.endOffset) : text.length;
       while (a < b && /\s/.test(text[a])) a++; while (b > a && /\s/.test(text[b - 1])) b--;
       const letter = k => /[\p{L}\p{N}]/u.test(text[k] || ''); if (a < b) { while (letter(a - 1) && letter(a)) a--; while (letter(b - 1) && letter(b)) b++; } // whole words only
       if (a < b) parts.push({ i, s: a, e: b });
     });
-    return parts.length ? { id: box.id, parts, rect: r.getBoundingClientRect() } : null;
+    return parts;
   },
   // The bar that appears when words are selected: near them with a mouse, at the bottom of the screen with a finger, away from the phone's own menu.
   bar() {
