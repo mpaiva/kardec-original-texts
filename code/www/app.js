@@ -282,6 +282,11 @@ $('goto').querySelector('form').onsubmit = (e) => { e.preventDefault(); const n 
 $('moving').onchange = (e) => { S.sky = e.target.checked; keep('sky', S.sky); heaven.run(S.sky); };
 $('smaller').onclick = () => setSize(S.size - 1); $('larger').onclick = () => setSize(S.size + 1);
 $('install').onclick = async () => { const o = offer; offer = null; $('install').hidden = true; await o?.prompt(); };
+addEventListener('keydown', (e) => { // ⌘K on a Mac, Ctrl+K elsewhere
+  if (!(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey || e.key.toLowerCase() !== 'k') return; e.preventDefault(); if (e.repeat) return;
+  if ($('list').open && S.list === 'search') { $('query').focus(); $('query').select(); } else closePanel(() => openList('search'));
+});
+if (matchMedia('(hover: hover)').matches) $('openSearch').title = /Mac/.test(navigator.platform) ? '⌘K' : 'Ctrl+K';
 addEventListener('keydown', (e) => {
   if (document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || e.target.matches('input')) return;
   if (e.key === 'ArrowLeft') $('prev').click(); else if (e.key === 'ArrowRight') $('next').click();

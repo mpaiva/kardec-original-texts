@@ -14,6 +14,12 @@ const open = async (hash = '', more = {}) => {
   return { c, p, V, rest, drag, go };
 };
 const tests = {
+  async shortcut() {
+    const { c, p } = await open('#300'), focused = () => p.evaluate(() => document.querySelector('#list').open && document.activeElement.id === 'query');
+    await p.keyboard.press('Meta+k'); ok('command K opens the search', await focused()); await p.keyboard.type('jesus'); await p.keyboard.press('Meta+k'); ok('again: the words are selected', await p.evaluate(() => getSelection().toString() === 'jesus' || document.activeElement.selectionEnd === 5 && document.activeElement.selectionStart === 0));
+    await p.keyboard.press('Escape'); await p.keyboard.press('Escape'); await p.waitForTimeout(200); ok('escape empties the field, then closes it', !(await focused())); await p.keyboard.press('Control+k'); ok('control K too', await focused()); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    await p.click('#openMenu'); await p.keyboard.press('Control+k'); await p.waitForTimeout(300); ok('from the menu', await focused() && !(await p.isVisible('#menu'))); await p.keyboard.press('Escape'); await p.waitForTimeout(200); ok('one step back closes it', !(await p.$('dialog[open]'))); await c.close();
+  },
   async sky() {
     const look = async (p) => (await p.screenshot({ clip: { x: 0, y: 100, width: 390, height: 380 } })).toString('base64'), lively = async (p) => { const a = await look(p); await p.waitForTimeout(700); return a !== await look(p); };
     // The test browser may have no graphics chip, so the app is told to take what there is.
