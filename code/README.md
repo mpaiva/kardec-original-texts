@@ -12,7 +12,7 @@ Live at https://kardec.dev/code/. On your computer: `npm run book`, `npm run bui
 - `www/data`: the book, made by `npm run book` from the kardec.dev API.
 - `npm run build` writes `www/sw.js`, which makes the app work offline. Run it after every change in `www`.
 - `npm test` plays the app in a phone-size Chromium (set CHROME to its path). `test/webkit.py` does the main steps in Safari's engine.
-- `ios` and `android`: the store apps, made with Capacitor. `npm run native` copies `www` into them. Open `ios/App/App.xcodeproj` in Xcode (`npx cap open ios`) or `android` in Android Studio.
+- `ios` and `android`: the store apps, made with Capacitor. `npm run native` copies `www` into them (needs Node.js 24). Compiled for Android on 2027-01-02; not yet opened in Xcode. Open `ios/App/App.xcodeproj` in Xcode (`npx cap open ios`) or `android` in Android Studio.
 - `scripts/sky.py` draws the sky, from stars at question 1 to sunrise at 1019.
 
 ## Facts about the book
