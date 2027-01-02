@@ -1,0 +1,494 @@
+{
+ "language": "fil",
+ "chapter": "heaven-partie-2-chapitre-05",
+ "title": "Mga nagpatiwakal",
+ "translator": "Claude (claude-opus-5-6), from the French",
+ "date": "2027-01-02",
+ "sections": {
+  "LE SUICIDE DE LA SAMARITAINE.": "ANG NAGPATIWAKAL SA SAMARITAINE.",
+  "LE PÈRE ET LE CONSCRIT.": "ANG AMA AT ANG KINALAP NA KAWAL.",
+  "FRANÇOIS-SIMON LOUVET (du Havre).": "FRANÇOIS-SIMON LOUVET (ng Havre).",
+  "UNE MÈRE ET SON FILS.": "ISANG INA AT ANG KANIYANG ANAK NA LALAKI.",
+  "DOUBLE SUICIDE PAR AMOUR ET PAR DEVOIR.": "DOBLENG PAGPAPATIWAKAL DAHIL SA PAG-IBIG AT SA TUNGKULIN.",
+  "LOUIS ET LA PIQUEUSE DE BOTTINES.": "SI LOUIS AT ANG MANANAHI NG MGA BOTIN.",
+  "(Société spirite de Paris, août 1858.)": "(Samahang espiritista ng Paris, Agosto 1858.)",
+  "UN ATHÉE.": "ISANG ATEISTA.",
+  "M. FÉLICIEN.": "G. FÉLICIEN.",
+  "ANTOINE BELL.": "ANTOINE BELL."
+ },
+ "passages": {
+  "p1": {
+   "source": "93895b33518adf24",
+   "status": "machine",
+   "text": [
+    "Noong ika-7 ng Abril 1858, mga alas-siyete ng gabi, isang lalaking mga limampung taong gulang, at maayos ang kasuotan, ang humarap sa establisimyento ng Samaritaine, sa Paris, at nagpahanda ng isang paliguan. Dahil nagtaka ang tagapaglingkod, pagkaraan ng dalawang oras, na hindi tumatawag ang taong ito, nagpasiya siyang pumasok sa silid nito upang tingnan kung hindi maganda ang pakiramdam nito. Noon ay nasaksihan niya ang isang karumal-dumal na tanawin: ginilitan ng sawing ito ang sariling lalamunan gamit ang isang labaha, at humalo ang lahat ng dugo nito sa tubig ng paliguan. Dahil hindi natiyak ang pagkakakilanlan, dinala ang bangkay sa Morgue.",
+    "Ang Espiritu ng lalaking ito, na tinawag sa Samahan ng Paris anim na araw pagkatapos ng kaniyang kamatayan, ay nagbigay ng mga sumusunod na sagot:",
+    "1. Ebokasyon. (Sagot ng patnubay ng medyum.) Maghintay ka… naririyan siya.",
+    "2. Nasaan kayo ngayon? — S. Hindi ko alam… Sabihin ninyo sa akin, kung nasaan ako.",
+    "3. Nasa isang pagtitipon kayo ng mga taong nag-uukol ng pansin sa mga pag-aaral na espiritista at may kagandahang-loob sa inyo. — S. Sabihin ninyo sa akin kung buhay ako… Hindi ako makahinga sa kabaong."
+   ]
+  },
+  "p2": {
+   "source": "64780f86b24f0721",
+   "status": "machine",
+   "text": [
+    "4. Sino ang humimok sa inyong lumapit sa amin? — S. Nadama kong gumaan ang aking kalagayan.",
+    "5. Anong dahilan ang nagtulak sa inyong magpatiwakal? — S. Patay na ba ako?… Hindi nga… nananahan ako sa aking katawan… Hindi ninyo nalalaman kung gaano ako nagdurusa!… Hindi ako makahinga… Subukin nawa ng isang maawaing kamay na tapusin ako!",
+    "Ang kaniyang kaluluwa, bagaman nahiwalay na sa katawan, ay lubos pang nakalubog sa matatawag na ipuipo ng materyang pangkatawan; buhay na buhay pa ang mga ideyang makalupa; hindi siya naniniwalang patay na siya.",
+    "6. Bakit hindi kayo nag-iwan ng anumang bakas na makapagpapakilala sa inyo? — S. Iniwan ako; tinakasan ko ang pagdurusa upang matagpuan ang pagpapahirap.",
+    "7. Taglay pa ba ninyo ngayon ang gayon ding mga dahilan upang manatiling di-kilala? — S. Oo; huwag kayong maglagay ng isang nagbabagang bakal sa sugat na nagdurugo.",
+    "8. Nais ba ninyong sabihin sa amin ang inyong pangalan, ang inyong edad, ang inyong hanapbuhay, ang inyong tirahan? — S. Hindi… sa lahat ay hindi.",
+    "9. Mayroon ba kayong pamilya, asawa, mga anak? — S. Iniwan ako; walang nilalang na nagmamahal sa akin."
+   ]
+  },
+  "p3": {
+   "source": "00e5b73ecd1c0560",
+   "status": "machine",
+   "text": [
+    "10. Ano ang ginawa ninyo upang walang sinumang magmahal sa inyo? — S. Gaano karami ang gaya ko!… Ang isang tao ay maaaring maging iniwan sa gitna ng kaniyang pamilya, kapag walang pusong nagmamahal sa kaniya.",
+    "11. Sa sandaling isasagawa ninyo ang inyong pagpapatiwakal, hindi ba kayo nakaranas ng anumang pag-aatubili? — Nauhaw ako sa kamatayan… Hinintay ko ang pahinga.",
+    "12. Paano nangyaring hindi kayo pinatalikod ng pag-iisip sa hinaharap sa inyong balak? — S. Hindi na ako naniwala rito; wala na akong pag-asa. Ang hinaharap, ito ang pag-asa.",
+    "13. Ano ang mga pinagbulay-bulay ninyo sa sandaling nadama ninyong napapawi ang buhay sa inyo? — Hindi ako nagbulay-bulay; nakadama ako… Ngunit hindi pa napapawi ang aking buhay… nakatali ang aking kaluluwa sa aking katawan… Nadarama ko ang mga uod na kumakain sa akin.",
+    "14. Anong damdamin ang naranasan ninyo sa sandaling naging lubos na ang kamatayan? — S. Lubos na ba ito?",
+    "15. Ang sandali bang napapawi ang buhay sa inyo ay naging masakit? — S. Hindi gaanong masakit kaysa sa pagkatapos. Ang katawan lamang ang nagdusa."
+   ]
+  },
+  "p4": {
+   "source": "cf5c558723c4fabe",
+   "status": "machine",
+   "text": [
+    "16. (Sa Espiritu ni San Luis.) Ano ang ibig sabihin ng Espiritu sa pagsasabing ang sandali ng kamatayan ay hindi naging gaanong masakit kaysa sa pagkatapos. — S. Ibinababa ng Espiritu ang isang pasaning nagpapabigat sa kaniya; nadama niya ang sarap ng sakit.",
+    "17. Ang kalagayan bang ito ay laging kasunod ng pagpapatiwakal? — S. Oo; ang Espiritu ng nagpatiwakal ay nakatali sa kaniyang katawan hanggang sa hangganan ng kaniyang buhay; ang likas na kamatayan ay ang paglaya ng buhay: winawasak itong buo ng pagpapatiwakal.",
+    "18. Ganito rin ba ang kalagayang ito sa lahat ng kamatayang di-sinasadyang hindi nakasalalay sa kalooban, at nagpapaikli sa likas na tagal ng buhay? — S. Hindi… Ano ang ibig ninyong sabihin sa pagpapatiwakal? may sala lamang ang Espiritu sa kaniyang mga gawa.",
+    "Ang pag-aalinlangang ito sa kamatayan ay napakakaraniwan sa mga taong kamamatay pa lamang, at lalo na sa mga taong, sa panahon ng kanilang buhay, ay hindi nagtaas ng kanilang kaluluwa sa ibabaw ng materya. Ito ay isang penomenong kakatwa sa unang tingin, ngunit napakalikas na naipaliliwanag. Kung ang isang taong inilagay sa somnambulismo sa unang pagkakataon ay tatanungin kung natutulog siya, halos lagi siyang sumasagot ng hindi, at makatwiran ang kaniyang sagot: ang nagtatanong ang mali sa paglalagay ng tanong sa paggamit ng isang di-angkop na salita. Ang ideya ng tulog, sa ating karaniwang wika, ay nakatali sa paghinto ng lahat ng ating mga kakayahang pandama; ngayon, ang sonambulang nag-iisip, nakakikita at nakadarama, na may kamalayan sa kaniyang moral na kalayaan, ay hindi naniniwalang natutulog siya, at sa katunayan ay hindi siya natutulog, sa karaniwang kahulugan ng salita. Kaya siya sumasagot ng hindi hanggang sa masanay siya sa bagong paraang ito ng pag-unawa sa bagay. Gayon din sa taong kamamatay pa lamang; para sa kaniya, ang kamatayan ay ang pagkalipol ng nilalang; ngayon, gaya ng sonambula, nakakikita siya, nakadarama siya, nagsasalita siya; kaya para sa kaniya ay hindi siya patay, at sinasabi niya ito hanggang sa matamo niya ang likas na pagkadama ng kaniyang bagong kalagayan. Ang ilusyong ito ay laging higit o di-gaanong mahirap, sapagkat hindi ito kailanman lubos, at iniiwan nito ang Espiritu sa isang uri ng pagkabalisa. Sa halimbawa sa itaas, ito ay isang tunay na parusa dahil sa pandama ng mga uod na kumakain sa katawan, at dahil sa tagal nito na tiyak na magiging ang tagal na tinaglay sana ng buhay ng lalaking ito kung hindi niya ito pinaikli. Madalas ang kalagayang ito sa mga nagpatiwakal, ngunit hindi ito laging nagpapakita sa magkakaparehong kondisyon; nagkakaiba ito higit sa lahat sa tagal at sa tindi ayon sa mga kalagayang nagpapabigat o nagpapagaan sa kamalian. Ang pandama ng mga uod at ng pagkabulok ng katawan ay hindi rin natatangi sa mga nagpatiwakal; madalas ito sa mga nabuhay nang higit sa buhay na materyal kaysa sa buhay na espirituwal. Sa simulain, walang kamaliang hindi napaparusahan; ngunit walang tuntuning pare-pareho at ganap sa mga paraan ng pagpaparusa."
+   ]
+  },
+  "p5": {
+   "source": "7e26f726aa32b308",
+   "status": "machine",
+   "text": [
+    "Sa simula ng digmaan sa Italya, noong 1859, ang isang mangangalakal ng Paris, ama ng pamilya, na nagtatamasa ng pangkalahatang pagpapahalaga ng lahat ng kaniyang kapitbahay, ay may isang anak na lalaki na tinawag ng palabunutan sa ilalim ng mga watawat; dahil, sa kaniyang kalagayan, ay imposible para sa kaniyang palayain ito sa paglilingkod, nagkaroon siya ng ideyang magpatiwakal upang maligtas ito bilang tanging anak na lalaki ng isang balo. Tinawag siya pagkaraan ng isang taon sa Samahan ng Paris, sa kahilingan ng isang taong nakakilala sa kaniya at nagnais na malaman ang kaniyang kapalaran sa mundo ng mga Espiritu.",
+    "(Kay San Luis.) Mangyaring sabihin ninyo sa amin kung maaari naming gawin ang ebokasyon ng lalaking kababanggit pa lamang? — S. Oo, magiging napakaligaya pa nga niya rito, sapagkat gagaan siya nang kaunti.",
+    "1. Ebokasyon. — S. Oh! salamat! labis akong nagdurusa, ngunit… ay makatarungan; gayunman, patatawarin niya ako.",
+    "Sumusulat ang Espiritu nang may malaking kahirapan; ang mga titik ay di-pantay at masama ang pagkakahugis; pagkatapos ng salitang ngunit, huminto siya, walang saysay na sumubok na sumulat, at ang nagawa lamang niya ay ilang guhit na di-mabasa at mga tuldok. Maliwanag na ang salitang Diyos ang hindi niya naisulat."
+   ]
+  },
+  "p6": {
+   "source": "263d8eabcec6b49d",
+   "status": "machine",
+   "text": [
+    "2. Punan ninyo ang puwang na kaiiwan pa lamang ninyo. — S. Hindi ako karapat-dapat dito.",
+    "3. Sinasabi ninyong nagdurusa kayo, walang alinlangang nagkamali kayo sa pagpapatiwakal, ngunit ang dahilan bang nagtulak sa inyo sa gawang ito ay hindi naging karapat-dapat sa anumang pagpapaumanhin? — S. Hindi magiging gaanong mahaba ang aking parusa, ngunit masama pa rin ang gawa.",
+    "4. Mailalarawan ba ninyo sa amin ang parusang dinaranas ninyo? — S. Doble akong nagdurusa sa aking kaluluwa at sa aking katawan; nagdurusa ako sa huli, bagaman hindi ko na ito taglay, gaya ng taong pinutulan na nagdurusa sa kaniyang sangkap na wala na.",
+    "5. Ang inyo bang anak ang tanging dahilan ng inyong gawa, at hindi ba kayo hinikayat ng anumang iba pang sanhi? — S. Ang pag-ibig ng ama lamang ang gumabay sa akin, ngunit masama ang paggabay nito sa akin; alang-alang sa dahilang ito, paiikliin ang aking parusa.",
+    "6. Nakikita ba ninyo nang pauna ang hangganan ng inyong mga pagdurusa? — S. Hindi ko alam ang hangganan nito; ngunit may katiyakan akong umiiral ang hangganang ito, na isang kaginhawahan para sa akin."
+   ]
+  },
+  "p7": {
+   "source": "7c99a808d43e38c1",
+   "status": "machine",
+   "text": [
+    "7. Kanina ay hindi ninyo naisulat ang pangalan ng Diyos; gayunman, nakakita na kami ng mga lubhang nagdurusang Espiritung sumulat nito; bahagi ba ito ng inyong parusa? — S. Magagawa ko ito sa malalaking pagsisikap ng pagsisisi.",
+    "8. Buweno, gumawa kayo ng malalaking pagsisikap, at subukin ninyong isulat ito; nakatitiyak kaming kung magtatagumpay kayo, ito ay magiging isang kaginhawahan para sa inyo.",
+    "Sa wakas ay naisulat ng Espiritu sa mga titik na di-pantay, nanginginig, at napakalaki: “Napakabuti ng Diyos.”",
+    "9. Kinikilala namin nang may utang-na-loob ang inyong pagdating sa aming tawag, at mananalangin kami sa Diyos para sa inyo, upang tawagin ang kaniyang habag sa inyo. — S. Oo, kung mamarapatin ninyo.",
+    "10. (Kay San Luis.) Mangyaring ibigay ninyo sa amin ang inyong sariling pagtatasa sa gawa ng Espiritung katatawag pa lamang namin. — S. Makatarungan ang pagdurusa ng Espiritung ito, sapagkat nagkulang siya ng tiwala sa Diyos, na isang kamaliang laging dapat parusahan; magiging kakila-kilabot at napakahaba sana ng parusa kung hindi siya nagkaroon ng isang kapuri-puring dahilan, ang hadlangan ang kaniyang anak na sumalubong sa kamatayan; ang Diyos, na nakakikita sa kaibuturan ng mga puso, at makatarungan, ay nagpaparusa lamang sa kaniya ayon sa kaniyang mga gawa."
+   ]
+  },
+  "p8": {
+   "source": "c0fa71fdd3fede5d",
+   "status": "machine",
+   "text": [
+    "Mga puna. — Sa unang tingin, tila mapagpapaumanhinan ang pagpapatiwakal na ito, sapagkat maaari itong ituring na isang gawa ng pagmamalasakit; gayon nga ito, ngunit hindi lubos na gayon. Gaya ng sinasabi ng Espiritu ni San Luis, nagkulang ang lalaking ito ng tiwala sa Diyos. Sa kaniyang gawa, marahil ay hinadlangan niyang matupad ang tadhana ng kaniyang anak; una, hindi tiyak na mamamatay ito sa digmaan, at marahil ay ang gawaing iyon ang magbibigay sana rito ng pagkakataong gumawa ng isang bagay na magiging kapaki-pakinabang sa pagsulong nito. Ang kaniyang layunin, walang alinlangan, ay mabuti, kaya isinasaalang-alang ito para sa kaniya; pinagagaan ng layunin ang masama at karapat-dapat ito sa pagpapaumanhin, ngunit hindi nito hinahadlangan ang masama na maging masama; kung hindi, sa ilalim ng pabor ng kaisipan, maidadahilan ang lahat ng masamang gawa, at maaari pa ngang pumatay sa pagdadahilang gumagawa ng paglilingkod. Ang isang inang pumapatay sa kaniyang anak sa paniniwalang tuwiran niya itong ipinadadala sa langit, nababawasan ba ang kaniyang sala, dahil ginagawa niya ito sa isang mabuting layunin? Sa teoryang ito, mabibigyang-katwiran ang lahat ng krimeng ipinagawa ng isang bulag na panatisismo sa mga digmaan ng relihiyon."
+   ]
+  },
+  "p9": {
+   "source": "bacc1d07aa3f11cb",
+   "status": "machine",
+   "text": [
+    "Sa simulain, walang karapatan ang tao na magpasiya sa kaniyang buhay, sapagkat ibinigay ito sa kaniya para sa mga tungkuling dapat niyang tuparin sa lupa, kaya hindi niya ito dapat kusang paikliin sa ilalim ng anumang pagdadahilan. Dahil taglay niya ang kaniyang malayang pagpapasiya, walang makahahadlang sa kaniya rito, ngunit lagi niyang dinaranas ang mga bunga nito. Ang pagpapatiwakal na pinakamahigpit na pinarurusahan ay ang isinagawa dahil sa kawalang-pag-asa, at sa layuning makalaya sa mga paghihirap ng buhay; dahil ang mga paghihirap na ito ay mga pagsubok at mga pagbabayad-sala nang sabay, ang tumakas sa mga ito ay ang umurong sa harap ng gawaing tinanggap, at kung minsan pa nga ay sa harap ng misyong dapat tuparin.",
+    "Ang pagpapatiwakal ay hindi lamang binubuo ng kusang gawang nagdudulot ng kagyat na kamatayan; ito ay nasa lahat din ng ginagawa nang may ganap na kaalaman na tiyak na magpapadali nang wala sa panahon sa pagkapawi ng mga lakas ng buhay.",
+    "Hindi maihahalintulad sa pagpapatiwakal ang pagmamalasakit ng taong naglalantad ng sarili sa isang nagbabantang kamatayan upang iligtas ang kaniyang kapuwa; una, sapagkat sa kasong ito ay walang anumang layuning pinag-isipan na tumakas sa buhay, at, ikalawa, dahil walang panganib na hindi tayo mahahango ng Maykapal, kung hindi pa dumarating ang oras ng paglisan sa lupa. Ang kamatayan, kung maganap ito sa mga gayong kalagayan, ay isang sakripisyong may karapatan, sapagkat ito ay isang pagtanggi sa sarili para sa kapakinabangan ng iba. (Ebanghelyo Ayon sa Espiritismo, kab. V, blg. 53, 65, 66, 67.)"
+   ]
+  },
+  "p10": {
+   "source": "e220a7ec663118b0",
+   "status": "machine",
+   "text": [
+    "Ang sumusunod na pakikipag-ugnayan ay kusang ibinigay sa isang pagtitipong espiritista, sa Havre, noong ika-12 ng Pebrero 1863:",
+    "“Maaawa ba kayo sa isang kaawa-awang hamak na matagal nang nagdurusa ng mga napakalupit na pagpapahirap! Oh! ang kahungkagan… ang kalawakan… nahuhulog ako, nahuhulog ako, tulong!… Diyos ko, napakakahabag-habag ng naging buhay ko!… Ako ay isang dukhang nilalang; madalas akong nagdusa sa gutom sa aking katandaan; kaya ako nagsimulang uminom at nahiya at nasuklam ako sa lahat… Ninais kong mamatay at tumalon ako… Oh! Diyos ko, anong sandali!… Kaya bakit ko pa ninais na magwakas na noong napakalapit ko na sa hangganan? Manalangin kayo! upang hindi ko na laging makita ang kahungkagang ito sa ilalim ko… Madudurog ako sa mga batong ito!… Nagsusumamo ako sa inyo, kayo na may kaalaman sa mga paghihirap ng mga wala na sa mundong ito, lumalapit ako sa inyo, bagaman hindi ninyo ako kilala, sapagkat labis akong nagdurusa… Bakit humihingi ng mga patunay? Nagdurusa ako, hindi ba sapat iyon? Kung nagugutom ako sa halip na magdusa ng pagdurusang ito na higit na kakila-kilabot, ngunit di-nakikita ninyo, hindi kayo mag-aatubiling pagaanin ako sa pagbibigay sa akin ng isang piraso ng tinapay. Hinihiling ko sa inyong ipanalangin ako… Hindi na ako makapananatili nang higit na matagal… Magtanong kayo sa isa sa mga maligayang naririto, at malalaman ninyo kung sino ako. Ipanalangin ninyo ako.” FRANÇOIS-SIMON LOUVET."
+   ]
+  },
+  "p11": {
+   "source": "5874e577498099a2",
+   "status": "machine",
+   "text": [
+    "(Ang patnubay ng medyum.) “Ang kakakausap pa lamang sa iyo, anak ko, ay isang kaawa-awang sawi na nagkaroon ng isang pagsubok ng karalitaan sa lupa, ngunit sinakmal siya ng pagkasuklam; nagkulang siya ng tapang, at ang kahabag-habag, sa halip na tumingin sa itaas gaya ng dapat sana niyang ginawa, ay nahulog sa paglalasing; bumaba siya sa mga pinakahuling hangganan ng kawalang-pag-asa, at winakasan ang kaniyang malungkot na pagsubok sa pagtalon mula sa tore ni Francisco I, noong ika-22 ng Hulyo 1857. Maawa kayo sa kaniyang kaawa-awang kaluluwa, na hindi pa sumusulong, ngunit gayunman ay may sapat na kaalaman sa buhay na darating upang magdusa at magnais ng isang bagong pagsubok. Manalangin kayo sa Diyos na ipagkaloob sa kaniya ang biyayang ito, at gagawa kayo ng isang mabuting gawa.”",
+    "Nang gawin ang mga pagsasaliksik, natagpuan sa Journal du Havre ng ika-23 ng Hulyo 1857 ang sumusunod na artikulo, na narito ang diwa:",
+    "“Kahapon, sa ika-apat ng hapon, ang mga namamasyal sa pantalan ay masakit na naantig ng isang kakila-kilabot na sakuna: isang lalaki ang tumalon mula sa tore at nadurog sa mga bato. Ito ay isang matandang tagahila ng bangka, na inakay sa pagpapatiwakal ng kaniyang mga hilig sa paglalasing. Ang pangalan niya ay François-Victor-Simon Louvet. Dinala ang kaniyang katawan sa bahay ng isa sa kaniyang mga anak na babae, rue de la Corderie; siya ay may edad na animnapu’t pitong taon.”"
+   ]
+  },
+  "p12": {
+   "source": "e2cd44817cbb864a",
+   "status": "machine",
+   "text": [
+    "Halos anim na taon nang patay ang lalaking ito, at lagi pa rin niyang nakikita ang sariling nahuhulog mula sa tore at madudurog sa mga bato; sinisindak siya ng kahungkagang nasa harap niya; nasa mga pangamba siya ng pagkahulog… at ito ay sa loob na ng anim na taon! Gaano katagal ito tatagal? wala siyang nalalaman dito, at dinaragdagan ng kawalang-katiyakang ito ang kaniyang mga dalamhati. Hindi ba ito kapantay ng impiyerno at ng mga ningas nito? Sino ang naghayag ng mga kaparusahang ito? inimbento ba ang mga ito? Hindi; ang mga mismong nagtitiis ng mga ito ang dumarating upang ilarawan ang mga ito, gaya ng paglalarawan ng iba sa kanilang mga galak. Madalas nilang ginagawa ito nang kusa, nang walang nag-iisip sa kanila, na nag-aalis sa lahat ng ideyang ang isang tao ay laruan ng sarili niyang guniguni."
+   ]
+  },
+  "p13": {
+   "source": "53dacf2c0596d44a",
+   "status": "machine",
+   "text": [
+    "Noong buwan ng Marso 1865, si G. C…, mangangalakal sa isang maliit na bayan malapit sa Paris, ay nasa bahay niya ang kaniyang anak na lalaking dalawampu’t isang taong gulang, na malubha ang sakit. Ang binatang ito, nang madama niyang malapit na siyang malagutan ng hininga, ay tumawag sa kaniyang ina at nagkaroon pa ng lakas na yakapin ito. Sinabi nito sa kaniya habang umaagos ang masaganang luha: “Humayo ka, anak ko, mauna ka sa akin, hindi ako magtatagal sa pagsunod sa iyo.” Kasabay nito ay lumabas siya na ikinukubli ang ulo sa kaniyang mga kamay.",
+    "Itinuring ng mga taong naroroon sa nakapupunit-pusong tagpong ito ang mga salita ng ginang C… bilang isang bugso lamang ng sakit na dapat mapayapa ng panahon at ng katwiran. Gayunman, nang mamatay ang maysakit, hinanap ang ina sa buong bahay, at natagpuan siyang nakabigti sa isang atik. Ginanap ang paglilibing sa ina kasabay ng paglilibing sa kaniyang anak.",
+    "Ebokasyon ng anak ilang araw pagkatapos ng pangyayari. Nalalaman ba ninyo ang kamatayan ng inyong ina na nagpatiwakal sa pagbagsak sa kawalang-pag-asang idinulot sa kaniya ng pagkawala ninyo?"
+   ]
+  },
+  "p14": {
+   "source": "6978384cdca5d6fd",
+   "status": "machine",
+   "text": [
+    "S. Oo, at kung wala ang pighating idinulot sa akin ng pagsasagawa ng kaniyang nakamamatay na pasiya, magiging lubos na maligaya sana ako. Kaawa-awa at napakabuting ina! Hindi niya nakayanan ang pagsubok ng pansamantalang paghihiwalay na ito, at tinahak niya, upang makasama ang kaniyang anak na labis niyang minahal, ang daang tiyak na maglalayo sa kaniya rito, ay! sa loob ng napakatagal na panahon. Sa gayon ay walang takda niyang inantala ang muling pagsasamang ito na magiging napakabilis sana kung ang pagpapasakop sa mga kalooban ng Panginoon ay pumuno sa kaniyang kaluluwa, at kung nagpasakop siya, mababang-loob at nagsisisi, sa harap ng pagsubok na daranasin niya, at ng pagbabayad-salang magdadalisay sa kaniya!",
+    "Manalangin kayo! oh! ipanalangin ninyo siya!… at higit sa lahat ay huwag ninyo siyang tularan, mga inang naantig sa malungkot na salaysay ng kaniyang kamatayan! Huwag kayong maniwalang higit niyang minahal kaysa sa ibang mga ina ang anak na ito na kaniyang galak at kaniyang ipinagmamalaki; hindi, hindi siya higit na nagmahal, ngunit nagkulang siya ng tapang at ng pagpapasakop. Mga inang nakikinig sa akin, kapag nakita ninyong tinatakpan ng paghihingalo ang mga napawing mata ng inyong mga anak, alalahanin ninyong, gaya ni Cristo, inaakyat nila ang tuktok ng kalbaryo na mula roon ay dapat silang tumaas sa walang hanggang kaluwalhatian. BENJAMIN C…"
+   ]
+  },
+  "p15": {
+   "source": "9d2eb525da2dcc34",
+   "status": "machine",
+   "text": [
+    "Ebokasyon ng ina. — Nais kong makita ang aking anak! Taglay ba ninyo ang kapangyarihang ibalik siya sa akin?… Ang mga malupit!… kinuha nila siya sa akin upang dalhin sa liwanag at iniwan nila ako sa gabi!… Nais ko siya, nais ko siya… akin siya!… Kaya wala bang halaga ang pag-ibig ng ina?… Ano! ang magdalang siyam na buwan, ang pakainin ng kaniyang gatas ang laman ng kaniyang laman, ang dugo ng kaniyang dugo; ang gabayan ang kaniyang mga unang hakbang; ang ituro sa kaniyang utalin ang banal na pangalan ng Diyos at ang matamis na pangalan ng ina; ang gawin siyang isang taong puno ng pagkilos, ng katalinuhan, ng katapatan, ng pagkamatuwid, ng pag-ibig ng anak, at ang mawala siya noong tinutupad niya ang mga pag-asang nabuo tungkol sa kaniya, noong isang maningning na hinaharap ang bumubukas sa harap niya! Hindi, hindi makatarungan ang Diyos; hindi siya ang Diyos ng mga ina; hindi niya nauunawaan ang kanilang kawalang-pag-asa at ang kanilang sakit… at kapag ibinibigay ko sa aking sarili ang kamatayan upang hindi iwan ang aking anak, muli siyang inaagaw sa akin!… Anak ko! anak ko! nasaan ka?"
+   ]
+  },
+  "p16": {
+   "source": "e5f2454bc34764d0",
+   "status": "machine",
+   "text": [
+    "Ang Tumatawag. Kaawa-awang ina, nakikiramay kami sa inyong sakit; ngunit gumamit kayo ng isang malungkot na paraan upang makasama ang inyong anak; ang pagpapatiwakal ay isang krimen sa mga mata ng Diyos, at dapat sana ninyong inisip na pinarurusahan niya ang lahat ng paglabag sa kaniyang mga batas. Ang pagkakait sa inyo ng pagkakita sa inyong anak ang inyong parusa.",
+    "Ang ina. Hindi; naniwala akong higit na mabuti ang Diyos kaysa sa mga tao; hindi ako naniwala sa kaniyang impiyerno, kundi sa walang hanggang muling pagsasama ng mga kaluluwang nag-ibigan gaya ng aming pag-iibigan; nagkamali ako… Hindi siya ang makatarungan at mabuting Diyos, yamang hindi niya naunawaan ang kalawakang di-masukat ng aking sakit at ng aking pag-ibig!… Oh! sino ang magbabalik sa akin ng aking anak! Kaya nawala ba siya sa akin magpakailanman? Awa! awa, Diyos ko!",
+    "Ang Tumatawag. Tingnan natin, payapain ninyo ang inyong kawalang-pag-asa; isipin ninyo na kung may isang paraang makitang muli ang inyong anak, hindi ito sa paglapastangan sa Diyos, gaya ng ginagawa ninyo. Sa halip na gawin siyang may pabor sa inyo, umaakit kayo sa inyong sarili ng isang higit na malaking kahigpitan."
+   ]
+  },
+  "p17": {
+   "source": "fddee9f1417b8690",
+   "status": "machine",
+   "text": [
+    "Ang ina. Sinabi nila sa akin na hindi ko na siya makikitang muli; naunawaan kong sa paraiso nila siya dinala. At ako, kaya nasa impiyerno ba ako?… ang impiyerno ng mga ina?… umiiral ito, labis ko itong nakikita.",
+    "Ang Tumatawag. Hindi nawala nang walang pagbabalik ang inyong anak, maniwala kayo sa akin; tiyak na makikita ninyo siyang muli; ngunit kailangang maging karapat-dapat kayo rito sa pamamagitan ng inyong pagpapasakop sa kalooban ng Diyos, samantalang sa inyong paghihimagsik ay maaari ninyong antalahin ang sandaling ito nang walang takda. Makinig kayo sa akin: walang hanggan ang kabutihan ng Diyos, ngunit walang hanggan ang kaniyang katarungan. Hindi siya kailanman nagpaparusa nang walang sanhi, at kung nagpataw siya sa inyo ng malalaking sakit sa lupa, ito ay dahil naging karapat-dapat kayo sa mga ito. Ang kamatayan ng inyong anak ay isang pagsubok para sa inyong pagpapasakop; sa kasamaang-palad, bumagsak kayo rito noong nabubuhay kayo, at narito na pagkatapos ng inyong kamatayan ay muli kayong bumabagsak dito; paano ninyo nanaising gantimpalaan ng Diyos ang kaniyang mga suwail na anak? Ngunit hindi siya di-mahahabag; lagi niyang tinatanggap ang pagsisisi ng nagkasala. Kung tinanggap sana ninyo nang walang pagbubulung-bulong at nang may kababaang-loob ang pagsubok na ipinadala niya sa inyo sa pansamantalang paghihiwalay na ito, at kung matiyaga sana kayong naghintay na malugod siyang alisin kayo sa lupa, sa inyong pagpasok sa mundong kinaroroonan ninyo, agad sana ninyong nakitang muli ang inyong anak na darating sana upang tanggapin kayo at iunat ang mga bisig sa inyo; magkakaroon sana kayo ng galak na makita siyang nagniningning pagkatapos ng panahong iyon ng pagkawala. Ang ginawa ninyo, at ang ginagawa pa ninyo sa sandaling ito, ay naglalagay ng isang harang sa pagitan ninyo at niya. Huwag kayong maniwalang nawawala siya sa mga kalaliman ng kalawakan; hindi, higit siyang malapit sa inyo kaysa sa inaakala ninyo; ngunit isang di-matagusang lambong ang nagkukubli sa kaniya sa inyong paningin. Nakikita niya kayo, minamahal pa rin niya kayo, at dumaraing siya sa malungkot na kalagayang pinaglubugan sa inyo ng inyong kakulangan ng tiwala sa Diyos; tinatawag niya sa lahat ng kaniyang mga nais ang mapalad na sandaling ipahihintulot sa kaniyang magpakita sa inyo; nakasalalay sa inyo lamang na padaliin o antalahin ang sandaling ito. Manalangin kayo sa Diyos, at sabihin na kasama ko:"
+   ]
+  },
+  "p18": {
+   "source": "10d5a822c0cac80c",
+   "status": "machine",
+   "text": [
+    "“Diyos ko, patawarin ninyo ako sa pag-aalinlangan sa inyong katarungan at sa inyong kabutihan; kung pinarusahan ninyo ako, kinikilala kong naging karapat-dapat ako rito. Marapatin ninyong tanggapin ang aking pagsisisi at ang aking pagpapasakop sa inyong banal na kalooban.”",
+    "Ang ina. Anong kislap ng pag-asa ang kapasisikat pa lamang ninyo sa aking kaluluwa! Ito ay isang kidlat sa gabing nakapaligid sa akin. Salamat, mananalangin ako. Paalam. C…",
+    "Ang kamatayan, kahit sa pagpapatiwakal, ay hindi nagdulot sa Espiritung ito ng ilusyong maniwalang buhay pa siya; lubos siyang may kamalayan sa kaniyang kalagayan; ito ay dahil sa iba ang parusa ay nasa ilusyon ding ito, sa mga taling nagkakabit sa kanila sa kanilang katawan. Ninais ng babaeng ito na lisanin ang lupa upang sundan ang kaniyang anak sa mundong pinasok nito: kailangang malaman niyang nasa mundong ito siya upang maparusahan sa hindi pagkatagpo rito roon. Ang kaniyang parusa ay ang mismong pagkaalam na hindi na siya nabubuhay sa katawan, at nasa pagkaalam niya sa kaniyang kalagayan. Ganito pinarurusahan ang bawat kamalian ng mga kalagayang kasama nito, at walang mga pare-pareho at palagiang parusa para sa mga kamaliang may gayon ding uri."
+   ]
+  },
+  "p19": {
+   "source": "9eef29ee90c31100",
+   "status": "machine",
+   "text": [
+    "Isang pahayagan ng ika-13 ng Hunyo 1862 ang naglaman ng sumusunod na salaysay:",
+    "“Si Binibining Palmyre, gumagawa ng mga sombrero, na naninirahan sa bahay ng kaniyang mga magulang, ay pinagkalooban ng isang kahali-halinang anyo na sinamahan ng pinakakaibig-ibig na karakter; kaya marami ang humihingi ng kaniyang kamay. Sa mga naghahangad sa kaniyang kamay, natangi sa kaniya si G. B…, na nagtataglay ng isang maalab na simbuyo para sa kaniya. Bagaman labis din niya itong minahal, naniwala siya gayunman na dapat siya, sa paggalang ng anak, na sumunod sa mga nais ng kaniyang mga magulang sa pagpapakasal kay G. D…, na ang katayuang panlipunan ay tila higit na may pakinabang sa kanila kaysa sa katayuan ng karibal nito.",
+    "“Matalik na magkaibigan sina G. B… at G. D…. Bagaman walang anumang ugnayan ng kapakanan sa isa’t isa, hindi sila tumigil na magkita. Ang pag-iibigan nina B… at Palmyre, na naging Gng. D…, ay hinding-hindi humina, at, dahil nagsikap silang sugpuin ito, nadagdagan ito ayon sa mismong karahasang ginawa rito. Upang subuking patayin ito, nagpasiya si B… na mag-asawa. Nagpakasal siya sa isang kabataang babaeng nagtataglay ng mga namumukod na katangian, at ginawa niya ang lahat ng maaari upang mahalin ito; ngunit di-nagtagal ay napansin niyang walang kapangyarihan ang bayaning paraang ito na pagalingin siya. Gayunman, sa loob ng apat na taon, ni si B… ni si Gng. D… ay hindi nagkulang sa kanilang mga tungkulin. Ang kinailangan nilang ipagdusa ay hindi maipahahayag, sapagkat si D…, na tunay na nagmamahal sa kaniyang kaibigan, ay lagi itong inaakit sa kaniyang bahay at, kapag nais nitong tumakas, ay pinipilit itong manatili."
+   ]
+  },
+  "p20": {
+   "source": "80e5c03d292329e1",
+   "status": "machine",
+   "text": [
+    "“Ang dalawang nagmamahalan, na pinaglapit isang araw ng isang di-inaasahang pagkakataong hindi nila hinanap, ay nagtapat sa isa’t isa ng kalagayan ng kanilang kaluluwa, at nagkaisang isiping ang kamatayan ang tanging lunas sa mga paghihirap na nararanasan nila. Nagpasiya silang magpakamatay nang magkasama, at isagawa ang kanilang balak kinabukasan, dahil si G. D… ay mawawala sa kaniyang tirahan sa isang malaking bahagi ng araw. Pagkatapos gawin ang kanilang mga huling paghahanda, sumulat sila ng isang mahaba at nakaaantig na liham na nagpapaliwanag sa sanhi ng kamatayang ibinibigay nila sa kanilang sarili upang hindi magkulang sa kanilang mga tungkulin. Nagtapos ito sa isang paghingi ng tawad at sa pakiusap na pagsamahin sa iisang libingan.",
+    "“Nang umuwi si G. D…, natagpuan niya silang patay sa kawalan ng hangin. Iginalang niya ang kanilang huling nais, at ninais niyang sa sementeryo ay hindi sila paghiwalayin.”",
+    "Nang imungkahi ang pangyayaring ito sa Samahan ng Paris bilang paksa ng pag-aaral, isang Espiritu ang sumagot:"
+   ]
+  },
+  "p21": {
+   "source": "c2c77c3da10ccf97",
+   "status": "machine",
+   "text": [
+    "“Ang dalawang nagmamahalang nagpatiwakal ay hindi pa makasasagot sa inyo; nakikita ko sila; nakalubog sila sa pagkalito at sinisindak ng hininga ng kawalang-hanggan. Parurusahan sila ng mga moral na bunga ng kanilang kamalian sa panahon ng mga sunud-sunod na paglipat na doon ang kanilang mga kaluluwang nawalan ng kapares ay walang tigil na maghahanapan at magdurusa ng dobleng parusa ng kutob at ng pagnanais. Kapag natupad na ang pagbabayad-sala, pagsasamahin sila magpakailanman sa sinapupunan ng walang hanggang pag-ibig. Sa loob ng walong araw, sa inyong susunod na pulong, matatawag ninyo sila; darating sila, ngunit hindi sila magkikita: isang malalim na gabi ang magkukubli sa kanila sa isa’t isa nang matagal.”",
+    "1. Ebokasyon ng babae. — Nakikita ba ninyo ang inyong minamahal, na kasama ninyong nagpatiwakal? — S. Wala akong nakikitang anuman; hindi ko man lamang nakikita ang mga Espiritung gumagala-gala na kasama ko sa tahanang kinaroroonan ko. Anong gabi! anong gabi! at anong makapal na lambong sa aking mukha!",
+    "2. Anong pandama ang naranasan ninyo nang magising kayo pagkatapos ng inyong kamatayan? — S. Kakaiba; giniginaw ako at nasusunog ako; may yelong dumadaloy sa aking mga ugat, at may apoy sa aking noo! Kakaibang bagay, di-mapaniwalaang halo! yelo at apoy na tila yumayakap sa akin! Inisip kong mamamatay ako sa ikalawang pagkakataon."
+   ]
+  },
+  "p22": {
+   "source": "00c6b4bad7a5670c",
+   "status": "machine",
+   "text": [
+    "3. Nakararanas ba kayo ng isang pisikal na sakit? — S. Ang lahat ng aking pagdurusa ay naroon, at naroon. — Ano ang ibig ninyong sabihin sa naroon at naroon? — S. Naroon, sa aking utak; naroon, sa aking puso.",
+    "Malamang na, kung nakita ang Espiritu, makikita sana siyang idinadampi ang kamay sa kaniyang noo at sa kaniyang puso.",
+    "4. Naniniwala ba kayong lagi kayong mananatili sa kalagayang ito? — S. Oh! lagi, lagi! Nakaririnig ako kung minsan ng mga halakhak na mula sa impiyerno, ng mga kasindak-sindak na tinig na sumisigaw sa akin ng mga salitang ito: Laging ganito!",
+    "5. Buweno! masasabi namin sa inyo nang may buong katiyakan na hindi ito laging magiging ganito; sa pagsisisi, makakamtan ninyo ang inyong kapatawaran. — S. Ano ang sinabi ninyo? Hindi ko naririnig.",
+    "6. Inuulit ko sa inyo na magkakaroon ng hangganan ang inyong mga pagdurusa na mapadadali ninyo sa pamamagitan ng inyong pagsisisi, at tutulungan namin kayo rito sa pamamagitan ng panalangin. — S. Isang salita lamang ang narinig ko at mga malabong tunog; ang salitang ito ay biyaya! Biyaya ba ang nais ninyong sabihin? Nagsalita kayo tungkol sa biyaya: walang alinlangang ito ay sa kaluluwang dumaraan sa tabi ko, kaawa-awang batang lumuluha at umaasa."
+   ]
+  },
+  "p23": {
+   "source": "c4f989a801becce5",
+   "status": "machine",
+   "text": [
+    "Isang ginang ng samahan ang nagsabing kauukol pa lamang niya sa Diyos ng isang panalangin para sa kahabag-habag na ito, at na walang alinlangang ito ang tumama rito; na sa katunayan ay isinamo niya sa isip para rito ang biyaya ng Diyos.",
+    "7. Sinasabi ninyong nasa mga kadiliman kayo; hindi ba ninyo kami nakikita? — S. Ipinahihintulot sa akin na marinig ang ilan sa mga salitang binibigkas ninyo, ngunit wala akong nakikita kundi isang itim na luksang tela na doon ay gumuguhit, sa ilang oras, ang isang ulong lumuluha.",
+    "8. Kung hindi ninyo nakikita ang inyong minamahal, hindi ba ninyo nadarama ang kaniyang presensiya sa piling ninyo, sapagkat naririto siya? — S. Ah! huwag kayong magsalita sa akin tungkol sa kaniya, dapat ko siyang kalimutan sa ngayon, kung nais kong mabura sa luksang tela ang larawang nakikita kong nakaguhit doon.",
+    "9. Ano ang larawang ito? — S. Ang larawan ng isang lalaking nagdurusa, na ang moral na pag-iral sa lupa ay pinatay ko nang matagal.",
+    "Sa pagbasa sa salaysay na ito, sa simula ay nakahanda ang isang tao na humanap ng mga nagpapagaang kalagayan sa pagpapatiwakal na ito, at ituring pa nga itong isang gawang bayani, yamang dulot ito ng pagkadama ng tungkulin. Nakikitang iba ang naging hatol dito, at na ang parusa sa mga nagkasala ay magiging mahaba at kakila-kilabot dahil kusa silang nanganlong sa kamatayan upang takasan ang pakikipaglaban; walang alinlangang marangal ang layuning hindi magkulang sa kanilang tungkulin, at isasaalang-alang ito para sa kanila sa dakong huli, ngunit ang tunay na karapatan ay nasa pagdaig sana sa tukso, samantalang ginawa nila ang gaya ng takas na kawal na umiiwas sa sandali ng panganib."
+   ]
+  },
+  "p24": {
+   "source": "fbf3a5bf4273d6d3",
+   "status": "machine",
+   "text": [
+    "Ang parusa sa dalawang nagkasala ay, gaya ng nakikita, ang maghanapan nang matagal nang hindi nagkakatagpo, maging sa mundo ng mga Espiritu, maging sa iba pang mga pagkakatawang-tao sa lupa; pansamantala itong pinabibigat ng ideyang tatagal nang lagi ang kanilang kasalukuyang kalagayan; dahil bahagi ng kaparusahan ang kaisipang ito, hindi ipinahintulot sa kanila na marinig ang mga salita ng pag-asang iniukol sa kanila. Sa mga makakikitang lubhang kakila-kilabot at lubhang mahaba ang parusang ito, lalo na kung matatapos lamang ito pagkatapos ng maraming pagkakatawang-tao, sasabihin nating hindi ganap ang tagal nito, at na nakasalalay ito sa paraan ng pagtitiis nila sa kanilang mga darating na pagsubok, na doon ay matutulungan sila sa pamamagitan ng panalangin; sila ay magiging, gaya ng lahat ng nagkasalang Espiritu, ang mga tagapagpasiya ng sarili nilang tadhana. Gayunman, hindi ba higit pa rin itong mabuti kaysa sa walang hanggang pagkasumpa, na walang pag-asa, na hindi na mababawing hatol sa kanila ayon sa doktrina ng Simbahan, na lubhang itinuturing silang nakalaan magpakailanman sa impiyerno, kaya ipinagkait nito sa kanila ang mga huling panalangin, walang alinlangang bilang walang silbi?"
+   ]
+  },
+  "p25": {
+   "source": "31d1a7eee93d3e3c",
+   "status": "machine",
+   "text": [
+    "Mula noong pito o walong buwan, ang isang nagngangalang Louis G…, manggagawang sapatero, ay nanliligaw sa isang Binibining Victorine R., mananahi ng mga botin, na pakakasalan niya sa lalong madaling panahon, yamang ipinahahayag na ang mga tawag sa kasal. Dahil nasa ganitong kalagayan na ang mga bagay, itinuring ng mga kabataan ang kanilang sarili na halos tuluyan nang nagkaisa, at, bilang pagtitipid, dumarating araw-araw ang sapatero upang kumain sa bahay ng kaniyang mapapangasawa.",
+    "Isang araw, nang dumating si Louis, gaya ng dati, upang maghapunan sa bahay ng mananahi ng mga botin, isang pagtatalo ang sumiklab tungkol sa isang walang kuwentang bagay; nagmatigas ang isa at ang isa pa, at umabot ang mga bagay sa puntong iniwan ni Louis ang hapag, at umalis na sumusumpang hindi na kailanman babalik.",
+    "Gayunman, kinabukasan, dumating ang sapatero upang humingi ng tawad: nagbibigay ng payo ang gabi, alam natin ito; ngunit ang manggagawang babae, na marahil ay humatol nang pauna, ayon sa tagpo ng nagdaang araw, sa maaaring mangyari kapag hindi na panahon upang umurong, ay tumangging makipagkasundo, at, mga pagpapahayag, mga luha, kawalang-pag-asa, walang nakapagpayuko sa kaniya. Ilang araw na ang lumipas mula noong araw ng pag-aaway; si Louis, sa pag-asang magiging higit na madaling pakiusapan ang kaniyang minamahal, ay nagnais na tangkain ang isang huling hakbang: kaya dumating siya at kumatok sa paraang makikilala siya, ngunit ayaw siyang pagbuksan; noon ay mga bagong pagsusumamo mula sa kaawa-awang itinaboy, mga bagong pagpapahayag sa kabila ng pinto, ngunit walang nakaantig sa walang awang katipan. “Kaya paalam, masamang babae! bulalas sa wakas ng kaawa-awang binata, paalam magpakailanman! Sikapin ninyong makatagpo ng isang asawang magmamahal sa inyo nang gaya ko!” Kasabay nito ay narinig ng dalaga ang isang uri ng impit na daing, pagkatapos ay parang ingay ng isang katawang bumabagsak na dumudulas sa kaniyang pinto, at bumalik ang lahat sa katahimikan; noon ay ipinalagay niyang naupo si Louis sa bungad upang hintayin ang kaniyang unang paglabas, ngunit ipinangako niyang mabuti sa kaniyang sarili na hindi siya tatapak sa labas hangga’t naroroon ito."
+   ]
+  },
+  "p26": {
+   "source": "d5e4355ab0842cd7",
+   "status": "machine",
+   "text": [
+    "Bahagya pa lamang may labinlimang minuto mula nang mangyari ito, nang ang isang nangungupahang dumaraan sa palapag na may dalang ilaw, ay bumulalas at humingi ng tulong. Agad dumating ang mga kapitbahay, at si Binibining Victorine, na nagbukas din ng kaniyang pinto, ay sumigaw sa kilabot nang makita niyang nakahandusay sa sahig ang kaniyang katipan, maputla at walang buhay. Nagmadali ang bawat isa na saklolohan ito, ngunit di-nagtagal ay napansing walang silbi ang lahat, at tumigil na itong mabuhay. Ibinaon ng sawing binata ang kaniyang panghiwa ng katad sa bahagi ng puso, at nanatili ang bakal sa sugat."
+   ]
+  },
+  "p27": {
+   "source": "2e0f763af82ba8e8",
+   "status": "machine",
+   "text": [
+    "1. (Sa Espiritu ni San Luis.) Ang dalaga, na di-sinasadyang sanhi ng kamatayan ng kaniyang minamahal, may pananagutan ba siya rito? — S. Oo, sapagkat hindi niya ito minahal.",
+    "2. Upang maiwasan ang kasawiang ito, dapat ba niya itong pinakasalan sa kabila ng kaniyang pag-ayaw? — S. Naghahanap siya ng isang pagkakataon upang humiwalay rito; ginawa niya sa simula ng kaniyang pakikipag-ugnayan ang gagawin sana niya sa dakong huli.",
+    "3. Kaya ang kaniyang sala ay ang pagpapanatili rito ng mga damdaming hindi niya tinutugunan, mga damdaming naging sanhi ng kamatayan ng binata? — S. Oo, iyon nga.",
+    "4. Ang kaniyang pananagutan, sa kasong ito, ay dapat tumugma sa kaniyang kamalian; hindi ito dapat maging kasinlaki ng kung kusa niyang idinulot ang kamatayan? — S. Kitang-kita iyon.",
+    "5. Ang pagpapatiwakal ba ni Louis ay nakasusumpong ng paumanhin sa pagkawala sa sarili na pinaglubugan sa kaniya ng pagmamatigas ni Victorine? — S. Oo, sapagkat ang kaniyang pagpapatiwakal, na nagmumula sa pag-ibig, ay hindi gaanong kriminal sa mga mata ng Diyos kaysa sa pagpapatiwakal ng taong nais lumaya sa buhay dahil sa isang dahilan ng karuwagan."
+   ]
+  },
+  "p28": {
+   "source": "8c694ba2e0db5978",
+   "status": "machine",
+   "text": [
+    "Nang tawagin sa isa pang pagkakataon ang Espiritu ni Louis G…, iniukol sa kaniya ang mga sumusunod na tanong:",
+    "1. Ano ang iniisip ninyo tungkol sa gawang ginawa ninyo? — S. Si Victorine ay walang utang-na-loob, nagkamali ako sa pagpatay sa aking sarili para sa kaniya, sapagkat hindi siya karapat-dapat dito.",
+    "2. Kaya hindi niya kayo minahal? — S. Hindi; naniwala siya rito noong una; nililinlang niya ang kaniyang sarili; ang eksenang ginawa ko sa kaniya ay nagbukas ng kaniyang mga mata; noon ay natuwa siya sa pagdadahilang ito upang maalis ako.",
+    "3. At kayo, tapat ba ninyo siyang minahal? — S. May simbuyo ako para sa kaniya; iyon lamang, sa palagay ko; kung minahal ko siya ng isang dalisay na pag-ibig, hindi ko sana ninais na pasakitan siya.",
+    "4. Kung nalaman niyang talagang nais ninyong patayin ang inyong sarili, nagpumilit ba sana siya sa kaniyang pagtanggi? — S. Hindi ko alam; sa palagay ko ay hindi, sapagkat hindi siya masama; ngunit magiging sawi sana siya; higit pa ring mabuti para sa kaniya na nangyari ito nang ganito.",
+    "5. Sa pagdating sa kaniyang pinto, may layunin ba kayong patayin ang inyong sarili kung tatanggi siya? — S. Wala; hindi ko iyon iniisip; hindi ako naniwalang magiging napakatigas niya; nang makita ko lamang ang kaniyang pagmamatigas, saka ako sinakmal ng isang pagkahilo."
+   ]
+  },
+  "p29": {
+   "source": "f882fff192505413",
+   "status": "machine",
+   "text": [
+    "6. Tila pinagsisisihan ninyo ang inyong pagpapatiwakal dahil lamang sa hindi karapat-dapat dito si Victorine; ito lamang ba ang damdaming nararanasan ninyo? — S. Sa sandaling ito, oo; litong-lito pa ako; tila nasa pinto ako; ngunit may nadarama akong iba pang bagay na hindi ko maipaliwanag.",
+    "7. Mauunawaan ba ninyo ito sa dakong huli? — S. Oo, kapag nalinawan na ako… Masama ang ginawa ko; dapat sana ay hinayaan ko siyang payapa… Naging mahina ako at pinapasan ko ang parusa nito… Nakikita ninyo, binubulag ng simbuyo ang tao at pinagagawa siya ng maraming kahangalan. Nauunawaan niya ang mga ito kapag hindi na panahon.",
+    "8. Sinasabi ninyong pinapasan ninyo ang parusa nito; anong parusa ang ipinagdurusa ninyo? — S. Nagkamali ako sa pagpapaikli sa aking buhay; hindi ko ito dapat ginawa; dapat ay tiniis ko ang lahat sa halip na magwakas bago ang panahon; at saka sawi ako; nagdurusa ako; siya pa rin ang nagpapadusa sa akin; tila naroroon pa ako, sa kaniyang pinto; ang walang utang-na-loob! Huwag na ninyo siyang banggitin sa akin; ayaw ko na siyang isipin; labis itong nakasasakit sa akin. Paalam."
+   ]
+  },
+  "p30": {
+   "source": "77b8e1cc6bf47346",
+   "status": "machine",
+   "text": [
+    "Nakikita pa rito ang isang bagong patunay ng katarungang namamahagi na namamahala sa pagpaparusa sa mga nagkasala, ayon sa antas ng pananagutan. Sa kasalukuyang pangyayari, ang unang kamalian ay nasa dalagang nagpanatili kay Louis ng isang pag-ibig na hindi niya tinutugunan, at pinaglaruan niya; kaya papasanin niya ang pinakamalaking bahagi ng pananagutan. Tungkol sa binata, pinarurusahan din siya ng pagdurusang tinitiis niya; ngunit magaan ang kaniyang parusa, sapagkat ang ginawa lamang niya ay ang sumuko sa isang udyok na di-pinag-isipan at sa isang sandali ng silakbo, sa halip na sa malamig na pagbabalak ng mga nagpapatiwakal upang tumakas sa mga pagsubok ng buhay."
+   ]
+  },
+  "p31": {
+   "source": "5ef48f6a8a40ad68",
+   "status": "machine",
+   "text": [
+    "Si G. J. — B. D… ay isang taong may pinag-aralan, ngunit lubhang puno ng mga ideyang materyalista, na hindi naniniwala sa Diyos ni sa kaniyang kaluluwa. Tinawag siya dalawang taon pagkatapos ng kaniyang kamatayan, sa Samahan ng Paris, sa kahilingan ng isa sa kaniyang mga kamag-anak.",
+    "1. Ebokasyon. — S. Nagdurusa ako! Itinakwil ako.",
+    "2. Hiniling sa aming tawagin kayo sa ngalan ng inyong mga kamag-anak na nagnanais na malaman ang inyong kapalaran; mangyaring sabihin ninyo sa amin kung kaaya-aya o mahirap sa inyo ang aming ebokasyon? — S. Mahirap.",
+    "3. Kusa ba ang inyong kamatayan? — S. Oo.",
+    "Sumusulat ang Espiritu nang may sukdulang kahirapan; napakalaki ng sulat-kamay, di-pantay, nangangatal at halos di-mabasa. Sa kaniyang simula, nagpapakita siya ng galit, binabali ang lapis at pinupunit ang papel.",
+    "4. Maging higit kayong panatag; ipananalangin naming lahat kayo sa Diyos. — S. Napipilitan akong maniwala sa Diyos.",
+    "5. Anong dahilan ang maaaring nagtulak sa inyong sirain ang inyong sarili? Pagkainip sa buhay na walang pag-asa.",
+    "Nauunawaan ang pagpapatiwakal kapag walang pag-asa ang buhay; nais tumakas ng tao sa kasawian sa anumang halaga; sa Espiritismo, nahahayag ang hinaharap at nagiging makatwiran ang pag-asa: kaya wala nang layunin ang pagpapatiwakal; higit pa roon, kinikilalang, sa paraang ito, nakatatakas lamang sa isang paghihirap upang bumagsak muli sa isa pa na sandaang ulit na higit na masama. Ito ang dahilan kung bakit napakarami nang biktima ang inagaw ng Espiritismo sa kusang kamatayan. Lubhang nagkakasala ang mga nagsisikap na papaniwalain ang iba sa pamamagitan ng mga maling pangangatwirang siyentipiko, at diumano’y sa ngalan ng katwiran, sa nakapanlulumong ideyang ito, bukal ng napakaraming paghihirap at krimen, na natatapos ang lahat kasama ng buhay! Mananagot sila, hindi lamang sa sarili nilang mga pagkakamali, kundi sa lahat ng paghihirap na naging sanhi sila."
+   ]
+  },
+  "p32": {
+   "source": "967d07c913477227",
+   "status": "machine",
+   "text": [
+    "6. Ninais ninyong tumakas sa mga pagbabago ng kalagayan sa buhay; may napala ba kayo rito? higit ba kayong maligaya ngayon? — S. Bakit walang kawalan!",
+    "7. Maging sapat nawa kayong mabuti upang isulat sa amin ang inyong kalagayan sa pinakamabuting magagawa ninyo. — S. Nagdurusa ako dahil obligado akong maniwala sa lahat ng itinatanggi ko. Ang aking kaluluwa ay parang nasa isang nagliliyab na baga; kakila-kilabot itong pinahihirapan.",
+    "8. Saan nagmula ang mga ideyang materyalistang taglay ninyo noong nabubuhay kayo? — S. Sa isa pang pag-iral, naging masama ako, at hinatulan ang aking Espiritu na magdusa ng mga pahirap ng pag-aalinlangan sa panahon ng aking buhay; kaya ako nagpakamatay.",
+    "May isang buong uri ng mga ideya rito. Madalas itanong kung paano maaaring magkaroon ng mga materyalista, yamang dahil dumaan na sa mundong espirituwal, dapat silang magkaroon ng likas na pagkadama nito; ngayon, ang likas na pagkadamang ito mismo ang ipinagkakait sa ilang Espiritung nag-ingat ng kanilang kapalaluan, at hindi nagsisi sa kanilang mga kamalian. Ang kanilang pagsubok ay ang tamuhin, sa panahon ng buhay sa katawan, at sa pamamagitan ng sarili nilang katwiran, ang patunay ng pag-iral ng Diyos at ng buhay na darating na walang patid na nasa harap ng kanilang mga mata; ngunit madalas na nananaig pa rin ang kapangahasan na walang tanggaping anuman sa ibabaw ng sarili, at dinaranas nila ang parusa nito hanggang sa, nang masupil na ang kanilang kapalaluan, ay sumuko na sila sa wakas sa malinaw na katotohanan."
+   ]
+  },
+  "p33": {
+   "source": "197d8fe179aeff27",
+   "status": "machine",
+   "text": [
+    "9. Nang lunurin ninyo ang inyong sarili, ano ang inisip ninyong mangyayari sa inyo? ano ang mga pinagbulay-bulay ninyo sa sandaling iyon? — S. Wala; ito ay kawalan para sa akin. Nakita ko pagkatapos na, dahil hindi ko pa dinanas ang buong hatol sa akin, lubha pa akong magdurusa.",
+    "10. Ngayon, lubos na ba kayong nakatitiyak sa pag-iral ng Diyos, ng kaluluwa at ng buhay na darating? — S. Ay! labis akong pinahihirapan para rito!",
+    "11. Nakita ba ninyong muli ang inyong kapatid? — S. Oh! hindi.",
+    "12. Bakit ganoon? — S. Bakit pagsasamahin ang aming mga pahirap? nagpapatapon sa sarili sa kasawian, nagsasama-sama sa kaligayahan; ay!",
+    "13. Matutuwa ba kayong makitang muli ang inyong kapatid na matatawag namin diyan, sa tabi ninyo? — S. Hindi, hindi, masyado akong mababa.",
+    "14. Bakit ayaw ninyong tawagin namin siya? — S. Dahil hindi rin siya maligaya.",
+    "15. Kinatatakutan ninyo ang pagkakita sa kaniya; hindi ba makabubuti lamang ito sa inyo? — S. Hindi; sa dakong huli.",
+    "16. May nais ba kayong ipasabi sa inyong mga kamag-anak? — S. Na ipanalangin nila ako."
+   ]
+  },
+  "p34": {
+   "source": "ca2e561e6d26c844",
+   "status": "machine",
+   "text": [
+    "17. Tila, sa lipunang dinadaluhan ninyo, may ilang taong kabahagi sa mga opinyong taglay ninyo noong nabubuhay kayo; mayroon ba kayong sasabihin sa kanila tungkol dito? — S. Ah! ang mga sawi! Maniwala nawa sila sa isa pang buhay! ito ang pinakamaligayang mahahangad ko para sa kanila; kung mauunawaan nila ang aking malungkot na kalagayan, labis silang mapapabulay-bulay nito.",
+    "(Ebokasyon ng kapatid ng nauna, na nagpahayag ng gayon ding mga ideya, ngunit hindi nagpatiwakal. Bagaman sawi, higit siyang panatag; malinaw at nababasa ang kaniyang sulat-kamay.)",
+    "18. Ebokasyon. — S. Maging isang kapaki-pakinabang na aral nawa sa inyo ang larawan ng aming mga pagdurusa, at mahikayat nawa kayong may isa pang buhay, na doon pinagbabayaran ang mga kamalian, ang kawalan ng paniniwala.",
+    "19. Nagkikita ba kayo at ang inyong kapatid na katatawag pa lamang namin? — S. Hindi, tinatakasan niya ako.",
+    "Maaaring itanong kung paano matatakasan ng mga Espiritu ang isa’t isa sa mundong espirituwal, na doon ay walang mga hadlang na materyal, ni mga kanlungang nakatago sa paningin. Ang lahat ay may pagkakaugnay-ugnay sa mundong ito, at kaugnay ng pluwidong kalikasan ng mga nilalang na nananahan dito. Ang mga nakatataas na Espiritu lamang ang may mga pagdamang walang takda; sa mga nakabababang Espiritu, limitado ang mga ito, at para sa kanila ang mga hadlang na pluwido ay may bungang gaya ng mga hadlang na materyal. Nagkukubli ang mga Espiritu sa paningin ng isa’t isa sa pamamagitan ng isang bunga ng kanilang kalooban na kumikilos sa kanilang balot na perispiritu at sa mga pluwido sa paligid. Ngunit ang Maykapal, na nagbabantay sa bawat isa nang indibidwal, gaya ng sa kaniyang mga anak, ay nag-iiwan o nagkakait sa kanila ng kakayahang ito ayon sa mga moral na saloobin ng bawat isa; ayon sa mga kalagayan, ito ay isang parusa o isang gantimpala."
+   ]
+  },
+  "p35": {
+   "source": "a003f0b30716e57c",
+   "status": "machine",
+   "text": [
+    "20. Higit kayong panatag kaysa sa kaniya; mabibigyan ba ninyo kami ng isang higit na tiyak na paglalarawan ng inyong mga pagdurusa? — S. Sa lupa, hindi ba kayo nagdurusa sa inyong amor propyo, sa inyong kapalaluan, kapag obligado kayong umamin sa inyong mga pagkakamali? Hindi ba naghihimagsik ang inyong isip sa kaisipang magpakababa sa harap ng nagpapatunay sa inyong nasa kamalian kayo? Buweno! ano sa palagay ninyo ang ipinagdurusa ng Espiritung, sa panahon ng isang buong pag-iral, ay nahikayat na walang umiiral pagkatapos niya, na tama siya laban sa lahat? Kapag biglang natagpuan niya ang sarili sa harap ng nagniningning na katotohanan, nalilipol siya, nahihiya siya. Dito ay idinaragdag ang sumbat ng budhi na nakalimot siya nang napakatagal sa pag-iral ng isang Diyos na napakabuti, napakamapagpaumanhin. Di-makayanan ang kaniyang kalagayan; hindi siya nakasusumpong ng kapanatagan, ni ng pahinga; makasusumpong lamang siyang muli ng kaunting katahimikan sa sandaling aantigin siya ng banal na biyaya, ibig sabihin, ng pag-ibig ng Diyos, sapagkat labis na sinasakop ng kapalaluan ang ating kaawa-awang espiritu, kaya binabalot nito itong buo, at kailangan pa nito ng mahabang panahon upang mahubad ang nakamamatay na kasuotang ito; ang panalangin lamang ng ating mga kapatid ang makatutulong sa ating maalis ito."
+   ]
+  },
+  "p36": {
+   "source": "33346e17d09cdbc6",
+   "status": "machine",
+   "text": [
+    "21. Nais ba ninyong sabihin ang inyong mga kapatid na buhay o mga Espiritu? — S. Kapuwa ang mga buhay at ang mga Espiritu.",
+    "22. Samantalang nakikipag-usap kami sa inyong kapatid, isang taong naririto ang nanalangin para sa kaniya; naging kapaki-pakinabang ba sa kaniya ang panalanging ito? — S. Hindi ito masasayang. Kung itinataboy niya ang biyaya ngayon, babalik ito sa kaniya, kapag nasa kalagayan na siyang dumulog sa maka-Diyos na panaseang ito.",
+    "Nakikita natin dito ang isa pang uri ng kaparusahan, ngunit hindi ito magkapareho sa lahat ng di-naniniwala; ito ay, bukod sa pagdurusa, ang pangangailangan, para sa Espiritung ito, na kilalanin ang mga katotohanang itinatwa niya noong nabubuhay siya. Ang kaniyang mga kasalukuyang ideya ay nagpapahiwatig ng isang tiyak na pagsulong kung ihahambing sa ibang mga Espiritung nagpupumilit sa pagtanggi sa Diyos. Isa na itong bagay at isang simula ng kababaang-loob ang aminin na nagkamali. Higit sa malamang na, sa kaniyang susunod na pagkakatawang-tao, ang kawalan ng paniniwala ay magbibigay-daan na sa likas na pagkadama ng pananampalataya."
+   ]
+  },
+  "p37": {
+   "source": "5a5cff318e150f12",
+   "status": "machine",
+   "text": [
+    "Nang ipadala ang kinalabasan ng dalawang ebokasyong ito sa taong humiling sa aming gawin ang mga ito, natanggap namin mula rito ang sumusunod na sagot:",
+    "“Hindi ninyo maniniwalaan, ginoo, ang malaking kabutihang idinulot ng ebokasyon ng aking biyenang lalaki at ng aking tiyo. Lubos namin silang nakilala; lalo na ang sulat-kamay ng una ay may kapansin-pansing pagkakatulad sa sulat-kamay niya noong nabubuhay siya, lalo pa nga dahil, sa mga huling buwang ginugol niya sa piling namin, ito ay putol-putol at di-mabasa; natatagpuan doon ang gayon ding hugis ng mga guhit ng titik, ng palamuti ng lagda, at ng ilang titik. Tungkol sa mga salita, sa mga pananalita at sa estilo, higit pa itong kapansin-pansin; para sa amin, lubos ang pagkakatulad, maliban sa higit na siyang naliwanagan tungkol sa Diyos, sa kaluluwa at sa kawalang-hanggan na napakatahas niyang itinanggi noong una. Kaya lubos kaming nakatitiyak sa kaniyang pagkakakilanlan; maluluwalhati ang Diyos dito sa pamamagitan ng aming higit na matatag na paniniwala sa Espiritismo, at ang ating mga kapatid, mga Espiritu at mga buhay, ay magiging higit na mabuti dahil dito. Ang pagkakakilanlan ng kaniyang kapatid ay hindi rin gaanong mapag-aalinlanganan; maliban sa napakalaking pagkakaiba ng ateista sa mananampalataya, nakilala namin ang kaniyang karakter, ang kaniyang estilo, ang kaniyang mga anyo ng pangungusap; isang salita higit sa lahat ang tumama sa amin, ang salitang panasea; ito ang kaniyang nakagawiang salita; sinasabi at inuulit niya ito sa lahat at sa bawat sandali."
+   ]
+  },
+  "p38": {
+   "source": "bfed7314ca07b51f",
+   "status": "machine",
+   "text": [
+    "“Ibinahagi ko ang dalawang ebokasyong ito sa ilang tao, na tinamaan ng pagiging totoo ng mga ito; ngunit ang mga di-naniniwala, ang mga kabahagi sa mga opinyon ng aking dalawang kamag-anak, ay nagnais sana ng mga sagot na higit pang tahas: na tukuyin ni G. D…, halimbawa, ang pook na pinaglibingan sa kaniya, ang pook na pinaglunuran niya, kung sa anong paraan niya ito ginawa, atbp. Upang bigyang-kasiyahan sila at papaniwalain sila, hindi ba ninyo siya matatawag na muli, at sa kasong iyon, mamarapatin ba ninyong iukol sa kaniya ang mga sumusunod na tanong: saan at paano niya isinagawa ang kaniyang pagpapatiwakal? — gaano siya katagal nanatili sa ilalim ng tubig? — sa anong pook natagpuan ang kaniyang katawan? — sa anong lugar siya inilibing? — sa anong paraan, sibil o panrelihiyon, isinagawa ang kaniyang paglilibing, atbp.?",
+    "“Mangyaring, hinihiling ko sa inyo, ginoo, pasagutan ninyo nang tahas ang mga katanungang ito na mahalaga para sa mga nag-aalinlangan pa; nakatitiyak ako sa napakalaking kabutihang idudulot nito. Ginagawa ko ang paraan upang makarating sa inyo ang aking liham bukas, Biyernes, upang magawa ninyo ang ebokasyong ito sa pulong ng Samahan na gaganapin sa araw na iyon… atbp.”"
+   ]
+  },
+  "p39": {
+   "source": "a39ad89fc43e0fb3",
+   "status": "machine",
+   "text": [
+    "Muli naming inilathala ang liham na ito dahil sa pangyayari ng pagkakakilanlang pinatutunayan nito; idinaragdag namin dito ang sagot na ibinigay namin dito, para sa pagkatuto ng mga taong hindi sanay sa mga pakikipag-ugnayan mula sa kabilang-buhay.",
+    "“… Ang mga tanong na hinihiling ninyong muli naming iukol sa Espiritu ng inyong biyenang lalaki ay walang alinlangang udyok ng isang kapuri-puring layunin, ang papaniwalain ang mga di-naniniwala, sapagkat, sa inyo, walang humahalong anumang damdamin ng pag-aalinlangan at ng pag-uusisa; ngunit ang isang higit na sakdal na kaalaman sa agham na espiritista ay nagpaunawa sana sa inyong kalabisan ang mga ito. — Una, sa paghiling sa aking pasagutin nang tahas ang inyong kamag-anak, walang alinlangang hindi ninyo nalalaman na hindi napamamahalaan ang mga Espiritu ayon sa sariling nais; sumasagot sila kapag nais nila, gaya ng nais nila, at madalas ay gaya ng magagawa nila; higit pang malaki ang kanilang kalayaang kumilos kaysa noong nabubuhay sila, at may higit silang mga paraan upang takasan ang moral na pamimilit na nanaising gawin sa kanila. Ang mga pinakamabuting patunay ng pagkakakilanlan ay ang mga ibinibigay nila nang kusa, sa sarili nilang kalooban, o isinisilang mula sa mga kalagayan, at walang saysay, kadalasan, na sikaping idulot ang mga ito. Pinatunayan ng inyong kamag-anak ang kaniyang pagkakakilanlan sa paraang di-matatanggihan ayon sa inyo; kaya higit sa malamang na tatanggi siyang sumagot sa mga tanong na may mabuting karapatan siyang ituring na kalabisan, at ginawa upang bigyang-kasiyahan ang pag-uusisa ng mga taong hindi mahalaga sa kaniya. Maaari siyang sumagot, gaya ng madalas na ginawa ng ibang mga Espiritu sa gayong kaso: “Ano ang silbi ng pagtatanong sa akin ng mga bagay na alam ninyo?” Idaragdag ko pa nga na ang kalagayan ng pagkalito at ng pagdurusang kinaroroonan niya ay tiyak na nagpapahirap pang lalo sa kaniya sa mga pagsasaliksik ng ganitong uri; ito ay ganap na parang nais pilitin ang isang maysakit na bahagya nang makapag-isip at makapagsalita na isalaysay ang mga detalye ng kaniyang buhay; tiyak na ito ay pagkukulang sa paggalang na dapat iukol sa kaniyang kalagayan."
+   ]
+  },
+  "p40": {
+   "source": "574755ecf84308b2",
+   "status": "machine",
+   "text": [
+    "“Tungkol sa kinalabasang inaasahan ninyo rito, magiging wala ito, makatitiyak kayo. Ang mga patunay ng pagkakakilanlang ibinigay ay may lubhang higit na halaga, dahil mismo sa kusa ang mga ito, at walang anumang makapagbibigay ng pahiwatig; kung hindi nasisiyahan dito ang mga di-naniniwala, hindi sila higit na masisiyahan, marahil ay lalo pa ngang hindi, sa mga tanong na inaasahan at maaari nilang paghinalaan ng pagsasabwatan. May mga taong walang anumang makapagpapaniwala; kahit makita nila ng sarili nilang mga mata ang inyong kamag-anak mismo, sasabihin nilang laruan sila ng isang halusinasyon.",
+    "“Dalawang salita pa, ginoo, tungkol sa inyong kahilingan sa aking gawin ang ebokasyong ito sa mismong araw na matatanggap ko ang inyong liham. Hindi ginagawa nang ganito ang mga ebokasyon sa isang kumpas ng tungkod; hindi laging sumasagot ang mga Espiritu sa ating tawag; upang mangyari ito, kailangang magagawa nila ito o nais nila ito; kailangan, bukod dito, ang isang medyum na naaangkop sa kanila, at may natatanging kakayahang kailangan; na makukuha ang medyum na ito sa isang takdang sandali; na katugma ng Espiritu ang kapaligiran, atbp. Lahat ng ito ay mga kalagayang hindi kailanman magagarantiyahan, at mahalagang malaman kapag nais gawin nang seryoso ang bagay.”"
+   ]
+  },
+  "p41": {
+   "source": "c39bf5cdf5df070c",
+   "status": "machine",
+   "text": [
+    "Siya ay isang mayamang lalaki, may pinag-aralan, mapagpatawang makata, may karakter na mabuti, matulungin at puno ng kabaitan, at may lubos na karangalan. Nalagay sa panganib ang kaniyang kayamanan ng mga maling pamumuhunan; dahil hindi na ipinahihintulot ng kaniyang edad na maibalik ito, sumuko siya sa panghihina ng loob at nagpatiwakal noong Disyembre 1864, sa pagbibigti sa kaniyang silid-tulugan. Hindi siya isang materyalista, ni isang ateista, kundi isang taong may ugaling medyo mababaw, na hindi gaanong nag-aalala sa buhay na darating. Dahil matalik namin siyang nakilala, tinawag namin siya apat na buwan pagkatapos ng kaniyang kamatayan, dahil sa pakikiramay sa kaniyang pagkatao.",
+    "Ebokasyon. — Pinanghihinayangan ko ang lupa; nagkaroon ako roon ng mga kabiguan, ngunit hindi gaanong malaki kaysa rito. Nangarap ako ng mga kababalaghan, at nasa ibaba ako ng huwarang katunayang inakala ko rito. Halu-halo ang mundo ng mga Espiritu, at upang gawin itong makakayanan, kakailanganin ang isang mabuting pagbubukod. Hindi ako makapaniwala! Anong mga larawan ng mga kaugalian ng mga Espiritu ang magagawa rito! Si Balzac ang dapat gumawa; magiging mahirap ito. Ngunit hindi ko siya nakita; kaya nasaan ang mga dakilang Espiritung ito na napakalakas na humagupit sa mga masamang hilig ng sangkatauhan? Dapat silang, gaya ko, manahan dito nang ilang panahon, bago pumunta sa mga higit na mataas na rehiyon. Ito ay isang kakatwang pandemonyo na kinalulugdan kong pagmasdan, at nananatili ako rito."
+   ]
+  },
+  "p42": {
+   "source": "7df273fd8b5578f0",
+   "status": "machine",
+   "text": [
+    "Bagaman ipinahahayag ng Espiritu na nasa isang lipunang lubhang halu-halo siya, at dahil dito ay ng mga nakabababang Espiritu, may dahilan ang kaniyang pananalita upang gulatin kami, dahil sa kaniyang uri ng kamatayan na hindi niya binabanggit sa anumang paraan, sapagkat sa ibang bagay ito nga ang aninag ng kaniyang karakter. Nag-iwan ito sa amin ng ilang pag-aalinlangan sa kaniyang pagkakakilanlan.",
+    "T. Mangyaring sabihin ninyo sa amin, hinihiling ko sa inyo, kung paano kayo namatay? — S. Paano ako namatay? Sa kamatayang pinili ko; kinalugdan ko ito; sapat akong matagal na nagbulay-bulay sa kamatayang dapat kong piliin upang palayain ako sa buhay. At, sa totoo lang, inaamin kong wala akong gaanong napala rito, maliban sa mapalaya sa aking mga alalahaning materyal, ngunit upang makatagpo ng mga higit na mabigat, higit na mahirap sa aking kalagayan bilang Espiritu na hindi ko nakikita nang pauna ang wakas.",
+    "T. (Sa patnubay ng medyum.) Ang Espiritu nga ba ni G. Félicien ang sumagot? Nagtataka kami sa halos walang-bahalang pananalitang ito sa isang nagpatiwakal. — S. Oo; ngunit dahil sa isang damdaming mapagpapaumanhinan sa kaniyang kalagayan, at mauunawaan ninyo, ayaw niyang ihayag sa medyum ang kaniyang uri ng kamatayan; kaya siya gumawa ng mga pangungusap na paligoy-ligoy; sa wakas ay inamin niya ito, inakay ng inyong tuwirang tanong, ngunit lubha siyang naaapektuhan nito. Labis siyang nagdurusa sa kaniyang pagpapatiwakal, at inilalayo niya hangga’t magagawa niya ang lahat ng nagpapaalala sa kaniya ng malagim na wakas na ito."
+   ]
+  },
+  "p43": {
+   "source": "871e608255b8ba44",
+   "status": "machine",
+   "text": [
+    "T. (Sa Espiritu.) Lalo kaming naapektuhan ng inyong kamatayan dahil nakita namin nang pauna ang mga malungkot na bunga nito para sa inyo, at higit sa lahat dahil sa pagpapahalaga at sa pagmamahal na iniukol namin sa inyo. Sa aking sarili, hindi ko nalilimutan kung gaano kayo naging mabuti at matulungin sa akin. Magiging maligaya akong ipakita sa inyo ang aking pagkilala ng utang-na-loob, kung may magagawa akong kapaki-pakinabang sa inyo. — S. At gayunman, hindi ko matakasan sa ibang paraan ang mga kagipitan ng aking kalagayang materyal. Ngayon, mga panalangin lamang ang kailangan ko; higit sa lahat ay manalangin kayo upang mapalaya ako sa mga kasindak-sindak na kasamang nasa piling ko at gumagambala sa akin sa kanilang mga halakhak, sa kanilang mga sigaw at sa kanilang mga panunuyang mula sa impiyerno. Tinatawag nila akong duwag at tama sila; karuwagan ang lisanin ang buhay. Ilang ulit na akong bumagsak sa pagsubok na ito. Gayunman, ipinangako kong mabuti sa sarili na hindi mabibigo… Katalagahan!… Ah! manalangin kayo; anong parusa ang sa akin! Labis akong sawi! higit ang magagawa ninyo para sa akin sa paggawa nito, kaysa sa nagawa ko para sa inyo, noong nasa lupa ako; ngunit ang pagsubok na napakadalas ko nang pinagbiguan, ay tumitindig sa harap ko sa mga guhit na di-mabubura; kailangan ko itong danasin muli sa isang takdang panahon; magkakaroon ba ako ng lakas? Ah! Ang napakadalas na magsimulang muli ng buhay! Ang napakatagal na makipaglaban at tangayin ng mga pangyayari sa pagbagsak nang labag sa sariling kalooban, nakapanlulumo ito, kahit dito! kaya kailangan ko ng lakas. Nasasalok ito sa panalangin, sabi nila: ipanalangin ninyo ako; nais ko ring manalangin."
+   ]
+  },
+  "p44": {
+   "source": "3dcc93b43a1711bc",
+   "status": "machine",
+   "text": [
+    "Ang partikular na kasong ito ng pagpapatiwakal, bagaman isinagawa sa mga napakakaraniwang kalagayan, ay nagpapakita gayunman sa ilalim ng isang natatanging yugto. Ipinakikita nito sa atin ang isang Espiritung ilang ulit nang bumagsak sa pagsubok na ito na umuulit sa bawat pag-iral at uulit hangga’t hindi siya nagkakaroon ng lakas na labanan ito. Ito ang pagpapatibay sa simulaing ito, na kapag hindi naabot ang layunin ng pagbuti na dahil dito tayo nagkatawang-tao, nagdusa tayo nang walang pakinabang, sapagkat kailangan natin itong simulang muli hanggang sa lumabas tayong nagtatagumpay sa pakikipaglaban.",
+    "— (Sa Espiritu ni G. Félicien.) Makinig kayo, hinihiling ko sa inyo, sa sasabihin ko sa inyo, at mangyaring pagbulay-bulayin ninyo ang aking mga salita. Ang tinatawag ninyong katalagahan ay walang iba kundi ang sarili ninyong kahinaan, sapagkat walang katalagahan, kung hindi ay hindi mananagot ang tao sa kaniyang mga gawa. Laging malaya ang tao, at ito ang kaniyang pinakamagandang pribilehiyo; hindi ninais ng Diyos na gawin siyang isang makinang kumikilos at sumusunod nang bulag. Kung ginagawa siya ng kalayaang ito na maaaring magkamali, ginagawa rin siya nito na maaaring maging sakdal, at sa pamamagitan lamang ng kasakdalan siya nakararating sa kataas-taasang kaligayahan. Ang kaniyang kapalaluan lamang ang nagtutulak sa kaniyang isisi sa Tadhana ang kaniyang mga kasawian sa lupa, samantalang kadalasan ay ang kaniyang kapabayaan lamang ang dapat niyang sisihin. Isa kayong kapansin-pansing halimbawa nito sa inyong huling pag-iral; nasa inyo ang lahat ng kailangan upang maging maligaya ayon sa mundo: talas ng isip, talento, kayamanan, paggalang na nararapat; wala kayong mga masamang hilig na nakasisira ng kabuhayan, at sa kabaligtaran, may mga katangiang kapuri-puri; paano nangyaring lubusang nalagay sa panganib ang inyong kalagayan? Dahil lamang sa inyong kakulangan ng pag-iingat. Aminin ninyong kung kumilos sana kayo nang may higit na pag-iingat, kung natuto sana kayong makuntento sa magandang bahaging nasa inyo, sa halip na sikaping dagdagan ito nang hindi kailangan, hindi sana kayo nasira. Kaya walang anumang katalagahan, yamang naiwasan sana ninyo ang nangyari."
+   ]
+  },
+  "p45": {
+   "source": "bee54899c5e23750",
+   "status": "machine",
+   "text": [
+    "Ang inyong pagsubok ay binubuo ng isang pagkakadugtong-dugtong ng mga kalagayang dapat magbigay sa inyo, hindi ng pangangailangan, kundi ng tukso ng pagpapatiwakal; sa kasamaang-palad para sa inyo, sa kabila ng inyong talas ng isip at ng inyong pinag-aralan, hindi ninyo nagawang daigin ang mga kalagayang ito, at pinapasan ninyo ang parusa ng inyong kahinaan. Ang pagsubok na ito, gaya ng tama ninyong nakukutuban, ay uulit pa; sa inyong susunod na pag-iral, magiging puntirya kayo ng mga pangyayaring muling magdudulot ng kaisipan ng pagpapatiwakal, at gayon din ang mangyayari hanggang sa magtagumpay kayo.",
+    "Sa halip na sisihin ang kapalaran, na sarili ninyong gawa, hangaan ninyo ang kabutihan ng Diyos na, sa halip na hatulan kayo nang walang kapatawaran sa isang unang kamalian, ay walang tigil na nag-aalok sa inyo ng mga paraan upang bayaran ito. Kaya magdurusa kayo, hindi nang walang hanggan, kundi hangga’t hindi nagaganap ang pagbabayad-pinsala. Nakasalalay sa inyo na gumawa sa kalagayan ng Espiritu ng mga napakasiglang pasiya, magpahayag sa Diyos ng isang napakatapat na pagsisisi, humiling nang buong pagpupumilit ng suporta ng mabubuting Espiritu, upang dumating kayo sa lupa na nababaluti laban sa lahat ng tukso. Kapag nakamtan na ang tagumpay na ito, lalakad kayo sa daan ng kaligayahan nang lalong mabilis, sapagkat, sa ibang mga bagay, napakalaki na ng inyong pagsulong. Kaya ito ay isa pang hakbang na dapat tawirin; tutulungan namin kayo rito sa pamamagitan ng aming mga panalangin, ngunit mawawalan ng kapangyarihan ang mga ito kung hindi ninyo kami tutulungan sa pamamagitan ng inyong mga pagsisikap."
+   ]
+  },
+  "p46": {
+   "source": "258acff26bd23097",
+   "status": "machine",
+   "text": [
+    "S. Salamat, oh! salamat sa inyong mabubuting pangaral, kailangang-kailangan ko nga ang mga ito, sapagkat higit akong sawi kaysa sa nais kong ipakita. Pakikinabangan ko ang mga ito, tinitiyak ko sa inyo, at maghahanda ako sa aking susunod na pagkakatawang-tao na doon ay gagawin ko ang paraan upang hindi bumagsak sa pagkakataong ito. Nananabik akong makalabas sa hamak na kapaligirang pinagtapunan sa akin dito.",
+    "FÉLICIEN."
+   ]
+  },
+  "p47": {
+   "source": "769a2d24b24d2a4d",
+   "status": "machine",
+   "text": [
+    "Tenedor de libro sa isang bangko sa Canada; nagpatiwakal noong ika-28 ng Pebrero 1865. Ang isa sa aming mga korespondiyente, doktor sa medisina at parmasyutiko sa bayan ding iyon, ay nagbigay sa amin ng mga sumusunod na kabatiran tungkol sa kaniya:",
+    "“Mahigit dalawampung taon ko nang kilala si Bell. Siya ay isang taong di-nakapipinsala at ama ng isang malaking pamilya. May ilang panahon na ang nakalilipas, ipinalagay niyang bumili siya ng lason sa akin at ginamit niya ito sa paglason sa isang tao. Napakadalas niyang pumunta upang magsumamo sa aking sabihin sa kaniya kung kailan ko ito ipinagbili sa kaniya, at noon ay napadadala siya sa mga kakila-kilabot na silakbo. Nawawalan siya ng tulog, sinisisi niya ang sarili, hinahampas niya ang kaniyang dibdib. Nasa isang walang tigil na pagkabalisa ang kaniyang pamilya, mula sa ika-apat ng hapon hanggang sa ika-siyam ng umaga, sandaling pumupunta siya sa bangko na doon ay iniingatan niya ang kaniyang mga aklat sa isang napakaayos na paraan, nang hindi kailanman gumagawa ng kahit isang pagkakamali. Nakagawian niyang sabihing isang nilalang na nadarama niya: sa loob niya, ang nagpapaingat sa kaniya ng kaniyang mga kuwenta nang may kaayusan at kawastuhan. Sa sandaling tila naniwala na siyang walang katuturan ang kaniyang mga kaisipan, bumubulalas siya: Hindi, hindi, nais ninyo akong linlangin… naaalaala ko… totoo iyon.”"
+   ]
+  },
+  "p48": {
+   "source": "3d565af35cc4fdb5",
+   "status": "machine",
+   "text": [
+    "Tinawag si Antoine Bell sa Paris, noong ika-17 ng Abril 1865, sa kahilingan ng kaniyang kaibigan.",
+    "1. Ebokasyon. — S. Ano ang nais ninyo sa akin? Ang isailalim ako sa isang pagtatanong? walang silbi iyon, aaminin ko ang lahat.",
+    "2. Malayo sa aming isip ang nais na pahirapan kayo sa mga mapanghimasok na tanong; ang ninanais lamang namin ay malaman kung ano ang inyong kalagayan sa mundong kinaroroonan ninyo, at kung maaari kaming maging kapaki-pakinabang sa inyo. — S. Ah! kung magagawa ninyo iyon, labis ko itong kikilalaning utang-na-loob sa inyo! Nasisindak ako sa aking krimen, at labis akong sawi!",
+    "3. Ang aming mga panalangin, umaasa kami rito, ay magpapagaan sa inyong mga parusa. Bukod dito, sa tingin namin ay nasa mabubuting kondisyon kayo; nasa inyo ang pagsisisi, at isa na itong simula ng panunumbalik. Ang Diyos, na walang hanggan ang habag, ay laging naaawa sa nagsisising makasalanan. Manalangin kayo na kasama namin. (Dito, sinasabi ang panalangin para sa mga nagpatiwakal, na matatagpuan sa Ang Ebanghelyo Ayon sa Espiritismo.)"
+   ]
+  },
+  "p49": {
+   "source": "2691eb3ee8484b07",
+   "status": "machine",
+   "text": [
+    "Ngayon, nais ba ninyong sabihin sa amin kung sa anong krimen ninyo kinikilalang nagkasala kayo. Isasaalang-alang para sa inyo ang pag-aming ito na ginawa nang may kababaang-loob. — S. Hayaan muna ninyong pasalamatan ko kayo sa pag-asang kasisilang pa lamang ninyo sa aking puso. Ay! napakatagal na panahon na ang nakalilipas, nabuhay ako sa isang bayang ang mga pader ay hinuhugasan ng dagat ng Timog. Umibig ako sa isang maganda at batang dalaga na tumugon sa aking pag-ibig; ngunit dukha ako, at itinaboy ako ng kaniyang pamilya. Ipinahayag niya sa aking pakakasalan niya ang anak na lalaki ng isang mangangalakal na ang kalakal ay umaabot sa kabila ng dalawang dagat, at pinaalis ako. Baliw sa sakit, nagpasiya akong kitlin ang aking buhay, pagkatapos bigyang-kasiyahan ang aking paghihiganti sa pagpatay sa aking kinasusuklamang karibal. Gayunman, nasusuklam ako sa mga marahas na paraan; nangingilabot ako sa ideya ng krimeng ito, ngunit nanaig ang aking paninibugho. Sa bisperas ng araw na mapapasakaniya ang aking minamahal, namatay siyang nilason sa pamamagitan ng aking mga pakana, dahil nakita kong higit na madali ang paraang ito. Ganito naipaliliwanag ang mga pagkaalaalang ito sa nakaraan. Oo, nabuhay na ako, at kailangan ko pang mabuhay muli… Oh! Diyos ko, maawa kayo sa aking kahinaan at sa aking mga luha."
+   ]
+  },
+  "p50": {
+   "source": "abb1e42671fc1ab9",
+   "status": "machine",
+   "text": [
+    "4. Ikinalulungkot namin ang kasawiang ito na nagpaantala sa inyong pagsulong, at tapat kaming naaawa sa inyo; ngunit, yamang nagsisisi kayo, maaawa sa inyo ang Diyos. Sabihin ninyo sa amin, hinihiling ko sa inyo, kung isinagawa ninyo ang inyong balak na pagpapatiwakal. — S. Hindi; inaamin ko sa aking kahihiyan na bumalik ang pag-asa sa aking puso, ninais kong tamasahin ang gantimpala ng aking krimen; ngunit ipinagkanulo ako ng mga sumbat ng aking budhi; pinagbayaran ko sa huling parusa ang sandaling iyon ng pagkaligaw: binitay ako.",
+    "5. May kamalayan ba kayo sa masamang gawang ito sa inyong huling pag-iral? — S. Sa mga huling taon lamang ng aking buhay, at narito kung paano. Mabuti ako sa kalikasan; pagkatapos kong isailalim, gaya ng lahat ng mamamatay-taong Espiritu, sa pahirap ng walang tigil na pagkakita sa aking biktima na humahabol sa akin gaya ng isang buhay na sumbat ng budhi, pinalaya ako mula rito pagkaraan ng napakahabang mga taon sa pamamagitan ng aking mga panalangin at ng aking pagsisisi. Sinimulan kong muli sa isa pang pagkakataon ang buhay, ang huli, at tinawid ko itong payapa at natatakot. Taglay ko sa loob ko ang isang malabong likas na pagkadama ng aking likas na kahinaan at ng aking naunang kamalian na naingatan ko ang nakatagong alaala. Ngunit isang Espiritung nang-aali at mapaghiganti, na walang iba kundi ang ama ng aking biktima, ay hindi gaanong nahirapang sakupin ako, at buhaying muli sa aking puso, na parang sa isang mahiwagang salamin, ang mga alaala ng nakaraan."
+   ]
+  },
+  "p51": {
+   "source": "4fd57020bdaaf305",
+   "status": "machine",
+   "text": [
+    "Halinhinang naiimpluwensiyahan niya at ng patnubay na nagsasanggalang sa akin, ako ang manlalason, o ang ama ng pamilya na kumikita ng tinapay ng kaniyang mga anak sa pamamagitan ng kaniyang paggawa. Nahalina ng demonyong ito na nang-aali, itinulak niya ako sa pagpapatiwakal. Lubha akong nagkasala, totoo, ngunit hindi gaano kaysa kung ako mismo ang nagpasiya nito. Ang mga nagpatiwakal na nasa aking kategorya, at masyadong mahina kaya hindi makalaban sa mga Espiritung nang-aali, ay hindi gaanong nagkasala at hindi gaanong pinarurusahan kaysa sa mga kumikitil ng sariling buhay dahil sa pagkilos lamang ng kanilang malayang pagpapasiya. Manalangin kayo na kasama ko para sa Espiritung nakaimpluwensiya sa akin nang lubhang nakamamatay, upang talikuran niya ang kaniyang mga damdamin ng paghihiganti, at manalangin din kayo para sa akin, upang matamo ko ang lakas at ang siglang kailangan upang hindi manghina sa pagsubok ng pagpapatiwakal sa malayang kalooban na pagdaraanan ko, sabi nila sa akin, sa aking susunod na pagkakatawang-tao.",
+    "6. (Sa patnubay ng medyum.) Maaari ba talagang itulak ng isang Espiritung nang-aali ang tao sa pagpapatiwakal? — S. Tiyak, sapagkat ang pag-aali na, sa sarili nito, ay isang uri ng pagsubok, ay maaaring magsuot ng lahat ng anyo; ngunit hindi ito maidadahilan. Laging taglay ng tao ang kaniyang malayang pagpapasiya at, dahil dito, malaya siyang sumuko o lumaban sa mga udyok na pumupuntirya sa kaniya; kapag bumagsak siya, ito ay laging dahil sa kaniyang kalooban. Bukod dito, tama ang Espiritu kapag sinasabi niyang ang gumagawa ng masama sa udyok ng iba ay hindi gaanong kasisisi at hindi gaanong pinarurusahan kaysa kapag ginagawa niya ito sa sarili niyang pagkukusa; ngunit hindi siya nagiging walang sala, sapagkat, mula sa sandaling hinahayaan niyang mailihis siya sa tuwid na daan, ito ay dahil hindi pa sapat na malakas ang pagkakaugat ng mabuti sa kaniya."
+   ]
+  },
+  "p52": {
+   "source": "932cfc6882cb1d04",
+   "status": "machine",
+   "text": [
+    "7. Paano nangyaring, sa kabila ng panalangin at ng pagsisising nagpalaya sa Espiritung ito sa pahirap na nararanasan niya sa pagkakita sa kaniyang biktima, ay hinabol pa rin siya ng paghihiganti ng Espiritung nang-aali sa kaniyang huling pagkakatawang-tao? — S. Ang pagsisisi, alam ninyo ito, ay paunang kondisyon lamang na kailangang-kailangan sa panunumbalik, ngunit hindi ito sapat upang palayain ang nagkasala sa lahat ng parusa; hindi nakukuntento ang Diyos sa mga pangako; kailangang patunayan, sa pamamagitan ng mga gawa, ang katatagan ng pagbabalik sa mabuti; kaya isinasailalim ang Espiritu sa mga bagong pagsubok na nagpapalakas sa kaniya, kasabay ng pagpapatamo ng mga ito sa kaniya ng isa pang karapatan kapag lumabas siyang nagtatagumpay rito. Puntirya siya ng mga paghabol ng masasamang Espiritu, hanggang sa madama ng mga ito na sapat na siyang malakas upang labanan sila; saka nila siya iniiwang mapayapa, sapagkat alam nilang magiging walang silbi ang kanilang mga pagtatangka.",
+    "Ipinakikita sa atin ng dalawang huling halimbawang ito ang iisang pagsubok na umuulit sa bawat pagkakatawang-tao, hangga’t bumabagsak tayo rito. Ipinakikita sa atin ni Antoine Bell, bukod dito, ang pangyayaring nakapagtuturo rin nang gayon, ang tungkol sa isang taong hinahabol ng alaala ng isang krimeng ginawa sa isang naunang pag-iral, bilang isang sumbat ng budhi at isang babala. Nakikita natin dito na ang lahat ng pag-iral ay magkakaugnay sa isa’t isa; nagniningning ang katarungan at ang kabutihan ng Diyos sa kakayahang iniiwan niya sa tao na unti-unting bumuti, nang hindi kailanman isinasara sa kaniya ang pinto ng pagtubos sa kaniyang mga kamalian; pinarurusahan ang nagkasala ng kaniya mismong kamalian, at ang parusa, sa halip na maging isang paghihiganti ng Diyos, ay ang paraang ginagamit upang pasulungin siya."
+   ]
+  }
+ }
+}
