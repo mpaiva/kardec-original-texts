@@ -1,0 +1,1 @@
+{ "appId": "dev.kardec.code", "appName": "TheKardecCode", "webDir": "www", "backgroundColor": "#000747", "plugins": { "SystemBars": { "style": "DARK", "initialViewportFitValueHint": "cover" } }, "ios": { "contentInset": "never" } }

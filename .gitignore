@@ -10,3 +10,6 @@ __pycache__/
 /website/site/design/
 /website/site/icons/
 /website/site/sw.js
+/website/site/code/
+/code/www/data/
+/code/www/sw.js

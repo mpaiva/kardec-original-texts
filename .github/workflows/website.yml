@@ -3,7 +3,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ['website/**', 'translations/**', 'design-system/**', 'plugins/kardec-original-texts/skills/**', '.github/workflows/website.yml']
+    paths: ['website/**', 'translations/**', 'design-system/**', 'code/**', 'plugins/kardec-original-texts/skills/**', '.github/workflows/website.yml']
   workflow_dispatch:
 permissions:
   contents: read

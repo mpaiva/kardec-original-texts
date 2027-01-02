@@ -1,0 +1,28 @@
+{
+  "name": "thekardeccode",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The questions of The Spirits' Book by Allan Kardec on a dial",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "book": "node scripts/book.mjs",
+    "build": "node scripts/offline.mjs",
+    "test": "node test/app.mjs",
+    "native": "npm run build && cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/share": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1",
+    "playwright-core": "^1.66.1"
+  }
+}

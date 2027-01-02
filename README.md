@@ -89,7 +89,7 @@ There is also a small plugin that holds only *Qu'est-ce que le spiritisme*, Kard
 
 ## Website and API
 
-The same texts are also a [simple website to read and search the six books](https://kardec.dev/), with menus in English, Portuguese, Spanish, Filipino and French. Developers can use the texts in their own apps through a free, read-only API, explained in the [guide for developers](https://kardec.dev/api/). [Boudet](https://boudet.app), a website for studying Kardec in a group, is built on it. [Translations](translations/README.md) are kept in this repository. The [website guide](website/README.md) explains how all of it is built.
+The same texts are also a [simple website to read and search the six books](https://kardec.dev/), with menus in English, Portuguese, Spanish, Filipino and French. Developers can use the texts in their own apps through a free, read-only API, explained in the [guide for developers](https://kardec.dev/api/). [Boudet](https://boudet.app), a website for studying Kardec in a group, is built on it. [TheKardecCode](https://kardec.dev/code/) is an app with the questions of The Spirits' Book on a dial; its code is in the [code folder](code/README.md). [Translations](translations/README.md) are kept in this repository. The [website guide](website/README.md) explains how all of it is built.
 
 ## Design system
 

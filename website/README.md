@@ -9,6 +9,7 @@ A simple website to read, search and question six books by Allan Kardec, from th
 - **Favorites and sharing.** `site/favorites.js` puts a heart and a share button under every question and passage of the books. Favorites stay in the browser. The share button draws a picture for Instagram, as a post or a story in three styles, on the reader's own device.
 - **Highlights, notes and questions.** `site/marks.js` lets a reader select words, or choose a sentence from a list, to highlight them, add a note or ask an AI. Marks stay in the browser and are listed at `#notes`. A question opens in the reader's own Claude or ChatGPT, together with the French passage.
 - **Suggested questions.** The home page shows three questions at a time from `site/questions.js`, in random order. Each one names the passages that answer it, and they come first in the results. The build stops if a passage does not exist.
+- **TheKardecCode.** The build also puts the app in the [code folder](../code/README.md) at kardec.dev/code/.
 - **Remembers your place.** The home page and each book show a link back to where the reader stopped. It is saved only on the device.
 - **Search without AI.** Everyday words in the five languages are matched to the French words Kardec used. The list is in `site/words.js`.
 - **AI answers.** When the page is opened on claude.ai, answers use the reader's own Claude account. Every quote is compared with the book and removed if it does not match. On any other host, the page offers a button that copies the question and passages for the reader's own assistant.

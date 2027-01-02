@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TheKardecCode</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="The questions of The Spirits’ Book by Allan Kardec on a dial. Turn it, and read the question and the answer where it stops.">
+<meta name="theme-color" content="#000747">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="KardecCode">
+<meta property="og:title" content="TheKardecCode">
+<meta property="og:description" content="The questions of The Spirits’ Book by Allan Kardec on a dial. Turn it, and read where it stops.">
+<meta property="og:url" content="https://kardec.dev/code/">
+<meta property="og:image" content="https://kardec.dev/code/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-menu" viewBox="0 0 24 24"><path stroke-width="2.6" d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path stroke-width="2.6" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-random" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4M18 2l4 4-4 4M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22M2 6h1.972a4 4 0 0 1 3.6 2.2M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+</svg>
+
+<div class="back" aria-hidden="true"><img id="sky" src="img/sky.webp" alt="" draggable="false"><div id="shade"></div></div>
+
+<header id="head">
+  <button type="button" id="openMenu" class="sq" data-label="menu"><svg><use href="#i-menu"/></svg></button>
+  <h1 class="logo">The<b>Kardec</b>Code</h1>
+  <button type="button" id="openSearch" class="sq" data-label="search"><svg><use href="#i-search"/></svg></button>
+</header>
+<header id="dialHead" hidden>
+  <button type="button" id="backToList"><span id="filterName"></span><span id="filterCount"></span></button>
+  <button type="button" id="clearFilter" class="sq" data-label="all"><svg><use href="#i-x"/></svg></button>
+</header>
+
+<main id="main">
+  <section class="sky">
+    <div class="ruler">
+      <svg viewBox="0 0 358 48" aria-hidden="true"><text x="0" y="29">1</text><text x="358" y="29" text-anchor="end">1019</text><path id="ruler"/><path id="hits"/><path id="pin" d="M0 8v32"/></svg>
+      <input type="range" id="band" min="1" max="1019" step="1" value="1" data-label="band">
+    </div>
+    <div class="num"><button type="button" id="prev" data-label="prev"><svg><use href="#i-left"/></svg></button><button type="button" id="num"></button><button type="button" id="next" data-label="next"><svg><use href="#i-right"/></svg></button></div>
+    <div class="ask">
+      <p id="status" hidden></p>
+      <div id="passing" hidden><p id="passChapter"></p><p id="passPart"></p></div>
+      <div id="shown" hidden>
+        <h2 id="question"></h2>
+        <p id="care" hidden><span data-text="care"></span> <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a></p>
+        <p id="chapter"></p>
+      </div>
+    </div>
+  </section>
+  <div class="bar" id="bar" hidden><div>
+    <button type="button" id="toggle" aria-expanded="false" aria-controls="answer"><span id="toggleText"></span><svg><use href="#i-down"/></svg></button>
+    <label><span data-text="always"></span><input type="checkbox" id="always"></label>
+  </div></div>
+  <div id="answer" hidden>
+    <div id="blocks"></div>
+    <div class="source"><div>
+      <p id="sourceText"></p>
+      <p class="links"><button type="button" id="french"></button><a id="whole" target="_blank" rel="noopener" data-text="whole"></a></p>
+    </div></div>
+  </div>
+  <div id="fill"></div>
+</main>
+
+<div id="dial">
+  <div class="turn">
+    <svg viewBox="0 0 612 220" aria-hidden="true"><circle cx="306" cy="344" r="334" fill="#50e3c2"/><circle cx="306" cy="344" r="330" fill="#000747"/><circle cx="306" cy="344" r="254" fill="#101a66"/><g id="ticks"></g><rect x="304" y="14" width="4" height="72" fill="#d0021b"/><rect x="274" y="80" width="64" height="28" rx="8" fill="#d0021b"/><text id="tag" x="306" y="100" text-anchor="middle"></text></svg>
+    <div class="hub">
+      <button type="button" id="heart" aria-pressed="false" data-label="save"><svg><use href="#i-heart"/></svg></button>
+      <button type="button" id="random"><svg><use href="#i-random"/></svg><span data-text="random"></span></button>
+      <button type="button" id="openCard" data-label="share"><svg><use href="#i-share"/></svg></button>
+    </div>
+  </div>
+</div>
+<p id="say" class="sr" aria-live="polite"></p>
+
+<dialog id="menu" data-label="menu">
+  <div class="top"><span class="logo">The<b>Kardec</b>Code</span><button type="button" class="sq close" data-label="close"><svg><use href="#i-x"/></svg></button></div>
+  <div class="scroll">
+    <p class="about" data-text="about"></p>
+    <div id="langs" role="group" data-label="language"></div>
+    <div class="size" role="group" data-label="size"><span data-text="size"></span><button type="button" id="smaller" data-label="smaller">A−</button><button type="button" id="larger" data-label="larger">A+</button></div>
+    <button type="button" id="openSaved" class="row"><svg><use href="#i-heart"/></svg><span data-text="saved"></span><b id="savedCount"></b></button>
+    <button type="button" id="install" class="row" hidden><span data-text="install"></span></button>
+    <p id="iosHow" hidden><b data-text="install"></b><br><span data-text="iosHow"></span></p>
+    <div id="chapters"></div>
+    <p class="credit"><span data-text="credit"></span> <a href="https://kardec.dev" target="_blank" rel="noopener" data-text="site"></a></p>
+  </div>
+</dialog>
+
+<dialog id="list">
+  <div class="top"><h2 id="listTitle" data-text="saved"></h2><input type="search" id="query" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-label="search"><button type="button" class="sq close" data-label="close"><svg><use href="#i-x"/></svg></button></div>
+  <div class="scroll"><p id="listNote" role="status"></p><div id="examples"></div><div id="results"></div></div>
+  <div class="foot" id="listFoot"><button type="button" id="putOnDial" class="big" data-text="only"></button></div>
+</dialog>
+
+<dialog id="goto" aria-labelledby="gotoTitle"><form>
+  <label><span id="gotoTitle" data-text="goto"></span><input id="typed" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" maxlength="4" placeholder="1 – 1019" enterkeyhint="go" aria-describedby="gotoError"></label>
+  <p id="gotoError" role="alert"></p>
+  <div class="pair"><button type="button" class="close ghost" data-text="cancel"></button><button type="submit" class="solid" data-text="turn"></button></div>
+</form></dialog>
+
+<dialog id="card" data-label="share">
+  <div id="shapes" role="group" data-label="shape"><button type="button" data-shape="post" data-text="post"></button><button type="button" data-shape="story" data-text="story"></button></div>
+  <div class="pic"><img id="picture" alt=""></div>
+  <p id="cardNote" role="status"></p>
+  <div class="pair"><button type="button" class="close ghost" data-text="close"></button><button type="button" id="share" class="mint"></button></div>
+</dialog>
+</body>
+</html>
