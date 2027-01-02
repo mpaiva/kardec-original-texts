@@ -28,6 +28,18 @@ const chapter = await (await fetch(api + 'chapters/spirits-livre-1-chapitre-01.j
 const item = chapter.passages.find(p =&gt; p.number === 1);
 console.log(item.text);</code></pre>
 
+<h2 id="boudet">An app that uses it: Boudet</h2>
+<a class="example" href="https://boudet.app"><img src="boudet.webp" width="1200" height="630" alt="Boudet, study Kardec together. Six people sit in a circle in a garden, each with an open book." loading="lazy"></a>
+<p><a href="https://boudet.app">Boudet</a> helps a group study Kardec together. One person picks a book and a schedule, and everyone follows the same reading with a short code. It is made by the author of this API. This is what the API does for it:</p>
+<ul>
+<li><b>No books to store.</b> The text of the six books goes from the API straight to each reader's browser. Boudet does not keep its own copy of the books.</li>
+<li><b>New languages by themselves.</b> Boudet reads <code>languages.json</code> and offers each book in every language that is complete. A new translation appears there with no change in Boudet.</li>
+<li><b>French beside the translation.</b> Both have the same passage ids, so readers can see them side by side.</li>
+<li><b>Everyone on the same passage.</b> A session is saved as passage ids, which never change, so each person can read it in their own language.</li>
+<li><b>Search in a whole book.</b> The API has no search yet, so Boudet loads the chapters of a book and searches them on the device.</li>
+</ul>
+<p>Did you make something with the API? <a href="https://github.com/mpaiva/kardec-original-texts/issues">Tell us on GitHub</a>.</p>
+
 <h2>Addresses</h2>
 <div class="scroll"><table>
 <thead><tr><th>Address</th><th>What it gives</th></tr></thead>
