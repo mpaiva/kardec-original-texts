@@ -2,6 +2,7 @@ import { WORDS } from './words.js';
 import { CHAPTERS, GAP, LAST, appLink, book, chapterOf, isQuestion, linkTo, load, search } from './book.js';
 import { canShare, isNative, share, tick, turning } from './phone.js';
 import { draw as drawCard } from './card.js';
+import { livingSky } from './sky.js';
 
 const $ = (id) => document.getElementById(id), html = document.documentElement;
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
@@ -18,7 +19,7 @@ const inLink = () => { const m = /^#(\d{1,4})$/.exec(location.hash), n = m ? Num
 const S = {
   lang: kept('lang', phoneLang(), (v) => !!WORDS[v]), pos: inLink() || kept('place', 1, valid), filter: null,
   saved: kept('saved', [], (v) => Array.isArray(v) && v.every(valid)), always: kept('always', false, (v) => typeof v === 'boolean'), size: kept('size', 1, (v) => !!SIZES[v]),
-  moving: false, fast: false, open: false, tucked: false, french: false, failed: false, list: 'search', shape: 'post'
+  sky: kept('sky', !matchMedia('(prefers-reduced-motion: reduce)').matches, (v) => typeof v === 'boolean'), moving: false, fast: false, open: false, tucked: false, french: false, failed: false, list: 'search', shape: 'post'
 };
 const W = () => WORDS[S.lang];
 
@@ -77,6 +78,8 @@ function wholeBook() { const n = now(); stop(); S.filter = null; S.pos = n; S.mo
 
 // ---- Turning with a finger
 const dial = $('dial'), turn = dial.querySelector('.turn'), main = $('main');
+// The last moment of a turn, and one point before it, for phones that report the finger slowly
+const recent = (hist, t) => hist.slice(Math.max(0, hist.filter((h) => t - h[0] >= 90).length - 1));
 let grabbed = null, dragged = false, lastY = 0;
 turn.addEventListener('pointerdown', (e) => {
   if (e.button || grabbed) return;
@@ -88,13 +91,13 @@ turn.addEventListener('pointerdown', (e) => {
 addEventListener('pointermove', (e) => {
   const g = grabbed; if (!g || e.pointerId !== g.id) return;
   if (!dragged) { if (Math.abs(e.clientX - g.x0) < 5) return; dragged = true; turning(true); }
-  const a = g.angle(e); g.hist.push([e.timeStamp, a]); g.hist = g.hist.filter((h) => e.timeStamp - h[0] < 90);
+  const a = g.angle(e); for (const x of e.getCoalescedEvents?.() || []) g.hist.push([x.timeStamp, g.angle(x)]); g.hist.push([e.timeStamp, a]); g.hist = recent(g.hist, e.timeStamp);
   const h = g.hist[0]; setPos(clamp(g.p0 - (a - g.a0)), e.timeStamp > h[0] ? (a - h[1]) / (e.timeStamp - h[0]) * 1000 : 0);
 });
 const letGo = (e) => {
   const g = grabbed; if (!g || e.pointerId !== g.id) return; grabbed = null;
   if (dragged) {
-    turning(false); const hist = g.hist.filter((h) => e.timeStamp - h[0] < 90), a = hist[0], b = hist.at(-1);
+    turning(false); if (e.type === 'pointerup') g.hist.push([e.timeStamp, g.angle(e)]); const hist = recent(g.hist, e.timeStamp), a = hist[0], b = hist.at(-1);
     coast(a && b[0] > a[0] ? -(b[1] - a[1]) / (b[0] - a[0]) * 1000 : 0); setTimeout(() => { dragged = false; }, 0);
   } else if (g.rim && e.type === 'pointerup') glide(Math.round(g.p0 + g.a0)); else if (g.moving) settle(S.pos); else if (Math.round(S.pos) !== S.pos) settle(S.pos);
   if (S.tucked) { S.tucked = false; draw(); }
@@ -116,9 +119,10 @@ const stepOf = () => S.filter ? 8.6 : 2.2;
 const bx = (n) => 22 + (n - 1) / (LAST - 1) * 290;
 $('ruler').setAttribute('d', Array.from({ length: 73 }, (_, i) => 'M' + (22 + i * 290 / 72).toFixed(1) + ' 16v16').join(''));
 let skyRoom = 0, span = 18;
+const heaven = livingSky($('live'), $('sky'));
 function measure() {
   const w = innerWidth, sky = $('sky'); skyRoom = Math.max(0, sky.offsetWidth - w); span = Math.ceil(Math.asin(Math.min(.93, w / 2 / 330)) * 180 / Math.PI / 2.2) + 2;
-  was.clear(); draw();
+  was.clear(); draw(); heaven.fit();
 }
 function ticks(base) {
   const count = S.filter ? Math.ceil(span * 2.2 / 8.6) + 1 : span; let out = '';
@@ -135,7 +139,7 @@ function draw() {
 
   flag('open', open); flag('tucked', S.tucked); flag('passing', passing); flag('dialed', !!F);
   show('head', !F); show('dialHead', !!F); if (F) { text('filterName', F.name); text('filterCount', count(F.list.length)); }
-  put('sky', exact, () => { $('sky').style.transform = 'translate3d(' + (-(exact - 1) / (LAST - 1) * skyRoom).toFixed(1) + 'px,0,0)'; $('pin').setAttribute('transform', 'translate(' + bx(exact).toFixed(1) + ' 0)'); });
+  put('sky', exact, () => { heaven.move((exact - 1) / (LAST - 1)); $('sky').style.transform = 'translate3d(' + (-(exact - 1) / (LAST - 1) * skyRoom).toFixed(1) + 'px,0,0)'; $('pin').setAttribute('transform', 'translate(' + bx(exact).toFixed(1) + ' 0)'); });
   put('hits', F?.list, () => $('hits').setAttribute('d', F ? F.list.map((q) => 'M' + bx(q).toFixed(1) + ' 14v20').join('') : ''));
   put('ticks', ticks(base), (v) => { $('ticks').innerHTML = v; }); put('turn', frac * stepOf(), (v) => $('ticks').setAttribute('transform', 'rotate(' + (-v).toFixed(3) + ' 306 344)'));
   text('tag', n); text('num', n); put('numLabel', n + w.tap, () => $('num').setAttribute('aria-label', n + '. ' + w.tap));
@@ -184,10 +188,10 @@ function setLang(l) {
 }
 
 // ---- Panels. Each one adds a step to the history, so the phone's back button closes it.
-function openPanel(id) { const d = $(id); if (d.open) return; d.showModal(); history.pushState({ panel: id }, ''); }
+function openPanel(id) { const d = $(id); if (d.open) return; d.showModal(); heaven.rest(true); history.pushState({ panel: id }, ''); }
 function closePanel(then) { const d = document.querySelector('dialog[open]'); if (!d) return then?.(); after = then; if (history.state?.panel) history.back(); else shut(); }
 let after = null;
-function shut() { const d = document.querySelector('dialog[open]'), then = after; after = null; if (d) { d.close(); if (d.id === 'card') dropPicture(); } then?.(); }
+function shut() { const d = document.querySelector('dialog[open]'), then = after; after = null; if (d) { d.close(); heaven.rest(false); if (d.id === 'card') dropPicture(); } then?.(); }
 addEventListener('popstate', shut);
 addEventListener('hashchange', () => { const n = inLink(); if (n && n !== now()) goTo(n); });
 for (const d of document.querySelectorAll('dialog')) {
@@ -203,7 +207,7 @@ function fillMenu() {
     const r = el('button'); r.type = 'button'; r.append(el('span', '', b.t[i]), el('span', '', c[0] === c[1] ? c[0] : c[0] + '–' + c[1])); if (i === here) r.setAttribute('aria-current', 'true');
     r.onclick = () => closePanel(() => goTo(c[0])); out.push(r);
   });
-  $('chapters').replaceChildren(...out); $('smaller').disabled = S.size === 0; $('larger').disabled = S.size === SIZES.length - 1;
+  $('chapters').replaceChildren(...out); $('moving').checked = S.sky; $('skyRow').hidden = !heaven.works(); $('smaller').disabled = S.size === 0; $('larger').disabled = S.size === SIZES.length - 1;
   const apple = /iPhone|iPad/.test(navigator.userAgent) || navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1, installed = isNative() || navigator.standalone || matchMedia('(display-mode: standalone)').matches;
   $('install').hidden = installed || !offer; $('iosHow').hidden = installed || !apple;
 }
@@ -275,6 +279,7 @@ $('query').oninput = fillList; $('query').onkeydown = (e) => { if (e.key === 'En
 $('num').onclick = () => { $('typed').value = ''; $('gotoError').textContent = ''; openPanel('goto'); $('typed').focus(); };
 $('typed').oninput = (e) => { e.target.value = e.target.value.replace(/\D/g, ''); $('gotoError').textContent = ''; };
 $('goto').querySelector('form').onsubmit = (e) => { e.preventDefault(); const n = Number($('typed').value); if (valid(n)) closePanel(() => goTo(n)); else $('gotoError').textContent = W().range; };
+$('moving').onchange = (e) => { S.sky = e.target.checked; keep('sky', S.sky); heaven.run(S.sky); };
 $('smaller').onclick = () => setSize(S.size - 1); $('larger').onclick = () => setSize(S.size + 1);
 $('install').onclick = async () => { const o = offer; offer = null; $('install').hidden = true; await o?.prompt(); };
 addEventListener('keydown', (e) => {
@@ -285,6 +290,6 @@ addEventListener('keydown', (e) => {
 // ---- Start
 if (history.state?.panel) history.replaceState(null, '', location.hash);
 html.style.setProperty('--size', SIZES[S.size]); words(); measure(); addEventListener('resize', measure);
-if ($('sky').complete) measure(); else $('sky').onload = measure;
+const light = () => { measure(); heaven.run(S.sky); }; if ($('sky').complete) light(); else $('sky').onload = light;
 get(S.lang); if (S.lang !== 'fr') get('fr');
 if ('serviceWorker' in navigator && !isNative()) navigator.serviceWorker.register('sw.js').catch(() => {});

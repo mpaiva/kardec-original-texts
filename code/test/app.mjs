@@ -14,6 +14,18 @@ const open = async (hash = '', more = {}) => {
   return { c, p, V, rest, drag, go };
 };
 const tests = {
+  async sky() {
+    const look = async (p) => (await p.screenshot({ clip: { x: 0, y: 100, width: 390, height: 380 } })).toString('base64'), lively = async (p) => { const a = await look(p); await p.waitForTimeout(700); return a !== await look(p); };
+    // The test browser may have no graphics chip, so the app is told to take what there is.
+    const force = () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, o) { return g.call(this, t, t === 'webgl' ? { ...o, failIfMajorPerformanceCaveat: false } : o); }; const x = WebGLRenderingContext.prototype.getExtension; WebGLRenderingContext.prototype.getExtension = function (n) { return n === 'WEBGL_debug_renderer_info' ? null : x.call(this, n); }; };
+    const { c, p, go, drag, rest } = await open(); await c.addInitScript(force); await p.reload(); await p.waitForSelector('#live.live', { timeout: 20000 }); await p.waitForTimeout(1200); ok('the sky moves', await lively(p)); await go(300); await drag(330, 60); const far = await rest(); ok('a flick still coasts', far > 340, far);
+    await p.click('#openMenu'); await p.waitForTimeout(500); ok('switch is on', await p.isChecked('#moving')); await p.click('#moving'); await p.click('#menu .close'); await p.waitForTimeout(1300); ok('the sky stands still when switched off', !(await lively(p)) && !(await p.$('#live.live')));
+    await p.reload(); await p.waitForSelector('#shown:not([hidden])'); await p.waitForTimeout(1200); ok('the choice is kept', !(await p.$('#live.live')));
+    await p.click('#openMenu'); await p.click('#moving'); await p.click('#menu .close'); await p.waitForSelector('#live.live', { timeout: 20000 }); await go(1000); ok('moves again, at the sunrise too', await lively(p));
+    await p.evaluate(() => { window.lose = document.querySelector('#live').getContext('webgl').getExtension('WEBGL_lose_context'); window.lose.loseContext(); }); await p.waitForTimeout(300); ok('still picture when the graphics go away', !(await p.$('#live.live'))); await p.evaluate(() => window.lose.restoreContext()); ok('and back', !!(await p.waitForSelector('#live.live', { timeout: 20000 }))); await c.close();
+    const q = await open('', { reducedMotion: 'reduce' }); await q.p.waitForTimeout(800); ok('less motion: the sky stays still', !(await q.p.$('#live.live'))); await q.c.close();
+    const n = await open(); await n.c.addInitScript(() => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, o) { return t === 'webgl' ? null : g.call(this, t, o); }; }); await n.p.reload(); await n.p.waitForSelector('#shown:not([hidden])'); await n.p.waitForTimeout(600); await n.p.click('#openMenu'); ok('no graphics: still picture and no switch', !(await n.p.isVisible('#skyRow')) && !(await n.p.$('#live.live'))); await n.c.close();
+  },
   async dial() {
     const { c, p, V, rest, drag, go } = await open(); ok('first visit starts at 1', await V() === 1, await V());
     await p.click('#next'); ok('next', await rest() === 2); await p.click('#prev'); ok('previous', await rest() === 1); ok('no previous at 1', await p.isDisabled('#prev'));

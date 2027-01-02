@@ -36,7 +36,7 @@
 <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
 </svg>
 
-<div class="back" aria-hidden="true"><img id="sky" src="img/sky.webp" alt="" draggable="false"><div id="shade"></div></div>
+<div class="back" aria-hidden="true"><img id="sky" src="img/sky.webp" alt="" draggable="false"><canvas id="live"></canvas><div id="shade"></div></div>
 
 <header id="head">
   <button type="button" id="openMenu" class="sq" data-label="menu"><svg><use href="#i-menu"/></svg></button>
@@ -97,6 +97,7 @@
     <p class="about" data-text="about"></p>
     <div id="langs" role="group" data-label="language"></div>
     <div class="size" role="group" data-label="size"><span data-text="size"></span><button type="button" id="smaller" data-label="smaller">A−</button><button type="button" id="larger" data-label="larger">A+</button></div>
+    <label class="row" id="skyRow"><span data-text="sky"></span><input type="checkbox" id="moving"></label>
     <button type="button" id="openSaved" class="row"><svg><use href="#i-heart"/></svg><span data-text="saved"></span><b id="savedCount"></b></button>
     <button type="button" id="install" class="row" hidden><span data-text="install"></span></button>
     <p id="iosHow" hidden><b data-text="install"></b><br><span data-text="iosHow"></span></p>
